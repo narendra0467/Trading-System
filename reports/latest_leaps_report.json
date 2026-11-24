@@ -1,6 +1,6 @@
 {
   "title": "LEAPS Call Opportunity Desk",
-  "asOf": "2026-11-20T21:55:53.219Z",
+  "asOf": "2026-11-24T01:50:36.211Z",
   "disclaimer": "Research watchlist only. Not financial advice and not a buy/sell recommendation.",
   "schedule": {
     "timeZone": "America/Edmonton",
@@ -85,6 +85,540 @@
   "top5": [],
   "rows": [
     {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "currentPrice": 125.53,
+      "direction": "CALL",
+      "decision": "Watch Only / Wait for Better Entry",
+      "status": "Avoid",
+      "score": 69,
+      "leapsOpportunityScore": 69,
+      "underlyingScore": 70,
+      "riskScore": 63,
+      "riskLabel": "High Risk",
+      "eventRisk": "Low Event Risk",
+      "eventRiskHeadline": "Mixed / normal tape",
+      "earningsDate": "Unavailable",
+      "preferredExpiryRange": "12-24 months preferred; 6 months minimum",
+      "preferredStrikeZone": "Balanced: near 150 strike",
+      "preferredDelta": "0.55-0.75",
+      "bestContractCandidate": "2027-12-17 150C near 42.95 mid",
+      "optionLiquidityStatus": "Good",
+      "dcaSuitability": "DCA Rejected / Wait",
+      "pullbackClassification": "Falling Knife / Do Not DCA",
+      "bullCase": "Bull case: growth is strong enough to qualify as a growth-stock candidate, valuation is not fighting the story too hard, business quality is acceptable.",
+      "bearCase": "Bear case: the chart is not giving a clean confirmation.",
+      "whyOpportunityExists": "NVIDIA Corporation clears the underlying-quality gate and has a falling knife / do not dca setup with a usable long-dated call candidate.",
+      "longTermThesis": "NVIDIA Corporation is a AI / semiconductor infrastructure candidate. Overall, I would treat it as a growth stock candidate with risk around 30/100. The key is whether revenue growth can stay ahead of the stock's valuation. Analyst tone is bullish.",
+      "catalysts": [
+        "Next earnings window shown by Yahoo: 2026-11-17.",
+        "Growth itself is a catalyst if management keeps beating expectations.",
+        "Analyst target is above current price, so estimate revisions matter."
+      ],
+      "technicalSetup": "Falling Knife / Do Not DCA. Price is -48.4% from 52-week high, -35.9% from 50-day, -37.5% from 200-day, RSI 8.5.",
+      "dcaPlan": {
+        "suitability": "DCA Rejected / Wait",
+        "allowed": false,
+        "starterPositionZone": "123.02-128.04",
+        "addZone1": "112.98-118",
+        "addZone2": "102.93-110.47",
+        "stopAddingInvalidationLevel": 100.68,
+        "rules": "Do not DCA unless the thesis, trend, time-to-expiration, liquidity, and IV conditions improve."
+      },
+      "invalidationLevel": 100.68,
+      "finalResearchVerdict": "Research verdict: avoid for now; the underlying, option contract, or risk profile is not clean enough.",
+      "underlyingComponents": [
+        {
+          "label": "Business quality",
+          "weight": 20,
+          "score": 65
+        },
+        {
+          "label": "Growth quality",
+          "weight": 20,
+          "score": 83.75
+        },
+        {
+          "label": "Financial strength",
+          "weight": 15,
+          "score": 85
+        },
+        {
+          "label": "Valuation reasonableness",
+          "weight": 15,
+          "score": 88
+        },
+        {
+          "label": "Catalyst strength",
+          "weight": 15,
+          "score": 77
+        },
+        {
+          "label": "Technical setup",
+          "weight": 15,
+          "score": 16
+        }
+      ],
+      "pullback": {
+        "score": 18,
+        "classification": "Falling Knife / Do Not DCA",
+        "reasons": [
+          "fundamentals still look intact from available data"
+        ],
+        "risks": [
+          "drawdown is deep enough to question the thesis",
+          "price is meaningfully below the 50-day average",
+          "price is below the 200-day average",
+          "RSI is weak; wait for reclaim",
+          "recent volume is elevated; confirm the selloff is not company-specific"
+        ],
+        "distanceFrom52WeekHighPct": -48.4,
+        "distanceFrom50DayPct": -35.9,
+        "distanceFrom200DayPct": -37.5,
+        "rsi14": 8.5,
+        "volumeVs20Day": 2.18
+      },
+      "optionContracts": [
+        {
+          "contractSymbol": "NVDA271217C00150000",
+          "expiration": "2027-12-17",
+          "dte": 388,
+          "strike": 150,
+          "lastPrice": 42.62,
+          "bid": 42.25,
+          "ask": 43.65,
+          "mid": 42.95,
+          "delta": 0.7,
+          "theta": -0.0492,
+          "vega": 0.5909,
+          "impliedVolatility": 54.6,
+          "impliedVolatilityRaw": 0.5455062539672851,
+          "openInterest": 16634,
+          "volume": 2237,
+          "breakeven": 192.95,
+          "breakevenMovePct": 16.9,
+          "intrinsicValue": 15.05,
+          "extrinsicValue": 27.9,
+          "spreadPct": 3.3,
+          "spreadPctRaw": 0.0325960419091967,
+          "bucket": "Balanced",
+          "contractQualityScore": 100,
+          "contractQualityReasons": [
+            "preferred 12-24 month expiration",
+            "delta is in the preferred LEAPS range",
+            "tight bid/ask spread",
+            "open interest is strong",
+            "IV is not extreme",
+            "premium has meaningful intrinsic support",
+            "breakeven move is reasonable"
+          ],
+          "contractQualityRisks": []
+        },
+        {
+          "contractSymbol": "NVDA271217C00145000",
+          "expiration": "2027-12-17",
+          "dte": 388,
+          "strike": 145,
+          "lastPrice": 45.3,
+          "bid": 44.8,
+          "ask": 45.8,
+          "mid": 45.3,
+          "delta": 0.72,
+          "theta": -0.0479,
+          "vega": 0.5714,
+          "impliedVolatility": 54.6,
+          "impliedVolatilityRaw": 0.5457198748779297,
+          "openInterest": 5713,
+          "volume": 273,
+          "breakeven": 190.3,
+          "breakevenMovePct": 15.3,
+          "intrinsicValue": 20.05,
+          "extrinsicValue": 25.25,
+          "spreadPct": 2.2,
+          "spreadPctRaw": 0.02207505518763797,
+          "bucket": "Balanced",
+          "contractQualityScore": 100,
+          "contractQualityReasons": [
+            "preferred 12-24 month expiration",
+            "delta is in the preferred LEAPS range",
+            "tight bid/ask spread",
+            "open interest is strong",
+            "IV is not extreme",
+            "premium has meaningful intrinsic support",
+            "breakeven move is reasonable"
+          ],
+          "contractQualityRisks": []
+        },
+        {
+          "contractSymbol": "NVDA280616C00140000",
+          "expiration": "2028-06-16",
+          "dte": 570,
+          "strike": 140,
+          "lastPrice": 54.2,
+          "bid": 53.75,
+          "ask": 55.2,
+          "mid": 54.48,
+          "delta": 0.75,
+          "theta": -0.0386,
+          "vega": 0.6557,
+          "impliedVolatility": 54.7,
+          "impliedVolatilityRaw": 0.5466964276123047,
+          "openInterest": 987,
+          "volume": 169,
+          "breakeven": 194.47,
+          "breakevenMovePct": 17.8,
+          "intrinsicValue": 25.05,
+          "extrinsicValue": 29.42,
+          "spreadPct": 2.7,
+          "spreadPctRaw": 0.02661771454795783,
+          "bucket": "Balanced",
+          "contractQualityScore": 100,
+          "contractQualityReasons": [
+            "preferred 12-24 month expiration",
+            "delta is in the preferred LEAPS range",
+            "tight bid/ask spread",
+            "open interest is strong",
+            "IV is not extreme",
+            "premium has meaningful intrinsic support",
+            "breakeven move is reasonable"
+          ],
+          "contractQualityRisks": []
+        },
+        {
+          "contractSymbol": "NVDA280121C00145000",
+          "expiration": "2028-01-21",
+          "dte": 423,
+          "strike": 145,
+          "lastPrice": 48,
+          "bid": 46.25,
+          "ask": 48.65,
+          "mid": 47.45,
+          "delta": 0.72,
+          "theta": -0.0467,
+          "vega": 0.5945,
+          "impliedVolatility": 55.7,
+          "impliedVolatilityRaw": 0.5572859213256837,
+          "openInterest": 2101,
+          "volume": 755,
+          "breakeven": 192.45,
+          "breakevenMovePct": 16.6,
+          "intrinsicValue": 20.05,
+          "extrinsicValue": 27.4,
+          "spreadPct": 5.1,
+          "spreadPctRaw": 0.05057955742887246,
+          "bucket": "Balanced",
+          "contractQualityScore": 94,
+          "contractQualityReasons": [
+            "preferred 12-24 month expiration",
+            "delta is in the preferred LEAPS range",
+            "tight bid/ask spread",
+            "open interest is strong",
+            "premium has meaningful intrinsic support",
+            "breakeven move is reasonable"
+          ],
+          "contractQualityRisks": [
+            "IV is elevated"
+          ]
+        },
+        {
+          "contractSymbol": "NVDA271217C00140000",
+          "expiration": "2027-12-17",
+          "dte": 388,
+          "strike": 140,
+          "lastPrice": 47.84,
+          "bid": 47.6,
+          "ask": 48.7,
+          "mid": 48.15,
+          "delta": 0.74,
+          "theta": -0.047,
+          "vega": 0.5502,
+          "impliedVolatility": 55.3,
+          "impliedVolatilityRaw": 0.5525252267456054,
+          "openInterest": 6867,
+          "volume": 399,
+          "breakeven": 188.15,
+          "breakevenMovePct": 14,
+          "intrinsicValue": 25.05,
+          "extrinsicValue": 23.1,
+          "spreadPct": 2.3,
+          "spreadPctRaw": 0.022845275181723808,
+          "bucket": "Balanced",
+          "contractQualityScore": 94,
+          "contractQualityReasons": [
+            "preferred 12-24 month expiration",
+            "delta is in the preferred LEAPS range",
+            "tight bid/ask spread",
+            "open interest is strong",
+            "premium has meaningful intrinsic support",
+            "breakeven move is reasonable"
+          ],
+          "contractQualityRisks": [
+            "IV is elevated"
+          ]
+        },
+        {
+          "contractSymbol": "NVDA280915C00145000",
+          "expiration": "2028-09-15",
+          "dte": 661,
+          "strike": 145,
+          "lastPrice": 54.6,
+          "bid": 53.5,
+          "ask": 55.55,
+          "mid": 54.52,
+          "delta": 0.74,
+          "theta": -0.0362,
+          "vega": 0.7216,
+          "impliedVolatility": 53.8,
+          "impliedVolatilityRaw": 0.5376327975463868,
+          "openInterest": 121,
+          "volume": 307,
+          "breakeven": 199.53,
+          "breakevenMovePct": 20.9,
+          "intrinsicValue": 20.05,
+          "extrinsicValue": 34.47,
+          "spreadPct": 3.8,
+          "spreadPctRaw": 0.03759743237047221,
+          "bucket": "Balanced",
+          "contractQualityScore": 94,
+          "contractQualityReasons": [
+            "preferred 12-24 month expiration",
+            "delta is in the preferred LEAPS range",
+            "tight bid/ask spread",
+            "open interest is usable",
+            "IV is not extreme",
+            "premium has meaningful intrinsic support",
+            "breakeven move is reasonable"
+          ],
+          "contractQualityRisks": []
+        },
+        {
+          "contractSymbol": "NVDA280121C00140000",
+          "expiration": "2028-01-21",
+          "dte": 423,
+          "strike": 140,
+          "lastPrice": 49.1,
+          "bid": 49.15,
+          "ask": 51.45,
+          "mid": 50.3,
+          "delta": 0.74,
+          "theta": -0.0459,
+          "vega": 0.5735,
+          "impliedVolatility": 56.5,
+          "impliedVolatilityRaw": 0.5649457568359376,
+          "openInterest": 6094,
+          "volume": 561,
+          "breakeven": 190.3,
+          "breakevenMovePct": 15.3,
+          "intrinsicValue": 25.05,
+          "extrinsicValue": 25.25,
+          "spreadPct": 4.6,
+          "spreadPctRaw": 0.04572564612326052,
+          "bucket": "Balanced",
+          "contractQualityScore": 94,
+          "contractQualityReasons": [
+            "preferred 12-24 month expiration",
+            "delta is in the preferred LEAPS range",
+            "tight bid/ask spread",
+            "open interest is strong",
+            "premium has meaningful intrinsic support",
+            "breakeven move is reasonable"
+          ],
+          "contractQualityRisks": [
+            "IV is elevated"
+          ]
+        },
+        {
+          "contractSymbol": "NVDA280121C00135000",
+          "expiration": "2028-01-21",
+          "dte": 423,
+          "strike": 135,
+          "lastPrice": 52.1,
+          "bid": 52.05,
+          "ask": 53.6,
+          "mid": 52.83,
+          "delta": 0.76,
+          "theta": -0.0444,
+          "vega": 0.5507,
+          "impliedVolatility": 56.6,
+          "impliedVolatilityRaw": 0.5655255850219728,
+          "openInterest": 2088,
+          "volume": 906,
+          "breakeven": 187.82,
+          "breakevenMovePct": 13.8,
+          "intrinsicValue": 30.05,
+          "extrinsicValue": 22.77,
+          "spreadPct": 2.9,
+          "spreadPctRaw": 0.029342167534311486,
+          "bucket": "Conservative",
+          "contractQualityScore": 94,
+          "contractQualityReasons": [
+            "preferred 12-24 month expiration",
+            "delta is in the preferred LEAPS range",
+            "tight bid/ask spread",
+            "open interest is strong",
+            "premium has meaningful intrinsic support",
+            "breakeven move is reasonable"
+          ],
+          "contractQualityRisks": [
+            "IV is elevated"
+          ]
+        }
+      ],
+      "best3Contracts": {
+        "conservative": {
+          "contractSymbol": "NVDA280616C00140000",
+          "expiration": "2028-06-16",
+          "dte": 570,
+          "strike": 140,
+          "lastPrice": 54.2,
+          "bid": 53.75,
+          "ask": 55.2,
+          "mid": 54.48,
+          "delta": 0.75,
+          "theta": -0.0386,
+          "vega": 0.6557,
+          "impliedVolatility": 54.7,
+          "impliedVolatilityRaw": 0.5466964276123047,
+          "openInterest": 987,
+          "volume": 169,
+          "breakeven": 194.47,
+          "breakevenMovePct": 17.8,
+          "intrinsicValue": 25.05,
+          "extrinsicValue": 29.42,
+          "spreadPct": 2.7,
+          "spreadPctRaw": 0.02661771454795783,
+          "bucket": "Balanced",
+          "contractQualityScore": 100,
+          "contractQualityReasons": [
+            "preferred 12-24 month expiration",
+            "delta is in the preferred LEAPS range",
+            "tight bid/ask spread",
+            "open interest is strong",
+            "IV is not extreme",
+            "premium has meaningful intrinsic support",
+            "breakeven move is reasonable"
+          ],
+          "contractQualityRisks": [],
+          "gamma": null,
+          "ivRankOrPercentile": "Unavailable from Yahoo option chain",
+          "riskLabel": "Defined premium risk",
+          "classification": "Conservative LEAPS Call",
+          "whySelected": "Conservative stock-replacement style: 18-24 months preferred, ITM/deep ITM, 0.75-0.90 delta."
+        },
+        "balanced": {
+          "contractSymbol": "NVDA271217C00145000",
+          "expiration": "2027-12-17",
+          "dte": 388,
+          "strike": 145,
+          "lastPrice": 45.3,
+          "bid": 44.8,
+          "ask": 45.8,
+          "mid": 45.3,
+          "delta": 0.72,
+          "theta": -0.0479,
+          "vega": 0.5714,
+          "impliedVolatility": 54.6,
+          "impliedVolatilityRaw": 0.5457198748779297,
+          "openInterest": 5713,
+          "volume": 273,
+          "breakeven": 190.3,
+          "breakevenMovePct": 15.3,
+          "intrinsicValue": 20.05,
+          "extrinsicValue": 25.25,
+          "spreadPct": 2.2,
+          "spreadPctRaw": 0.02207505518763797,
+          "bucket": "Balanced",
+          "contractQualityScore": 100,
+          "contractQualityReasons": [
+            "preferred 12-24 month expiration",
+            "delta is in the preferred LEAPS range",
+            "tight bid/ask spread",
+            "open interest is strong",
+            "IV is not extreme",
+            "premium has meaningful intrinsic support",
+            "breakeven move is reasonable"
+          ],
+          "contractQualityRisks": [],
+          "gamma": null,
+          "ivRankOrPercentile": "Unavailable from Yahoo option chain",
+          "riskLabel": "Defined premium risk",
+          "classification": "Balanced LEAPS Call",
+          "whySelected": "Balanced LEAPS profile: 12-24 months, ITM/ATM, 0.55-0.75 delta."
+        },
+        "aggressive": {
+          "contractSymbol": "NVDA280121C00190000",
+          "expiration": "2028-01-21",
+          "dte": 423,
+          "strike": 190,
+          "lastPrice": 26.36,
+          "bid": 26.2,
+          "ask": 26.85,
+          "mid": 26.52,
+          "delta": 0.54,
+          "theta": -0.0483,
+          "vega": 0.7057,
+          "impliedVolatility": 50.1,
+          "impliedVolatilityRaw": 0.5005237936401368,
+          "openInterest": 11069,
+          "volume": 750,
+          "breakeven": 216.53,
+          "breakevenMovePct": 31.2,
+          "intrinsicValue": 0,
+          "extrinsicValue": 26.52,
+          "spreadPct": 2.5,
+          "spreadPctRaw": 0.024505183788878497,
+          "bucket": "Aggressive",
+          "contractQualityScore": 74,
+          "contractQualityReasons": [
+            "preferred 12-24 month expiration",
+            "tight bid/ask spread",
+            "open interest is strong",
+            "IV is not extreme"
+          ],
+          "contractQualityRisks": [
+            "delta is aggressive/speculative",
+            "premium is mostly extrinsic/time value"
+          ],
+          "gamma": null,
+          "ivRankOrPercentile": "Unavailable from Yahoo option chain",
+          "riskLabel": "Speculative",
+          "classification": "Aggressive LEAPS Call",
+          "whySelected": "Aggressive/speculative profile: 12-24 months, slightly OTM, 0.35-0.55 delta."
+        }
+      },
+      "contractQualityReasons": [
+        "preferred 12-24 month expiration",
+        "delta is in the preferred LEAPS range",
+        "tight bid/ask spread",
+        "open interest is strong",
+        "IV is not extreme",
+        "premium has meaningful intrinsic support",
+        "breakeven move is reasonable"
+      ],
+      "contractQualityRisks": [],
+      "expiration": "2027-12-17",
+      "dte": 388,
+      "strike": 150,
+      "lastPrice": 42.62,
+      "bid": 42.25,
+      "ask": 43.65,
+      "mid": 42.95,
+      "delta": 0.7,
+      "theta": -0.0492,
+      "vega": 0.5909,
+      "impliedVolatility": 54.6,
+      "openInterest": 16634,
+      "volume": 2237,
+      "breakeven": 192.95,
+      "breakevenMovePct": 16.9,
+      "intrinsicValue": 15.05,
+      "extrinsicValue": 27.9,
+      "spreadPct": 3.3,
+      "contractQualityScore": 100,
+      "bucket": "Balanced"
+    },
+    {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
       "sector": "Communication Services",
@@ -148,30 +682,30 @@
         "distanceFrom50DayPct": -13,
         "distanceFrom200DayPct": -12.3,
         "rsi14": 21.9,
-        "volumeVs20Day": 1.17
+        "volumeVs20Day": 1.18
       }
     },
     {
-      "symbol": "NVDA",
-      "name": "NVIDIA Corporation",
+      "symbol": "SHOP",
+      "name": "Shopify Inc.",
       "sector": "Technology",
-      "currentPrice": 125.53,
+      "currentPrice": 123.72,
       "decision": "Avoid - weak underlying",
       "status": "Avoid",
-      "score": 37,
-      "leapsOpportunityScore": 37,
-      "underlyingScore": 68,
-      "riskScore": 86,
-      "pullbackClassification": "Falling Knife / Do Not DCA",
+      "score": 38,
+      "leapsOpportunityScore": 38,
+      "underlyingScore": 69,
+      "riskScore": 77,
+      "pullbackClassification": "Waiting for Reclaim",
       "dcaSuitability": "DCA Rejected / Wait",
       "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
-      "bullCase": "Bull case: growth is strong enough to qualify as a growth-stock candidate, valuation is not fighting the story too hard, business quality is acceptable.",
-      "bearCase": "Bear case: the chart is not giving a clean confirmation.",
+      "bullCase": "Bull case: growth is strong enough to qualify as a growth-stock candidate, business quality is acceptable.",
+      "bearCase": "Bear case: the chart is not giving a clean confirmation, valuation or missing valuation support can limit upside.",
       "underlyingComponents": [
         {
           "label": "Business quality",
           "weight": 20,
-          "score": 65
+          "score": 78
         },
         {
           "label": "Growth quality",
@@ -186,37 +720,104 @@
         {
           "label": "Valuation reasonableness",
           "weight": 15,
-          "score": 88
+          "score": 45
         },
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 64
+          "score": 90
         },
         {
           "label": "Technical setup",
           "weight": 15,
-          "score": 16
+          "score": 24
         }
       ],
       "pullback": {
-        "score": 18,
-        "classification": "Falling Knife / Do Not DCA",
+        "score": 28,
+        "classification": "Waiting for Reclaim",
         "reasons": [
           "fundamentals still look intact from available data"
         ],
         "risks": [
-          "drawdown is deep enough to question the thesis",
           "price is meaningfully below the 50-day average",
           "price is below the 200-day average",
           "RSI is weak; wait for reclaim",
           "recent volume is elevated; confirm the selloff is not company-specific"
         ],
-        "distanceFrom52WeekHighPct": -48.4,
-        "distanceFrom50DayPct": -35.9,
-        "distanceFrom200DayPct": -37.5,
-        "rsi14": 8.5,
-        "volumeVs20Day": 2.13
+        "distanceFrom52WeekHighPct": -31.6,
+        "distanceFrom50DayPct": -17.5,
+        "distanceFrom200DayPct": -10.9,
+        "rsi14": 18,
+        "volumeVs20Day": 1.69
+      }
+    },
+    {
+      "symbol": "DIS",
+      "name": "The Walt Disney Company",
+      "sector": "Communication Services",
+      "currentPrice": 117.98,
+      "decision": "Avoid - weak underlying",
+      "status": "Avoid",
+      "score": 36,
+      "leapsOpportunityScore": 36,
+      "underlyingScore": 66,
+      "riskScore": 69,
+      "pullbackClassification": "Healthy Pullback",
+      "dcaSuitability": "DCA Rejected / Wait",
+      "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
+      "bullCase": "Bull case: the chart trend is supportive, valuation is not fighting the story too hard.",
+      "bearCase": "Bear case: growth is not fully confirmed by the checklist, fundamental quality still needs proof.",
+      "underlyingComponents": [
+        {
+          "label": "Business quality",
+          "weight": 20,
+          "score": 71
+        },
+        {
+          "label": "Growth quality",
+          "weight": 20,
+          "score": 23.75
+        },
+        {
+          "label": "Financial strength",
+          "weight": 15,
+          "score": 50
+        },
+        {
+          "label": "Valuation reasonableness",
+          "weight": 15,
+          "score": 62
+        },
+        {
+          "label": "Catalyst strength",
+          "weight": 15,
+          "score": 99
+        },
+        {
+          "label": "Technical setup",
+          "weight": 15,
+          "score": 100
+        }
+      ],
+      "pullback": {
+        "score": 90,
+        "classification": "Healthy Pullback",
+        "reasons": [
+          "price is near the 50-day trend area",
+          "long-term trend remains above the 200-day average",
+          "RSI has reset without becoming washed out",
+          "selloff volume is not extreme"
+        ],
+        "risks": [
+          "stock is still close to highs",
+          "fundamental/risk profile needs confirmation before DCA"
+        ],
+        "distanceFrom52WeekHighPct": -4.4,
+        "distanceFrom50DayPct": 5.1,
+        "distanceFrom200DayPct": 10.3,
+        "rsi14": 50.9,
+        "volumeVs20Day": 1.25
       }
     },
     {
@@ -259,7 +860,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 89
+          "score": 86
         },
         {
           "label": "Technical setup",
@@ -283,74 +884,7 @@
         "distanceFrom50DayPct": -18.1,
         "distanceFrom200DayPct": -11.5,
         "rsi14": 17.4,
-        "volumeVs20Day": 1.44
-      }
-    },
-    {
-      "symbol": "SHOP",
-      "name": "Shopify Inc.",
-      "sector": "Technology",
-      "currentPrice": 123.72,
-      "decision": "Avoid - weak underlying",
-      "status": "Avoid",
-      "score": 36,
-      "leapsOpportunityScore": 36,
-      "underlyingScore": 65,
-      "riskScore": 82,
-      "pullbackClassification": "Waiting for Reclaim",
-      "dcaSuitability": "DCA Rejected / Wait",
-      "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
-      "bullCase": "Bull case: growth is strong enough to qualify as a growth-stock candidate, business quality is acceptable.",
-      "bearCase": "Bear case: the chart is not giving a clean confirmation, valuation or missing valuation support can limit upside.",
-      "underlyingComponents": [
-        {
-          "label": "Business quality",
-          "weight": 20,
-          "score": 78
-        },
-        {
-          "label": "Growth quality",
-          "weight": 20,
-          "score": 83.75
-        },
-        {
-          "label": "Financial strength",
-          "weight": 15,
-          "score": 85
-        },
-        {
-          "label": "Valuation reasonableness",
-          "weight": 15,
-          "score": 33
-        },
-        {
-          "label": "Catalyst strength",
-          "weight": 15,
-          "score": 76
-        },
-        {
-          "label": "Technical setup",
-          "weight": 15,
-          "score": 24
-        }
-      ],
-      "pullback": {
-        "score": 28,
-        "classification": "Waiting for Reclaim",
-        "reasons": [
-          "fundamentals still look intact from available data"
-        ],
-        "risks": [
-          "price is meaningfully below the 50-day average",
-          "price is below the 200-day average",
-          "RSI is weak; wait for reclaim",
-          "recent volume is elevated; confirm the selloff is not company-specific"
-        ],
-        "distanceFrom52WeekHighPct": -31.6,
-        "distanceFrom50DayPct": -17.5,
-        "distanceFrom200DayPct": -10.9,
-        "rsi14": 18,
-        "volumeVs20Day": 1.67
+        "volumeVs20Day": 1.46
       }
     },
     {
@@ -362,7 +896,7 @@
       "status": "Avoid",
       "score": 36,
       "leapsOpportunityScore": 36,
-      "underlyingScore": 65,
+      "underlyingScore": 66,
       "riskScore": 87,
       "pullbackClassification": "Falling Knife / Do Not DCA",
       "dcaSuitability": "DCA Rejected / Wait",
@@ -393,7 +927,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 81
+          "score": 84
         },
         {
           "label": "Technical setup",
@@ -417,21 +951,21 @@
         "distanceFrom50DayPct": -19.3,
         "distanceFrom200DayPct": -4.8,
         "rsi14": 32.9,
-        "volumeVs20Day": 1.64
+        "volumeVs20Day": 1.65
       }
     },
     {
-      "symbol": "DIS",
-      "name": "The Walt Disney Company",
+      "symbol": "T",
+      "name": "AT&T Inc.",
       "sector": "Communication Services",
-      "currentPrice": 117.98,
+      "currentPrice": 22.31,
       "decision": "Avoid - weak underlying",
       "status": "Avoid",
-      "score": 35,
-      "leapsOpportunityScore": 35,
-      "underlyingScore": 63,
-      "riskScore": 70,
-      "pullbackClassification": "Healthy Pullback",
+      "score": 33,
+      "leapsOpportunityScore": 33,
+      "underlyingScore": 60,
+      "riskScore": 80,
+      "pullbackClassification": "Waiting for Reclaim",
       "dcaSuitability": "DCA Rejected / Wait",
       "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
       "bullCase": "Bull case: the chart trend is supportive, valuation is not fighting the story too hard.",
@@ -440,7 +974,7 @@
         {
           "label": "Business quality",
           "weight": 20,
-          "score": 71
+          "score": 58
         },
         {
           "label": "Growth quality",
@@ -450,109 +984,41 @@
         {
           "label": "Financial strength",
           "weight": 15,
-          "score": 50
+          "score": 36
         },
         {
           "label": "Valuation reasonableness",
           "weight": 15,
-          "score": 62
+          "score": 92
         },
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 79
+          "score": 91
         },
         {
           "label": "Technical setup",
           "weight": 15,
-          "score": 100
+          "score": 69
         }
       ],
       "pullback": {
-        "score": 90,
-        "classification": "Healthy Pullback",
+        "score": 57,
+        "classification": "Waiting for Reclaim",
         "reasons": [
+          "meaningful pullback from the 52-week high",
           "price is near the 50-day trend area",
-          "long-term trend remains above the 200-day average",
-          "RSI has reset without becoming washed out",
           "selloff volume is not extreme"
         ],
         "risks": [
-          "stock is still close to highs",
+          "price is below the 200-day average",
           "fundamental/risk profile needs confirmation before DCA"
         ],
-        "distanceFrom52WeekHighPct": -4.4,
-        "distanceFrom50DayPct": 5.1,
-        "distanceFrom200DayPct": 10.3,
-        "rsi14": 50.9,
-        "volumeVs20Day": 1.22
-      }
-    },
-    {
-      "symbol": "GOOGL",
-      "name": "Alphabet Inc.",
-      "sector": "Communication Services",
-      "currentPrice": 265.29,
-      "decision": "Avoid - weak underlying",
-      "status": "Avoid",
-      "score": 34,
-      "leapsOpportunityScore": 34,
-      "underlyingScore": 62,
-      "riskScore": 89,
-      "pullbackClassification": "Falling Knife / Do Not DCA",
-      "dcaSuitability": "DCA Rejected / Wait",
-      "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
-      "bullCase": "Bull case: valuation is not fighting the story too hard, business quality is acceptable.",
-      "bearCase": "Bear case: growth is not fully confirmed by the checklist, the chart is not giving a clean confirmation.",
-      "underlyingComponents": [
-        {
-          "label": "Business quality",
-          "weight": 20,
-          "score": 54
-        },
-        {
-          "label": "Growth quality",
-          "weight": 20,
-          "score": 63.75
-        },
-        {
-          "label": "Financial strength",
-          "weight": 15,
-          "score": 70
-        },
-        {
-          "label": "Valuation reasonableness",
-          "weight": 15,
-          "score": 88
-        },
-        {
-          "label": "Catalyst strength",
-          "weight": 15,
-          "score": 81
-        },
-        {
-          "label": "Technical setup",
-          "weight": 15,
-          "score": 16
-        }
-      ],
-      "pullback": {
-        "score": 38,
-        "classification": "Falling Knife / Do Not DCA",
-        "reasons": [
-          "selloff volume is not extreme",
-          "fundamentals still look intact from available data"
-        ],
-        "risks": [
-          "price is meaningfully below the 50-day average",
-          "price is below the 200-day average",
-          "RSI is weak; wait for reclaim"
-        ],
-        "distanceFrom52WeekHighPct": -35.1,
-        "distanceFrom50DayPct": -15.2,
-        "distanceFrom200DayPct": -18,
-        "rsi14": 23.2,
-        "volumeVs20Day": 1.26
+        "distanceFrom52WeekHighPct": -24.2,
+        "distanceFrom50DayPct": -2.2,
+        "distanceFrom200DayPct": -7.9,
+        "rsi14": 58.5,
+        "volumeVs20Day": 1.18
       }
     },
     {
@@ -595,7 +1061,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 74
+          "score": 80
         },
         {
           "label": "Technical setup",
@@ -620,7 +1086,7 @@
         "distanceFrom50DayPct": -14.9,
         "distanceFrom200DayPct": -28,
         "rsi14": 19.3,
-        "volumeVs20Day": 1.58
+        "volumeVs20Day": 1.66
       }
     },
     {
@@ -663,7 +1129,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 73
+          "score": 72
         },
         {
           "label": "Technical setup",
@@ -688,7 +1154,7 @@
         "distanceFrom50DayPct": -21.2,
         "distanceFrom200DayPct": -29.3,
         "rsi14": 15.8,
-        "volumeVs20Day": 1.26
+        "volumeVs20Day": 1.27
       }
     },
     {
@@ -752,143 +1218,76 @@
         ],
         "distanceFrom52WeekHighPct": -5.1,
         "distanceFrom50DayPct": 0.5,
-        "distanceFrom200DayPct": 10.7,
+        "distanceFrom200DayPct": 10.6,
         "rsi14": 37.5,
-        "volumeVs20Day": 1.6
+        "volumeVs20Day": 1.62
       }
     },
     {
-      "symbol": "T",
-      "name": "AT&T Inc.",
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
       "sector": "Communication Services",
-      "currentPrice": 22.31,
+      "currentPrice": 265.29,
       "decision": "Avoid - weak underlying",
       "status": "Avoid",
       "score": 32,
       "leapsOpportunityScore": 32,
       "underlyingScore": 58,
-      "riskScore": 80,
-      "pullbackClassification": "Waiting for Reclaim",
+      "riskScore": 90,
+      "pullbackClassification": "Falling Knife / Do Not DCA",
       "dcaSuitability": "DCA Rejected / Wait",
       "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
-      "bullCase": "Bull case: the chart trend is supportive, valuation is not fighting the story too hard.",
-      "bearCase": "Bear case: growth is not fully confirmed by the checklist, fundamental quality still needs proof.",
+      "bullCase": "Bull case: valuation is not fighting the story too hard, business quality is acceptable.",
+      "bearCase": "Bear case: growth is not fully confirmed by the checklist, the chart is not giving a clean confirmation.",
       "underlyingComponents": [
         {
           "label": "Business quality",
           "weight": 20,
-          "score": 58
+          "score": 54
         },
         {
           "label": "Growth quality",
           "weight": 20,
-          "score": 23.75
+          "score": 63.75
         },
         {
           "label": "Financial strength",
           "weight": 15,
-          "score": 36
+          "score": 70
         },
         {
           "label": "Valuation reasonableness",
           "weight": 15,
-          "score": 92
+          "score": 65
         },
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 80
+          "score": 81
         },
         {
           "label": "Technical setup",
           "weight": 15,
-          "score": 69
+          "score": 16
         }
       ],
       "pullback": {
-        "score": 57,
-        "classification": "Waiting for Reclaim",
+        "score": 38,
+        "classification": "Falling Knife / Do Not DCA",
         "reasons": [
-          "meaningful pullback from the 52-week high",
-          "price is near the 50-day trend area",
-          "selloff volume is not extreme"
+          "selloff volume is not extreme",
+          "fundamentals still look intact from available data"
         ],
         "risks": [
+          "price is meaningfully below the 50-day average",
           "price is below the 200-day average",
-          "fundamental/risk profile needs confirmation before DCA"
+          "RSI is weak; wait for reclaim"
         ],
-        "distanceFrom52WeekHighPct": -24.2,
-        "distanceFrom50DayPct": -2.2,
-        "distanceFrom200DayPct": -7.9,
-        "rsi14": 58.5,
-        "volumeVs20Day": 1.17
-      }
-    },
-    {
-      "symbol": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "sector": "Consumer Cyclical",
-      "currentPrice": 246.82,
-      "decision": "Avoid - weak underlying",
-      "status": "Avoid",
-      "score": 31,
-      "leapsOpportunityScore": 31,
-      "underlyingScore": 57,
-      "riskScore": 81,
-      "pullbackClassification": "Waiting for Reclaim",
-      "dcaSuitability": "DCA Rejected / Wait",
-      "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
-      "bullCase": "Bull case: valuation is not fighting the story too hard.",
-      "bearCase": "Bear case: growth is not fully confirmed by the checklist, the chart is not giving a clean confirmation, fundamental quality still needs proof.",
-      "underlyingComponents": [
-        {
-          "label": "Business quality",
-          "weight": 20,
-          "score": 59
-        },
-        {
-          "label": "Growth quality",
-          "weight": 20,
-          "score": 43.75
-        },
-        {
-          "label": "Financial strength",
-          "weight": 15,
-          "score": 38
-        },
-        {
-          "label": "Valuation reasonableness",
-          "weight": 15,
-          "score": 73
-        },
-        {
-          "label": "Catalyst strength",
-          "weight": 15,
-          "score": 95
-        },
-        {
-          "label": "Technical setup",
-          "weight": 15,
-          "score": 34
-        }
-      ],
-      "pullback": {
-        "score": 47,
-        "classification": "Waiting for Reclaim",
-        "reasons": [
-          "meaningful pullback from the 52-week high",
-          "price is near the 50-day trend area"
-        ],
-        "risks": [
-          "price is below the 200-day average",
-          "recent volume is elevated; confirm the selloff is not company-specific",
-          "fundamental/risk profile needs confirmation before DCA"
-        ],
-        "distanceFrom52WeekHighPct": -14.1,
-        "distanceFrom50DayPct": -3.8,
-        "distanceFrom200DayPct": -0.4,
-        "rsi14": 35.4,
-        "volumeVs20Day": 1.36
+        "distanceFrom52WeekHighPct": -35.1,
+        "distanceFrom50DayPct": -15.2,
+        "distanceFrom200DayPct": -18,
+        "rsi14": 23.2,
+        "volumeVs20Day": 1.27
       }
     },
     {
@@ -900,7 +1299,7 @@
       "status": "Avoid",
       "score": 31,
       "leapsOpportunityScore": 31,
-      "underlyingScore": 57,
+      "underlyingScore": 56,
       "riskScore": 91,
       "pullbackClassification": "Falling Knife / Do Not DCA",
       "dcaSuitability": "DCA Rejected / Wait",
@@ -931,7 +1330,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 91
+          "score": 83
         },
         {
           "label": "Technical setup",
@@ -956,7 +1355,74 @@
         "distanceFrom50DayPct": -22,
         "distanceFrom200DayPct": -34.5,
         "rsi14": 23,
-        "volumeVs20Day": 1.04
+        "volumeVs20Day": 1.12
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "sector": "Consumer Cyclical",
+      "currentPrice": 246.82,
+      "decision": "Avoid - weak underlying",
+      "status": "Avoid",
+      "score": 30,
+      "leapsOpportunityScore": 30,
+      "underlyingScore": 55,
+      "riskScore": 82,
+      "pullbackClassification": "Waiting for Reclaim",
+      "dcaSuitability": "DCA Rejected / Wait",
+      "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
+      "bullCase": "Bull case: valuation is not fighting the story too hard.",
+      "bearCase": "Bear case: growth is not fully confirmed by the checklist, the chart is not giving a clean confirmation, fundamental quality still needs proof.",
+      "underlyingComponents": [
+        {
+          "label": "Business quality",
+          "weight": 20,
+          "score": 59
+        },
+        {
+          "label": "Growth quality",
+          "weight": 20,
+          "score": 43.75
+        },
+        {
+          "label": "Financial strength",
+          "weight": 15,
+          "score": 38
+        },
+        {
+          "label": "Valuation reasonableness",
+          "weight": 15,
+          "score": 73
+        },
+        {
+          "label": "Catalyst strength",
+          "weight": 15,
+          "score": 85
+        },
+        {
+          "label": "Technical setup",
+          "weight": 15,
+          "score": 34
+        }
+      ],
+      "pullback": {
+        "score": 47,
+        "classification": "Waiting for Reclaim",
+        "reasons": [
+          "meaningful pullback from the 52-week high",
+          "price is near the 50-day trend area"
+        ],
+        "risks": [
+          "price is below the 200-day average",
+          "recent volume is elevated; confirm the selloff is not company-specific",
+          "fundamental/risk profile needs confirmation before DCA"
+        ],
+        "distanceFrom52WeekHighPct": -14.1,
+        "distanceFrom50DayPct": -3.8,
+        "distanceFrom200DayPct": -0.4,
+        "rsi14": 35.4,
+        "volumeVs20Day": 1.4
       }
     },
     {
@@ -968,7 +1434,7 @@
       "status": "Avoid",
       "score": 29,
       "leapsOpportunityScore": 29,
-      "underlyingScore": 52,
+      "underlyingScore": 53,
       "riskScore": 83,
       "pullbackClassification": "Waiting for Reclaim",
       "dcaSuitability": "DCA Rejected / Wait",
@@ -999,7 +1465,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 78
+          "score": 82
         },
         {
           "label": "Technical setup",
@@ -1024,7 +1490,7 @@
         "distanceFrom50DayPct": -11.3,
         "distanceFrom200DayPct": -10.9,
         "rsi14": 17.9,
-        "volumeVs20Day": 1.65
+        "volumeVs20Day": 1.66
       }
     },
     {
@@ -1067,7 +1533,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 61
+          "score": 62
         },
         {
           "label": "Technical setup",
@@ -1090,9 +1556,76 @@
         ],
         "distanceFrom52WeekHighPct": -16.6,
         "distanceFrom50DayPct": -5.9,
-        "distanceFrom200DayPct": -2.8,
+        "distanceFrom200DayPct": -2.9,
         "rsi14": 22.1,
-        "volumeVs20Day": 1.5
+        "volumeVs20Day": 1.56
+      }
+    },
+    {
+      "symbol": "WFC",
+      "name": "Wells Fargo & Company",
+      "sector": "Financial Services",
+      "currentPrice": 78.62,
+      "decision": "Avoid - weak underlying",
+      "status": "Avoid",
+      "score": 29,
+      "leapsOpportunityScore": 29,
+      "underlyingScore": 52,
+      "riskScore": 83,
+      "pullbackClassification": "Waiting for Reclaim",
+      "dcaSuitability": "DCA Rejected / Wait",
+      "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
+      "bullCase": "Bull case: valuation is not fighting the story too hard.",
+      "bearCase": "Bear case: growth is not fully confirmed by the checklist, the chart is not giving a clean confirmation, fundamental quality still needs proof.",
+      "underlyingComponents": [
+        {
+          "label": "Business quality",
+          "weight": 20,
+          "score": 43
+        },
+        {
+          "label": "Growth quality",
+          "weight": 20,
+          "score": 35
+        },
+        {
+          "label": "Financial strength",
+          "weight": 15,
+          "score": 50
+        },
+        {
+          "label": "Valuation reasonableness",
+          "weight": 15,
+          "score": 84
+        },
+        {
+          "label": "Catalyst strength",
+          "weight": 15,
+          "score": 77
+        },
+        {
+          "label": "Technical setup",
+          "weight": 15,
+          "score": 34
+        }
+      ],
+      "pullback": {
+        "score": 44,
+        "classification": "Waiting for Reclaim",
+        "reasons": [
+          "meaningful pullback from the 52-week high",
+          "selloff volume is not extreme"
+        ],
+        "risks": [
+          "price is below the 200-day average",
+          "RSI is weak; wait for reclaim",
+          "fundamental/risk profile needs confirmation before DCA"
+        ],
+        "distanceFrom52WeekHighPct": -19.6,
+        "distanceFrom50DayPct": -6.2,
+        "distanceFrom200DayPct": -6.2,
+        "rsi14": 20.5,
+        "volumeVs20Day": 1.27
       }
     },
     {
@@ -1104,7 +1637,7 @@
       "status": "Avoid",
       "score": 28,
       "leapsOpportunityScore": 28,
-      "underlyingScore": 51,
+      "underlyingScore": 50,
       "riskScore": 84,
       "pullbackClassification": "Waiting for Reclaim",
       "dcaSuitability": "DCA Rejected / Wait",
@@ -1135,7 +1668,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 93
+          "score": 85
         },
         {
           "label": "Technical setup",
@@ -1163,73 +1696,6 @@
       }
     },
     {
-      "symbol": "WFC",
-      "name": "Wells Fargo & Company",
-      "sector": "Financial Services",
-      "currentPrice": 78.62,
-      "decision": "Avoid - weak underlying",
-      "status": "Avoid",
-      "score": 28,
-      "leapsOpportunityScore": 28,
-      "underlyingScore": 51,
-      "riskScore": 84,
-      "pullbackClassification": "Waiting for Reclaim",
-      "dcaSuitability": "DCA Rejected / Wait",
-      "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
-      "bullCase": "Bull case: valuation is not fighting the story too hard.",
-      "bearCase": "Bear case: growth is not fully confirmed by the checklist, the chart is not giving a clean confirmation, fundamental quality still needs proof.",
-      "underlyingComponents": [
-        {
-          "label": "Business quality",
-          "weight": 20,
-          "score": 42
-        },
-        {
-          "label": "Growth quality",
-          "weight": 20,
-          "score": 35
-        },
-        {
-          "label": "Financial strength",
-          "weight": 15,
-          "score": 50
-        },
-        {
-          "label": "Valuation reasonableness",
-          "weight": 15,
-          "score": 84
-        },
-        {
-          "label": "Catalyst strength",
-          "weight": 15,
-          "score": 75
-        },
-        {
-          "label": "Technical setup",
-          "weight": 15,
-          "score": 27
-        }
-      ],
-      "pullback": {
-        "score": 44,
-        "classification": "Waiting for Reclaim",
-        "reasons": [
-          "meaningful pullback from the 52-week high",
-          "selloff volume is not extreme"
-        ],
-        "risks": [
-          "price is below the 200-day average",
-          "RSI is weak; wait for reclaim",
-          "fundamental/risk profile needs confirmation before DCA"
-        ],
-        "distanceFrom52WeekHighPct": -19.6,
-        "distanceFrom50DayPct": -6.2,
-        "distanceFrom200DayPct": -6.2,
-        "rsi14": 20.5,
-        "volumeVs20Day": 1.23
-      }
-    },
-    {
       "symbol": "RIVN",
       "name": "Rivian Automotive, Inc.",
       "sector": "Consumer Cyclical",
@@ -1238,7 +1704,7 @@
       "status": "Avoid",
       "score": 28,
       "leapsOpportunityScore": 28,
-      "underlyingScore": 51,
+      "underlyingScore": 50,
       "riskScore": 94,
       "pullbackClassification": "Falling Knife / Do Not DCA",
       "dcaSuitability": "DCA Rejected / Wait",
@@ -1269,7 +1735,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 77
+          "score": 73
         },
         {
           "label": "Technical setup",
@@ -1294,7 +1760,72 @@
         "distanceFrom50DayPct": -22.6,
         "distanceFrom200DayPct": -30.3,
         "rsi14": 18.1,
-        "volumeVs20Day": 1.29
+        "volumeVs20Day": 1.3
+      }
+    },
+    {
+      "symbol": "UBER",
+      "name": "Uber Technologies, Inc.",
+      "sector": "Technology",
+      "currentPrice": 63.47,
+      "decision": "Avoid - weak underlying",
+      "status": "Avoid",
+      "score": 27,
+      "leapsOpportunityScore": 27,
+      "underlyingScore": 49,
+      "riskScore": 84,
+      "pullbackClassification": "Waiting for Reclaim",
+      "dcaSuitability": "DCA Rejected / Wait",
+      "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
+      "bullCase": "Bull case: valuation is not fighting the story too hard.",
+      "bearCase": "Bear case: growth is not fully confirmed by the checklist, the chart is not giving a clean confirmation, fundamental quality still needs proof.",
+      "underlyingComponents": [
+        {
+          "label": "Business quality",
+          "weight": 20,
+          "score": 55
+        },
+        {
+          "label": "Growth quality",
+          "weight": 20,
+          "score": 35
+        },
+        {
+          "label": "Financial strength",
+          "weight": 15,
+          "score": 30
+        },
+        {
+          "label": "Valuation reasonableness",
+          "weight": 15,
+          "score": 66
+        },
+        {
+          "label": "Catalyst strength",
+          "weight": 15,
+          "score": 86
+        },
+        {
+          "label": "Technical setup",
+          "weight": 15,
+          "score": 24
+        }
+      ],
+      "pullback": {
+        "score": 9,
+        "classification": "Waiting for Reclaim",
+        "reasons": [],
+        "risks": [
+          "price is below the 200-day average",
+          "RSI is weak; wait for reclaim",
+          "recent volume is elevated; confirm the selloff is not company-specific",
+          "fundamental/risk profile needs confirmation before DCA"
+        ],
+        "distanceFrom52WeekHighPct": -31.6,
+        "distanceFrom50DayPct": -8.4,
+        "distanceFrom200DayPct": -13.6,
+        "rsi14": 24.3,
+        "volumeVs20Day": 1.5
       }
     },
     {
@@ -1337,7 +1868,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 83
+          "score": 84
         },
         {
           "label": "Technical setup",
@@ -1362,7 +1893,7 @@
         "distanceFrom50DayPct": -31.9,
         "distanceFrom200DayPct": -35.1,
         "rsi14": 15.4,
-        "volumeVs20Day": 1.31
+        "volumeVs20Day": 1.32
       }
     },
     {
@@ -1414,89 +1945,22 @@
         }
       ],
       "pullback": {
-        "score": 15,
+        "score": 5,
         "classification": "Falling Knife / Do Not DCA",
-        "reasons": [
-          "selloff volume is not extreme"
-        ],
+        "reasons": [],
         "risks": [
           "drawdown is deep enough to question the thesis",
           "price is meaningfully below the 50-day average",
           "price is below the 200-day average",
           "RSI is weak; wait for reclaim",
+          "recent volume is elevated; confirm the selloff is not company-specific",
           "fundamental/risk profile needs confirmation before DCA"
         ],
         "distanceFrom52WeekHighPct": -64,
         "distanceFrom50DayPct": -36.3,
         "distanceFrom200DayPct": -38.3,
         "rsi14": 25.3,
-        "volumeVs20Day": 1.33
-      }
-    },
-    {
-      "symbol": "UBER",
-      "name": "Uber Technologies, Inc.",
-      "sector": "Technology",
-      "currentPrice": 63.47,
-      "decision": "Avoid - weak underlying",
-      "status": "Avoid",
-      "score": 26,
-      "leapsOpportunityScore": 26,
-      "underlyingScore": 48,
-      "riskScore": 85,
-      "pullbackClassification": "Waiting for Reclaim",
-      "dcaSuitability": "DCA Rejected / Wait",
-      "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
-      "bullCase": "Bull case: valuation is not fighting the story too hard.",
-      "bearCase": "Bear case: growth is not fully confirmed by the checklist, the chart is not giving a clean confirmation, fundamental quality still needs proof.",
-      "underlyingComponents": [
-        {
-          "label": "Business quality",
-          "weight": 20,
-          "score": 55
-        },
-        {
-          "label": "Growth quality",
-          "weight": 20,
-          "score": 35
-        },
-        {
-          "label": "Financial strength",
-          "weight": 15,
-          "score": 30
-        },
-        {
-          "label": "Valuation reasonableness",
-          "weight": 15,
-          "score": 58
-        },
-        {
-          "label": "Catalyst strength",
-          "weight": 15,
-          "score": 86
-        },
-        {
-          "label": "Technical setup",
-          "weight": 15,
-          "score": 24
-        }
-      ],
-      "pullback": {
-        "score": 19,
-        "classification": "Waiting for Reclaim",
-        "reasons": [
-          "selloff volume is not extreme"
-        ],
-        "risks": [
-          "price is below the 200-day average",
-          "RSI is weak; wait for reclaim",
-          "fundamental/risk profile needs confirmation before DCA"
-        ],
-        "distanceFrom52WeekHighPct": -31.6,
-        "distanceFrom50DayPct": -8.4,
-        "distanceFrom200DayPct": -13.5,
-        "rsi14": 24.3,
-        "volumeVs20Day": 1.34
+        "volumeVs20Day": 1.35
       }
     },
     {
@@ -1539,7 +2003,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 75
+          "score": 71
         },
         {
           "label": "Technical setup",
@@ -1568,15 +2032,15 @@
       }
     },
     {
-      "symbol": "COIN",
-      "name": "Coinbase Global, Inc.",
-      "sector": "Financial Services",
-      "currentPrice": 101.97,
+      "symbol": "SNAP",
+      "name": "Snap Inc.",
+      "sector": "Communication Services",
+      "currentPrice": 4.55,
       "decision": "Avoid - weak underlying",
       "status": "Avoid",
       "score": 25,
       "leapsOpportunityScore": 25,
-      "underlyingScore": 46,
+      "underlyingScore": 45,
       "riskScore": 96,
       "pullbackClassification": "Falling Knife / Do Not DCA",
       "dcaSuitability": "DCA Rejected / Wait",
@@ -1587,7 +2051,7 @@
         {
           "label": "Business quality",
           "weight": 20,
-          "score": 34
+          "score": 32
         },
         {
           "label": "Growth quality",
@@ -1597,41 +2061,42 @@
         {
           "label": "Financial strength",
           "weight": 15,
-          "score": 39
+          "score": 30
         },
         {
           "label": "Valuation reasonableness",
           "weight": 15,
-          "score": 57
+          "score": 72
         },
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 88
+          "score": 64
         },
         {
           "label": "Technical setup",
           "weight": 15,
-          "score": 16
+          "score": 34
         }
       ],
       "pullback": {
-        "score": 5,
+        "score": 15,
         "classification": "Falling Knife / Do Not DCA",
-        "reasons": [],
+        "reasons": [
+          "selloff volume is not extreme"
+        ],
         "risks": [
           "drawdown is deep enough to question the thesis",
           "price is meaningfully below the 50-day average",
           "price is below the 200-day average",
           "RSI is weak; wait for reclaim",
-          "recent volume is elevated; confirm the selloff is not company-specific",
           "fundamental/risk profile needs confirmation before DCA"
         ],
-        "distanceFrom52WeekHighPct": -64.2,
-        "distanceFrom50DayPct": -33,
-        "distanceFrom200DayPct": -43.9,
-        "rsi14": 13.9,
-        "volumeVs20Day": 1.46
+        "distanceFrom52WeekHighPct": -49.8,
+        "distanceFrom50DayPct": -17.6,
+        "distanceFrom200DayPct": -21.4,
+        "rsi14": 29.1,
+        "volumeVs20Day": 1.26
       }
     },
     {
@@ -1643,7 +2108,7 @@
       "status": "Avoid",
       "score": 24,
       "leapsOpportunityScore": 24,
-      "underlyingScore": 44,
+      "underlyingScore": 43,
       "riskScore": 79,
       "pullbackClassification": "Healthy Pullback",
       "dcaSuitability": "DCA Rejected / Wait",
@@ -1674,7 +2139,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 67
+          "score": 66
         },
         {
           "label": "Technical setup",
@@ -1697,9 +2162,9 @@
         ],
         "distanceFrom52WeekHighPct": -12.8,
         "distanceFrom50DayPct": -4.5,
-        "distanceFrom200DayPct": 0.8,
+        "distanceFrom200DayPct": 0.7,
         "rsi14": 19.6,
-        "volumeVs20Day": 1
+        "volumeVs20Day": 1.01
       }
     },
     {
@@ -1742,7 +2207,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 83
+          "score": 84
         },
         {
           "label": "Technical setup",
@@ -1751,46 +2216,46 @@
         }
       ],
       "pullback": {
-        "score": 50,
+        "score": 40,
         "classification": "Waiting for Reclaim",
         "reasons": [
-          "meaningful pullback from the 52-week high",
-          "selloff volume is not extreme"
+          "meaningful pullback from the 52-week high"
         ],
         "risks": [
           "price is meaningfully below the 50-day average",
           "price is below the 200-day average",
           "RSI is weak; wait for reclaim",
+          "recent volume is elevated; confirm the selloff is not company-specific",
           "fundamental/risk profile needs confirmation before DCA"
         ],
         "distanceFrom52WeekHighPct": -27.9,
         "distanceFrom50DayPct": -10.6,
-        "distanceFrom200DayPct": -13.6,
+        "distanceFrom200DayPct": -13.7,
         "rsi14": 21.1,
-        "volumeVs20Day": 1.33
+        "volumeVs20Day": 1.41
       }
     },
     {
-      "symbol": "SNAP",
-      "name": "Snap Inc.",
-      "sector": "Communication Services",
-      "currentPrice": 4.55,
+      "symbol": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "sector": "Financial Services",
+      "currentPrice": 101.97,
       "decision": "Avoid - weak underlying",
       "status": "Avoid",
       "score": 24,
       "leapsOpportunityScore": 24,
       "underlyingScore": 44,
-      "riskScore": 97,
+      "riskScore": 98,
       "pullbackClassification": "Falling Knife / Do Not DCA",
       "dcaSuitability": "DCA Rejected / Wait",
       "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
-      "bullCase": "Bull case: valuation is not fighting the story too hard.",
-      "bearCase": "Bear case: growth is not fully confirmed by the checklist, the chart is not giving a clean confirmation, fundamental quality still needs proof.",
+      "bullCase": "Bull case: the setup needs more proof before it becomes compelling.",
+      "bearCase": "Bear case: growth is not fully confirmed by the checklist, the chart is not giving a clean confirmation, valuation or missing valuation support can limit upside, fundamental quality still needs proof.",
       "underlyingComponents": [
         {
           "label": "Business quality",
           "weight": 20,
-          "score": 32
+          "score": 34
         },
         {
           "label": "Growth quality",
@@ -1800,42 +2265,41 @@
         {
           "label": "Financial strength",
           "weight": 15,
-          "score": 30
+          "score": 39
         },
         {
           "label": "Valuation reasonableness",
           "weight": 15,
-          "score": 72
+          "score": 45
         },
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 58
+          "score": 90
         },
         {
           "label": "Technical setup",
           "weight": 15,
-          "score": 34
+          "score": 16
         }
       ],
       "pullback": {
-        "score": 15,
+        "score": 5,
         "classification": "Falling Knife / Do Not DCA",
-        "reasons": [
-          "selloff volume is not extreme"
-        ],
+        "reasons": [],
         "risks": [
           "drawdown is deep enough to question the thesis",
           "price is meaningfully below the 50-day average",
           "price is below the 200-day average",
           "RSI is weak; wait for reclaim",
+          "recent volume is elevated; confirm the selloff is not company-specific",
           "fundamental/risk profile needs confirmation before DCA"
         ],
-        "distanceFrom52WeekHighPct": -49.8,
-        "distanceFrom50DayPct": -17.6,
-        "distanceFrom200DayPct": -21.3,
-        "rsi14": 29.1,
-        "volumeVs20Day": 1.26
+        "distanceFrom52WeekHighPct": -64.2,
+        "distanceFrom50DayPct": -33,
+        "distanceFrom200DayPct": -43.9,
+        "rsi14": 13.9,
+        "volumeVs20Day": 1.53
       }
     },
     {
@@ -1847,8 +2311,8 @@
       "status": "Avoid",
       "score": 24,
       "leapsOpportunityScore": 24,
-      "underlyingScore": 44,
-      "riskScore": 98,
+      "underlyingScore": 43,
+      "riskScore": 99,
       "pullbackClassification": "Falling Knife / Do Not DCA",
       "dcaSuitability": "DCA Rejected / Wait",
       "reason": "Underlying stock quality is below 70, so the desk does not analyze LEAPS calls.",
@@ -1878,7 +2342,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 80
+          "score": 73
         },
         {
           "label": "Technical setup",
@@ -1903,7 +2367,7 @@
         "distanceFrom50DayPct": -22.6,
         "distanceFrom200DayPct": -35.4,
         "rsi14": 19.1,
-        "volumeVs20Day": 0.81
+        "volumeVs20Day": 0.85
       }
     },
     {
@@ -1915,7 +2379,7 @@
       "status": "Avoid",
       "score": 21,
       "leapsOpportunityScore": 21,
-      "underlyingScore": 38,
+      "underlyingScore": 39,
       "riskScore": 100,
       "pullbackClassification": "Falling Knife / Do Not DCA",
       "dcaSuitability": "DCA Rejected / Wait",
@@ -1946,7 +2410,7 @@
         {
           "label": "Catalyst strength",
           "weight": 15,
-          "score": 55
+          "score": 61
         },
         {
           "label": "Technical setup",
@@ -1969,9 +2433,9 @@
         ],
         "distanceFrom52WeekHighPct": -52.4,
         "distanceFrom50DayPct": -12.3,
-        "distanceFrom200DayPct": -25.8,
+        "distanceFrom200DayPct": -25.9,
         "rsi14": 21.9,
-        "volumeVs20Day": 1.29
+        "volumeVs20Day": 1.31
       }
     },
     {
@@ -2037,7 +2501,7 @@
         "distanceFrom50DayPct": -9.5,
         "distanceFrom200DayPct": -13.8,
         "rsi14": 20.6,
-        "volumeVs20Day": 1.27
+        "volumeVs20Day": 1.29
       }
     },
     {
