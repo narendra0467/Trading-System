@@ -476,11 +476,11 @@
     "tradeLog": [
       {
         "symbol": "NFLX",
-        "entryDate": "2022-12-12",
+        "entryDate": "2022-12-06",
         "exitDate": "2022-12-15",
-        "entry": 32,
-        "exit": 30.15,
-        "returnPct": -5.79,
+        "entry": 31.1,
+        "exit": 29.3,
+        "returnPct": -5.78,
         "exitReason": "stop"
       },
       {
@@ -784,10 +784,10 @@
   },
   {
     "symbol": "CIEN",
-    "trades": 17,
-    "winRate": 52.9,
-    "avgReturnPct": 4.21,
-    "profitFactor": 3.12,
+    "trades": 18,
+    "winRate": 50,
+    "avgReturnPct": 3.85,
+    "profitFactor": 2.93,
     "tradeLog": [
       {
         "symbol": "CIEN",
@@ -797,6 +797,15 @@
         "exit": 50.32,
         "returnPct": -0.91,
         "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "CIEN",
+        "entryDate": "2023-10-03",
+        "exitDate": "2023-10-04",
+        "entry": 46.68,
+        "exit": 45.64,
+        "returnPct": -2.22,
+        "exitReason": "stop"
       },
       {
         "symbol": "CIEN",
@@ -994,177 +1003,6 @@
         "entry": 235.92,
         "exit": 228.75,
         "returnPct": -3.04,
-        "exitReason": "trend_loss"
-      }
-    ]
-  },
-  {
-    "symbol": "CRWD",
-    "trades": 18,
-    "winRate": 55.6,
-    "avgReturnPct": 3.84,
-    "profitFactor": 2.66,
-    "tradeLog": [
-      {
-        "symbol": "CRWD",
-        "entryDate": "2023-06-16",
-        "exitDate": "2023-06-20",
-        "entry": 40.53,
-        "exit": 37.77,
-        "returnPct": -6.81,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2023-07-27",
-        "exitDate": "2023-08-04",
-        "entry": 39.24,
-        "exit": 37.62,
-        "returnPct": -4.12,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2023-09-07",
-        "exitDate": "2023-09-25",
-        "entry": 41.1,
-        "exit": 39.98,
-        "returnPct": -2.73,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2023-11-02",
-        "exitDate": "2023-11-10",
-        "entry": 45.22,
-        "exit": 48.91,
-        "returnPct": 8.16,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2024-01-09",
-        "exitDate": "2024-01-11",
-        "entry": 66.42,
-        "exit": 70.76,
-        "returnPct": 6.53,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2024-02-27",
-        "exitDate": "2024-03-05",
-        "entry": 80.85,
-        "exit": 74.18,
-        "returnPct": -8.25,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2024-06-06",
-        "exitDate": "2024-07-08",
-        "entry": 85.73,
-        "exit": 98.67,
-        "returnPct": 15.09,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2024-10-30",
-        "exitDate": "2024-10-31",
-        "entry": 77.88,
-        "exit": 73.91,
-        "returnPct": -5.09,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2024-12-05",
-        "exitDate": "2024-12-18",
-        "entry": 90.3,
-        "exit": 87.29,
-        "returnPct": -3.33,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2025-01-16",
-        "exitDate": "2025-01-28",
-        "entry": 91.57,
-        "exit": 100.68,
-        "returnPct": 9.96,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2025-04-30",
-        "exitDate": "2025-06-03",
-        "entry": 104.75,
-        "exit": 122.07,
-        "returnPct": 16.53,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2025-06-12",
-        "exitDate": "2025-07-10",
-        "entry": 118.5,
-        "exit": 121.78,
-        "returnPct": 2.76,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2025-10-10",
-        "exitDate": "2025-10-15",
-        "entry": 127.25,
-        "exit": 121.43,
-        "returnPct": -4.57,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2025-12-03",
-        "exitDate": "2025-12-03",
-        "entry": 124.5,
-        "exit": 126.89,
-        "returnPct": 1.92,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2026-06-12",
-        "exitDate": "2026-07-06",
-        "entry": 172.66,
-        "exit": 203.95,
-        "returnPct": 18.12,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2026-08-03",
-        "exitDate": "2026-08-05",
-        "entry": 194.04,
-        "exit": 218.21,
-        "returnPct": 12.45,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2026-09-15",
-        "exitDate": "2026-10-06",
-        "entry": 233,
-        "exit": 277.54,
-        "returnPct": 19.12,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "CRWD",
-        "entryDate": "2026-10-26",
-        "exitDate": "2026-11-02",
-        "entry": 259.06,
-        "exit": 241.81,
-        "returnPct": -6.66,
         "exitReason": "trend_loss"
       }
     ]
@@ -1436,6 +1274,186 @@
         "exit": 710.37,
         "returnPct": -3.48,
         "exitReason": "stop"
+      }
+    ]
+  },
+  {
+    "symbol": "CRWD",
+    "trades": 19,
+    "winRate": 52.6,
+    "avgReturnPct": 3.35,
+    "profitFactor": 2.35,
+    "tradeLog": [
+      {
+        "symbol": "CRWD",
+        "entryDate": "2022-08-26",
+        "exitDate": "2022-08-29",
+        "entry": 50.66,
+        "exit": 47.91,
+        "returnPct": -5.43,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2023-06-16",
+        "exitDate": "2023-06-20",
+        "entry": 40.53,
+        "exit": 37.77,
+        "returnPct": -6.81,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2023-07-27",
+        "exitDate": "2023-08-04",
+        "entry": 39.24,
+        "exit": 37.62,
+        "returnPct": -4.12,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2023-09-07",
+        "exitDate": "2023-09-25",
+        "entry": 41.1,
+        "exit": 39.98,
+        "returnPct": -2.73,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2023-11-02",
+        "exitDate": "2023-11-10",
+        "entry": 45.22,
+        "exit": 48.91,
+        "returnPct": 8.16,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2024-01-09",
+        "exitDate": "2024-01-11",
+        "entry": 66.42,
+        "exit": 70.76,
+        "returnPct": 6.53,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2024-02-27",
+        "exitDate": "2024-03-05",
+        "entry": 80.85,
+        "exit": 74.18,
+        "returnPct": -8.25,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2024-06-06",
+        "exitDate": "2024-07-08",
+        "entry": 85.73,
+        "exit": 98.67,
+        "returnPct": 15.09,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2024-10-30",
+        "exitDate": "2024-10-31",
+        "entry": 77.88,
+        "exit": 73.91,
+        "returnPct": -5.09,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2024-12-05",
+        "exitDate": "2024-12-18",
+        "entry": 90.3,
+        "exit": 87.29,
+        "returnPct": -3.33,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2025-01-16",
+        "exitDate": "2025-01-28",
+        "entry": 91.57,
+        "exit": 100.68,
+        "returnPct": 9.96,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2025-04-30",
+        "exitDate": "2025-06-03",
+        "entry": 104.75,
+        "exit": 122.07,
+        "returnPct": 16.53,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2025-06-12",
+        "exitDate": "2025-07-10",
+        "entry": 118.5,
+        "exit": 121.78,
+        "returnPct": 2.76,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2025-10-10",
+        "exitDate": "2025-10-15",
+        "entry": 127.25,
+        "exit": 121.43,
+        "returnPct": -4.57,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2025-12-03",
+        "exitDate": "2025-12-03",
+        "entry": 124.5,
+        "exit": 126.89,
+        "returnPct": 1.92,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2026-06-12",
+        "exitDate": "2026-07-06",
+        "entry": 172.66,
+        "exit": 203.95,
+        "returnPct": 18.12,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2026-08-03",
+        "exitDate": "2026-08-05",
+        "entry": 194.04,
+        "exit": 218.21,
+        "returnPct": 12.45,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2026-09-15",
+        "exitDate": "2026-10-06",
+        "entry": 233,
+        "exit": 277.54,
+        "returnPct": 19.12,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "CRWD",
+        "entryDate": "2026-10-26",
+        "exitDate": "2026-11-02",
+        "entry": 259.06,
+        "exit": 241.81,
+        "returnPct": -6.66,
+        "exitReason": "trend_loss"
       }
     ]
   },
@@ -2610,6 +2628,114 @@
     ]
   },
   {
+    "symbol": "CELH",
+    "trades": 11,
+    "winRate": 45.5,
+    "avgReturnPct": 2.63,
+    "profitFactor": 2.02,
+    "tradeLog": [
+      {
+        "symbol": "CELH",
+        "entryDate": "2022-07-26",
+        "exitDate": "2022-08-01",
+        "entry": 27.66,
+        "exit": 33.32,
+        "returnPct": 20.45,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "CELH",
+        "entryDate": "2022-09-09",
+        "exitDate": "2022-09-16",
+        "entry": 35.4,
+        "exit": 33.57,
+        "returnPct": -5.19,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "CELH",
+        "entryDate": "2022-11-25",
+        "exitDate": "2022-12-15",
+        "entry": 34.58,
+        "exit": 35.71,
+        "returnPct": 3.27,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "CELH",
+        "entryDate": "2023-01-12",
+        "exitDate": "2023-01-18",
+        "entry": 35.66,
+        "exit": 34.08,
+        "returnPct": -4.42,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "CELH",
+        "entryDate": "2023-06-02",
+        "exitDate": "2023-06-23",
+        "entry": 45.42,
+        "exit": 50.26,
+        "returnPct": 10.65,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "CELH",
+        "entryDate": "2023-07-11",
+        "exitDate": "2023-07-11",
+        "entry": 49.69,
+        "exit": 47.47,
+        "returnPct": -4.47,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "CELH",
+        "entryDate": "2024-04-08",
+        "exitDate": "2024-04-15",
+        "entry": 83.97,
+        "exit": 77.04,
+        "returnPct": -8.26,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "CELH",
+        "entryDate": "2025-05-14",
+        "exitDate": "2025-05-21",
+        "entry": 37.99,
+        "exit": 36.58,
+        "returnPct": -3.71,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "CELH",
+        "entryDate": "2025-06-25",
+        "exitDate": "2025-07-16",
+        "entry": 45.51,
+        "exit": 44.45,
+        "returnPct": -2.33,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "CELH",
+        "entryDate": "2025-08-08",
+        "exitDate": "2025-08-18",
+        "entry": 51.15,
+        "exit": 58.66,
+        "returnPct": 14.68,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "CELH",
+        "entryDate": "2025-09-30",
+        "exitDate": "2025-10-09",
+        "entry": 58.66,
+        "exit": 63.53,
+        "returnPct": 8.31,
+        "exitReason": "target"
+      }
+    ]
+  },
+  {
     "symbol": "TSM",
     "trades": 25,
     "winRate": 40,
@@ -3324,16 +3450,16 @@
     "symbol": "HIMS",
     "trades": 18,
     "winRate": 38.9,
-    "avgReturnPct": 3.52,
-    "profitFactor": 1.86,
+    "avgReturnPct": 3.44,
+    "profitFactor": 1.84,
     "tradeLog": [
       {
         "symbol": "HIMS",
-        "entryDate": "2022-08-01",
-        "exitDate": "2022-08-15",
-        "entry": 6.11,
-        "exit": 7.24,
-        "returnPct": 18.43,
+        "entryDate": "2022-07-29",
+        "exitDate": "2022-08-11",
+        "entry": 6.1,
+        "exit": 7.14,
+        "returnPct": 17.1,
         "exitReason": "target"
       },
       {
@@ -3861,6 +3987,186 @@
     ]
   },
   {
+    "symbol": "NTNX",
+    "trades": 19,
+    "winRate": 42.1,
+    "avgReturnPct": 1.33,
+    "profitFactor": 1.66,
+    "tradeLog": [
+      {
+        "symbol": "NTNX",
+        "entryDate": "2022-10-21",
+        "exitDate": "2022-11-25",
+        "entry": 26.5,
+        "exit": 28.71,
+        "returnPct": 8.34,
+        "exitReason": "time"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2022-11-28",
+        "exitDate": "2022-11-29",
+        "entry": 28.6,
+        "exit": 27.27,
+        "returnPct": -4.65,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2023-07-24",
+        "exitDate": "2023-08-02",
+        "entry": 29.4,
+        "exit": 29.11,
+        "returnPct": -0.99,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2023-08-29",
+        "exitDate": "2023-09-01",
+        "entry": 30.75,
+        "exit": 33.65,
+        "returnPct": 9.44,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2023-10-06",
+        "exitDate": "2023-10-11",
+        "entry": 34.66,
+        "exit": 38.31,
+        "returnPct": 10.53,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2023-11-13",
+        "exitDate": "2023-11-30",
+        "entry": 38.8,
+        "exit": 42.13,
+        "returnPct": 8.58,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2024-01-09",
+        "exitDate": "2024-01-12",
+        "entry": 46.31,
+        "exit": 50.25,
+        "returnPct": 8.5,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2024-02-15",
+        "exitDate": "2024-02-21",
+        "entry": 58.04,
+        "exit": 54.92,
+        "returnPct": -5.38,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2024-03-25",
+        "exitDate": "2024-03-27",
+        "entry": 64.01,
+        "exit": 61.06,
+        "returnPct": -4.6,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2024-04-30",
+        "exitDate": "2024-04-30",
+        "entry": 62.23,
+        "exit": 60.79,
+        "returnPct": -2.31,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2024-09-20",
+        "exitDate": "2024-09-30",
+        "entry": 58.84,
+        "exit": 59.25,
+        "returnPct": 0.7,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2024-10-29",
+        "exitDate": "2024-11-07",
+        "entry": 64.35,
+        "exit": 69.52,
+        "returnPct": 8.04,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2024-12-05",
+        "exitDate": "2024-12-09",
+        "entry": 68.12,
+        "exit": 65.51,
+        "returnPct": -3.83,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2025-02-05",
+        "exitDate": "2025-02-21",
+        "entry": 70.94,
+        "exit": 69.74,
+        "returnPct": -1.69,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2025-03-18",
+        "exitDate": "2025-03-18",
+        "entry": 70.74,
+        "exit": 69.15,
+        "returnPct": -2.25,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2025-06-06",
+        "exitDate": "2025-06-10",
+        "entry": 76.74,
+        "exit": 74.61,
+        "returnPct": -2.78,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2026-07-27",
+        "exitDate": "2026-08-04",
+        "entry": 56.34,
+        "exit": 61.67,
+        "returnPct": 9.45,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2026-08-31",
+        "exitDate": "2026-09-10",
+        "entry": 68.76,
+        "exit": 65.42,
+        "returnPct": -4.86,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "NTNX",
+        "entryDate": "2026-10-26",
+        "exitDate": "2026-10-30",
+        "entry": 71.41,
+        "exit": 67.85,
+        "returnPct": -4.98,
+        "exitReason": "stop"
+      }
+    ]
+  },
+  {
     "symbol": "FLEX",
     "trades": 23,
     "winRate": 43.5,
@@ -4073,285 +4379,6 @@
         "exit": 139.49,
         "returnPct": -4.06,
         "exitReason": "trend_loss"
-      }
-    ]
-  },
-  {
-    "symbol": "CELH",
-    "trades": 11,
-    "winRate": 45.5,
-    "avgReturnPct": 1.8,
-    "profitFactor": 1.56,
-    "tradeLog": [
-      {
-        "symbol": "CELH",
-        "entryDate": "2022-07-21",
-        "exitDate": "2022-08-01",
-        "entry": 27.38,
-        "exit": 32.29,
-        "returnPct": 17.95,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "CELH",
-        "entryDate": "2022-08-25",
-        "exitDate": "2022-08-30",
-        "entry": 38.66,
-        "exit": 34.06,
-        "returnPct": -11.91,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "CELH",
-        "entryDate": "2022-11-25",
-        "exitDate": "2022-12-15",
-        "entry": 34.58,
-        "exit": 35.71,
-        "returnPct": 3.27,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "CELH",
-        "entryDate": "2023-01-12",
-        "exitDate": "2023-01-18",
-        "entry": 35.66,
-        "exit": 34.08,
-        "returnPct": -4.42,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "CELH",
-        "entryDate": "2023-06-02",
-        "exitDate": "2023-06-23",
-        "entry": 45.42,
-        "exit": 50.26,
-        "returnPct": 10.65,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "CELH",
-        "entryDate": "2023-07-11",
-        "exitDate": "2023-07-11",
-        "entry": 49.69,
-        "exit": 47.47,
-        "returnPct": -4.47,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "CELH",
-        "entryDate": "2024-04-08",
-        "exitDate": "2024-04-15",
-        "entry": 83.97,
-        "exit": 77.04,
-        "returnPct": -8.26,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "CELH",
-        "entryDate": "2025-05-14",
-        "exitDate": "2025-05-21",
-        "entry": 37.99,
-        "exit": 36.58,
-        "returnPct": -3.71,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "CELH",
-        "entryDate": "2025-06-25",
-        "exitDate": "2025-07-16",
-        "entry": 45.51,
-        "exit": 44.45,
-        "returnPct": -2.33,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "CELH",
-        "entryDate": "2025-08-08",
-        "exitDate": "2025-08-18",
-        "entry": 51.15,
-        "exit": 58.66,
-        "returnPct": 14.68,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "CELH",
-        "entryDate": "2025-09-30",
-        "exitDate": "2025-10-09",
-        "entry": 58.66,
-        "exit": 63.53,
-        "returnPct": 8.31,
-        "exitReason": "target"
-      }
-    ]
-  },
-  {
-    "symbol": "NTNX",
-    "trades": 18,
-    "winRate": 38.9,
-    "avgReturnPct": 1.1,
-    "profitFactor": 1.56,
-    "tradeLog": [
-      {
-        "symbol": "NTNX",
-        "entryDate": "2022-11-11",
-        "exitDate": "2022-11-29",
-        "entry": 27.63,
-        "exit": 27.14,
-        "returnPct": -1.77,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2023-07-24",
-        "exitDate": "2023-08-02",
-        "entry": 29.4,
-        "exit": 29.11,
-        "returnPct": -0.99,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2023-08-29",
-        "exitDate": "2023-09-01",
-        "entry": 30.75,
-        "exit": 33.65,
-        "returnPct": 9.44,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2023-10-06",
-        "exitDate": "2023-10-11",
-        "entry": 34.66,
-        "exit": 38.31,
-        "returnPct": 10.53,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2023-11-13",
-        "exitDate": "2023-11-30",
-        "entry": 38.8,
-        "exit": 42.13,
-        "returnPct": 8.58,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2024-01-09",
-        "exitDate": "2024-01-12",
-        "entry": 46.31,
-        "exit": 50.25,
-        "returnPct": 8.5,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2024-02-15",
-        "exitDate": "2024-02-21",
-        "entry": 58.04,
-        "exit": 54.92,
-        "returnPct": -5.38,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2024-03-25",
-        "exitDate": "2024-03-27",
-        "entry": 64.01,
-        "exit": 61.06,
-        "returnPct": -4.6,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2024-04-30",
-        "exitDate": "2024-04-30",
-        "entry": 62.23,
-        "exit": 60.79,
-        "returnPct": -2.31,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2024-09-20",
-        "exitDate": "2024-09-30",
-        "entry": 58.84,
-        "exit": 59.25,
-        "returnPct": 0.7,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2024-10-29",
-        "exitDate": "2024-11-07",
-        "entry": 64.35,
-        "exit": 69.52,
-        "returnPct": 8.04,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2024-12-05",
-        "exitDate": "2024-12-09",
-        "entry": 68.12,
-        "exit": 65.51,
-        "returnPct": -3.83,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2025-02-05",
-        "exitDate": "2025-02-21",
-        "entry": 70.94,
-        "exit": 69.74,
-        "returnPct": -1.69,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2025-03-18",
-        "exitDate": "2025-03-18",
-        "entry": 70.74,
-        "exit": 69.15,
-        "returnPct": -2.25,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2025-06-06",
-        "exitDate": "2025-06-10",
-        "entry": 76.74,
-        "exit": 74.61,
-        "returnPct": -2.78,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2026-07-27",
-        "exitDate": "2026-08-04",
-        "entry": 56.34,
-        "exit": 61.67,
-        "returnPct": 9.45,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2026-08-31",
-        "exitDate": "2026-09-10",
-        "entry": 68.76,
-        "exit": 65.42,
-        "returnPct": -4.86,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "NTNX",
-        "entryDate": "2026-10-26",
-        "exitDate": "2026-10-30",
-        "entry": 71.41,
-        "exit": 67.85,
-        "returnPct": -4.98,
-        "exitReason": "stop"
       }
     ]
   },
@@ -5166,6 +5193,78 @@
     ]
   },
   {
+    "symbol": "ARM",
+    "trades": 7,
+    "winRate": 42.9,
+    "avgReturnPct": 1.39,
+    "profitFactor": 1.35,
+    "tradeLog": [
+      {
+        "symbol": "ARM",
+        "entryDate": "2024-07-05",
+        "exitDate": "2024-07-17",
+        "entry": 172,
+        "exit": 161.7,
+        "returnPct": -5.99,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "ARM",
+        "entryDate": "2024-10-14",
+        "exitDate": "2024-10-23",
+        "entry": 153.1,
+        "exit": 142.7,
+        "returnPct": -6.79,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "ARM",
+        "entryDate": "2025-02-03",
+        "exitDate": "2025-02-12",
+        "entry": 153.55,
+        "exit": 155.41,
+        "returnPct": 1.21,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "ARM",
+        "entryDate": "2025-07-17",
+        "exitDate": "2025-07-31",
+        "entry": 157.11,
+        "exit": 145.11,
+        "returnPct": -7.64,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "ARM",
+        "entryDate": "2025-10-28",
+        "exitDate": "2025-11-04",
+        "entry": 178.01,
+        "exit": 165.26,
+        "returnPct": -7.16,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "ARM",
+        "entryDate": "2026-04-14",
+        "exitDate": "2026-04-22",
+        "entry": 161.03,
+        "exit": 186.49,
+        "returnPct": 15.81,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "ARM",
+        "entryDate": "2026-05-20",
+        "exitDate": "2026-05-21",
+        "entry": 226.54,
+        "exit": 272.44,
+        "returnPct": 20.26,
+        "exitReason": "target"
+      }
+    ]
+  },
+  {
     "symbol": "SNOW",
     "trades": 13,
     "winRate": 38.5,
@@ -5625,289 +5724,19 @@
     ]
   },
   {
-    "symbol": "PANW",
-    "trades": 21,
-    "winRate": 38.1,
-    "avgReturnPct": 0.48,
-    "profitFactor": 1.23,
-    "tradeLog": [
-      {
-        "symbol": "PANW",
-        "entryDate": "2022-09-13",
-        "exitDate": "2022-09-14",
-        "entry": 92.33,
-        "exit": 90.5,
-        "returnPct": -1.98,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2023-03-17",
-        "exitDate": "2023-04-20",
-        "entry": 94.83,
-        "exit": 96.14,
-        "returnPct": 1.37,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2023-05-09",
-        "exitDate": "2023-05-18",
-        "entry": 96.32,
-        "exit": 94.86,
-        "returnPct": -1.52,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2023-06-14",
-        "exitDate": "2023-06-28",
-        "entry": 116.33,
-        "exit": 127.3,
-        "returnPct": 9.43,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2023-07-27",
-        "exitDate": "2023-08-02",
-        "entry": 124,
-        "exit": 117.39,
-        "returnPct": -5.33,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2023-11-03",
-        "exitDate": "2023-11-03",
-        "entry": 122.26,
-        "exit": 121.31,
-        "returnPct": -0.78,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2024-01-10",
-        "exitDate": "2024-01-11",
-        "entry": 152.6,
-        "exit": 161.47,
-        "returnPct": 5.81,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2024-05-28",
-        "exitDate": "2024-05-29",
-        "entry": 160.05,
-        "exit": 153.25,
-        "returnPct": -4.25,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2024-07-16",
-        "exitDate": "2024-07-18",
-        "entry": 170.3,
-        "exit": 163.13,
-        "returnPct": -4.21,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2024-08-22",
-        "exitDate": "2024-09-04",
-        "entry": 179.68,
-        "exit": 170.13,
-        "returnPct": -5.31,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2024-10-01",
-        "exitDate": "2024-10-01",
-        "entry": 170.8,
-        "exit": 168.72,
-        "returnPct": -1.22,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2024-11-06",
-        "exitDate": "2024-11-08",
-        "entry": 189,
-        "exit": 196.52,
-        "returnPct": 3.98,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2024-12-12",
-        "exitDate": "2024-12-18",
-        "entry": 198.55,
-        "exit": 191.06,
-        "returnPct": -3.77,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2025-06-02",
-        "exitDate": "2025-07-01",
-        "entry": 192.14,
-        "exit": 197.58,
-        "returnPct": 2.83,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2025-07-09",
-        "exitDate": "2025-07-10",
-        "entry": 204.8,
-        "exit": 197.15,
-        "returnPct": -3.74,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2025-10-07",
-        "exitDate": "2025-10-15",
-        "entry": 213.23,
-        "exit": 205.31,
-        "returnPct": -3.71,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2025-11-11",
-        "exitDate": "2025-11-13",
-        "entry": 216.94,
-        "exit": 209.27,
-        "returnPct": -3.53,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2026-06-12",
-        "exitDate": "2026-06-29",
-        "entry": 276.94,
-        "exit": 323.74,
-        "returnPct": 16.9,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2026-08-03",
-        "exitDate": "2026-08-05",
-        "entry": 336.49,
-        "exit": 376.4,
-        "returnPct": 11.86,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2026-09-15",
-        "exitDate": "2026-10-14",
-        "entry": 368.43,
-        "exit": 375.04,
-        "returnPct": 1.79,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "PANW",
-        "entryDate": "2026-10-26",
-        "exitDate": "2026-10-30",
-        "entry": 384.19,
-        "exit": 367.07,
-        "returnPct": -4.46,
-        "exitReason": "stop"
-      }
-    ]
-  },
-  {
-    "symbol": "ARM",
-    "trades": 7,
-    "winRate": 28.6,
-    "avgReturnPct": 0.86,
-    "profitFactor": 1.2,
-    "tradeLog": [
-      {
-        "symbol": "ARM",
-        "entryDate": "2024-07-05",
-        "exitDate": "2024-07-17",
-        "entry": 172,
-        "exit": 161.7,
-        "returnPct": -5.99,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "ARM",
-        "entryDate": "2024-10-29",
-        "exitDate": "2024-10-31",
-        "entry": 150,
-        "exit": 142.99,
-        "returnPct": -4.67,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "ARM",
-        "entryDate": "2025-02-05",
-        "exitDate": "2025-02-12",
-        "entry": 162.94,
-        "exit": 155.41,
-        "returnPct": -4.62,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "ARM",
-        "entryDate": "2025-07-17",
-        "exitDate": "2025-07-31",
-        "entry": 157.11,
-        "exit": 145.11,
-        "returnPct": -7.64,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "ARM",
-        "entryDate": "2025-10-28",
-        "exitDate": "2025-11-04",
-        "entry": 178.01,
-        "exit": 165.26,
-        "returnPct": -7.16,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "ARM",
-        "entryDate": "2026-04-14",
-        "exitDate": "2026-04-22",
-        "entry": 161.03,
-        "exit": 186.49,
-        "returnPct": 15.81,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "ARM",
-        "entryDate": "2026-05-20",
-        "exitDate": "2026-05-21",
-        "entry": 226.54,
-        "exit": 272.44,
-        "returnPct": 20.26,
-        "exitReason": "target"
-      }
-    ]
-  },
-  {
     "symbol": "LLY",
     "trades": 21,
     "winRate": 38.1,
-    "avgReturnPct": 0.37,
-    "profitFactor": 1.2,
+    "avgReturnPct": 0.34,
+    "profitFactor": 1.19,
     "tradeLog": [
       {
         "symbol": "LLY",
-        "entryDate": "2022-07-22",
+        "entryDate": "2022-07-25",
         "exitDate": "2022-08-01",
-        "entry": 326.95,
+        "entry": 328.75,
         "exit": 324.15,
-        "returnPct": -0.86,
+        "returnPct": -1.4,
         "exitReason": "trend_loss"
       },
       {
@@ -6205,6 +6034,204 @@
         "entry": 54.13,
         "exit": 53.1,
         "returnPct": -1.9,
+        "exitReason": "stop"
+      }
+    ]
+  },
+  {
+    "symbol": "PANW",
+    "trades": 21,
+    "winRate": 38.1,
+    "avgReturnPct": 0.32,
+    "profitFactor": 1.14,
+    "tradeLog": [
+      {
+        "symbol": "PANW",
+        "entryDate": "2022-09-09",
+        "exitDate": "2022-09-16",
+        "entry": 92.67,
+        "exit": 87.72,
+        "returnPct": -5.33,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2023-03-17",
+        "exitDate": "2023-04-20",
+        "entry": 94.83,
+        "exit": 96.14,
+        "returnPct": 1.37,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2023-05-09",
+        "exitDate": "2023-05-18",
+        "entry": 96.32,
+        "exit": 94.86,
+        "returnPct": -1.52,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2023-06-14",
+        "exitDate": "2023-06-28",
+        "entry": 116.33,
+        "exit": 127.3,
+        "returnPct": 9.43,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2023-07-27",
+        "exitDate": "2023-08-02",
+        "entry": 124,
+        "exit": 117.39,
+        "returnPct": -5.33,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2023-11-03",
+        "exitDate": "2023-11-03",
+        "entry": 122.26,
+        "exit": 121.31,
+        "returnPct": -0.78,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2024-01-10",
+        "exitDate": "2024-01-11",
+        "entry": 152.6,
+        "exit": 161.47,
+        "returnPct": 5.81,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2024-05-28",
+        "exitDate": "2024-05-29",
+        "entry": 160.05,
+        "exit": 153.25,
+        "returnPct": -4.25,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2024-07-16",
+        "exitDate": "2024-07-18",
+        "entry": 170.3,
+        "exit": 163.13,
+        "returnPct": -4.21,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2024-08-22",
+        "exitDate": "2024-09-04",
+        "entry": 179.68,
+        "exit": 170.13,
+        "returnPct": -5.31,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2024-10-01",
+        "exitDate": "2024-10-01",
+        "entry": 170.8,
+        "exit": 168.72,
+        "returnPct": -1.22,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2024-11-06",
+        "exitDate": "2024-11-08",
+        "entry": 189,
+        "exit": 196.52,
+        "returnPct": 3.98,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2024-12-12",
+        "exitDate": "2024-12-18",
+        "entry": 198.55,
+        "exit": 191.06,
+        "returnPct": -3.77,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2025-06-02",
+        "exitDate": "2025-07-01",
+        "entry": 192.14,
+        "exit": 197.58,
+        "returnPct": 2.83,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2025-07-09",
+        "exitDate": "2025-07-10",
+        "entry": 204.8,
+        "exit": 197.15,
+        "returnPct": -3.74,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2025-10-07",
+        "exitDate": "2025-10-15",
+        "entry": 213.23,
+        "exit": 205.31,
+        "returnPct": -3.71,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2025-11-11",
+        "exitDate": "2025-11-13",
+        "entry": 216.94,
+        "exit": 209.27,
+        "returnPct": -3.53,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2026-06-12",
+        "exitDate": "2026-06-29",
+        "entry": 276.94,
+        "exit": 323.74,
+        "returnPct": 16.9,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2026-08-03",
+        "exitDate": "2026-08-05",
+        "entry": 336.49,
+        "exit": 376.4,
+        "returnPct": 11.86,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2026-09-15",
+        "exitDate": "2026-10-14",
+        "entry": 368.43,
+        "exit": 375.04,
+        "returnPct": 1.79,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "PANW",
+        "entryDate": "2026-10-26",
+        "exitDate": "2026-10-30",
+        "entry": 384.19,
+        "exit": 367.07,
+        "returnPct": -4.46,
         "exitReason": "stop"
       }
     ]
@@ -6876,159 +6903,6 @@
     ]
   },
   {
-    "symbol": "TLN",
-    "trades": 16,
-    "winRate": 37.5,
-    "avgReturnPct": 0.12,
-    "profitFactor": 1.04,
-    "tradeLog": [
-      {
-        "symbol": "TLN",
-        "entryDate": "2024-01-26",
-        "exitDate": "2024-02-07",
-        "entry": 65.8,
-        "exit": 68.89,
-        "returnPct": 4.7,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2024-04-23",
-        "exitDate": "2024-04-26",
-        "entry": 93.99,
-        "exit": 99.27,
-        "returnPct": 5.62,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2024-05-29",
-        "exitDate": "2024-06-26",
-        "entry": 118.99,
-        "exit": 114.47,
-        "returnPct": -3.8,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2024-07-05",
-        "exitDate": "2024-07-10",
-        "entry": 119,
-        "exit": 130.96,
-        "returnPct": 10.05,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2024-08-09",
-        "exitDate": "2024-08-12",
-        "entry": 119.48,
-        "exit": 116.01,
-        "returnPct": -2.9,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2024-10-07",
-        "exitDate": "2024-10-07",
-        "entry": 190.86,
-        "exit": 177.04,
-        "returnPct": -7.24,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2024-11-11",
-        "exitDate": "2024-12-09",
-        "entry": 208.5,
-        "exit": 208.68,
-        "returnPct": 0.09,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2024-12-26",
-        "exitDate": "2024-12-27",
-        "entry": 205.36,
-        "exit": 197.46,
-        "returnPct": -3.85,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2025-02-04",
-        "exitDate": "2025-02-21",
-        "entry": 231.28,
-        "exit": 218.8,
-        "returnPct": -5.4,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2025-05-13",
-        "exitDate": "2025-06-09",
-        "entry": 236.26,
-        "exit": 271.25,
-        "returnPct": 14.81,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2025-07-15",
-        "exitDate": "2025-07-15",
-        "entry": 282.42,
-        "exit": 265.76,
-        "returnPct": -5.9,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2025-08-27",
-        "exitDate": "2025-09-19",
-        "entry": 379.47,
-        "exit": 423.28,
-        "returnPct": 11.55,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2025-10-02",
-        "exitDate": "2025-10-10",
-        "entry": 429.9,
-        "exit": 412.83,
-        "returnPct": -3.97,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2026-05-27",
-        "exitDate": "2026-06-05",
-        "entry": 390.99,
-        "exit": 364.74,
-        "returnPct": -6.71,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2026-07-10",
-        "exitDate": "2026-07-16",
-        "entry": 381.68,
-        "exit": 375.69,
-        "returnPct": -1.57,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "TLN",
-        "entryDate": "2026-11-24",
-        "exitDate": "2026-11-25",
-        "entry": 358.97,
-        "exit": 346.26,
-        "returnPct": -3.54,
-        "exitReason": "stop"
-      }
-    ]
-  },
-  {
     "symbol": "CAVA",
     "trades": 8,
     "winRate": 37.5,
@@ -7239,16 +7113,16 @@
     "symbol": "NVO",
     "trades": 14,
     "winRate": 28.6,
-    "avgReturnPct": -0.05,
-    "profitFactor": 0.96,
+    "avgReturnPct": -0.07,
+    "profitFactor": 0.95,
     "tradeLog": [
       {
         "symbol": "NVO",
-        "entryDate": "2022-07-22",
+        "entryDate": "2022-07-26",
         "exitDate": "2022-08-03",
-        "entry": 57.34,
-        "exit": 55.68,
-        "returnPct": -2.89,
+        "entry": 57.98,
+        "exit": 56.16,
+        "returnPct": -3.14,
         "exitReason": "stop"
       },
       {
@@ -7366,6 +7240,159 @@
         "entry": 142.27,
         "exit": 137.53,
         "returnPct": -3.33,
+        "exitReason": "stop"
+      }
+    ]
+  },
+  {
+    "symbol": "TLN",
+    "trades": 16,
+    "winRate": 37.5,
+    "avgReturnPct": -0.17,
+    "profitFactor": 0.94,
+    "tradeLog": [
+      {
+        "symbol": "TLN",
+        "entryDate": "2024-01-26",
+        "exitDate": "2024-02-07",
+        "entry": 65.8,
+        "exit": 68.89,
+        "returnPct": 4.7,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2024-04-23",
+        "exitDate": "2024-04-26",
+        "entry": 93.99,
+        "exit": 99.27,
+        "returnPct": 5.62,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2024-05-29",
+        "exitDate": "2024-06-26",
+        "entry": 118.99,
+        "exit": 114.47,
+        "returnPct": -3.8,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2024-07-05",
+        "exitDate": "2024-07-10",
+        "entry": 119,
+        "exit": 130.96,
+        "returnPct": 10.05,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2024-08-12",
+        "exitDate": "2024-08-12",
+        "entry": 123.75,
+        "exit": 116.31,
+        "returnPct": -6.01,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2024-10-07",
+        "exitDate": "2024-10-07",
+        "entry": 190.86,
+        "exit": 177.04,
+        "returnPct": -7.24,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2024-11-11",
+        "exitDate": "2024-12-09",
+        "entry": 208.5,
+        "exit": 208.68,
+        "returnPct": 0.09,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2024-12-26",
+        "exitDate": "2024-12-27",
+        "entry": 205.36,
+        "exit": 197.46,
+        "returnPct": -3.85,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2025-02-04",
+        "exitDate": "2025-02-21",
+        "entry": 231.28,
+        "exit": 218.8,
+        "returnPct": -5.4,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2025-05-14",
+        "exitDate": "2025-06-11",
+        "entry": 243.24,
+        "exit": 275.68,
+        "returnPct": 13.34,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2025-07-15",
+        "exitDate": "2025-07-15",
+        "entry": 282.42,
+        "exit": 265.76,
+        "returnPct": -5.9,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2025-08-27",
+        "exitDate": "2025-09-19",
+        "entry": 379.47,
+        "exit": 423.28,
+        "returnPct": 11.55,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2025-10-02",
+        "exitDate": "2025-10-10",
+        "entry": 429.9,
+        "exit": 412.83,
+        "returnPct": -3.97,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2026-05-27",
+        "exitDate": "2026-06-05",
+        "entry": 390.99,
+        "exit": 364.74,
+        "returnPct": -6.71,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2026-07-10",
+        "exitDate": "2026-07-16",
+        "entry": 381.68,
+        "exit": 375.69,
+        "returnPct": -1.57,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "TLN",
+        "entryDate": "2026-11-24",
+        "exitDate": "2026-11-25",
+        "entry": 358.97,
+        "exit": 346.26,
+        "returnPct": -3.54,
         "exitReason": "stop"
       }
     ]
@@ -7911,6 +7938,105 @@
     ]
   },
   {
+    "symbol": "TTD",
+    "trades": 10,
+    "winRate": 20,
+    "avgReturnPct": -0.59,
+    "profitFactor": 0.73,
+    "tradeLog": [
+      {
+        "symbol": "TTD",
+        "entryDate": "2023-03-22",
+        "exitDate": "2023-04-05",
+        "entry": 59.5,
+        "exit": 58.64,
+        "returnPct": -1.45,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "TTD",
+        "entryDate": "2023-04-28",
+        "exitDate": "2023-05-12",
+        "entry": 64.22,
+        "exit": 62.3,
+        "returnPct": -2.99,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "TTD",
+        "entryDate": "2023-06-28",
+        "exitDate": "2023-07-06",
+        "entry": 76.58,
+        "exit": 75.35,
+        "returnPct": -1.61,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "TTD",
+        "entryDate": "2024-02-28",
+        "exitDate": "2024-03-12",
+        "entry": 84.56,
+        "exit": 80.43,
+        "returnPct": -4.88,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "TTD",
+        "entryDate": "2024-04-12",
+        "exitDate": "2024-04-15",
+        "entry": 86.79,
+        "exit": 84.25,
+        "returnPct": -2.93,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "TTD",
+        "entryDate": "2024-05-17",
+        "exitDate": "2024-06-10",
+        "entry": 93.67,
+        "exit": 92.65,
+        "returnPct": -1.09,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "TTD",
+        "entryDate": "2024-06-26",
+        "exitDate": "2024-07-17",
+        "entry": 97.16,
+        "exit": 95.24,
+        "returnPct": -1.98,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "TTD",
+        "entryDate": "2024-09-12",
+        "exitDate": "2024-09-19",
+        "entry": 101.62,
+        "exit": 111.32,
+        "returnPct": 9.54,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "TTD",
+        "entryDate": "2024-10-28",
+        "exitDate": "2024-11-07",
+        "entry": 120.18,
+        "exit": 128.02,
+        "returnPct": 6.53,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "TTD",
+        "entryDate": "2024-12-03",
+        "exitDate": "2024-12-18",
+        "entry": 135,
+        "exit": 128.17,
+        "returnPct": -5.06,
+        "exitReason": "stop"
+      }
+    ]
+  },
+  {
     "symbol": "VKTX",
     "trades": 17,
     "winRate": 29.4,
@@ -8302,105 +8428,6 @@
         "entry": 388,
         "exit": 374.81,
         "returnPct": -3.4,
-        "exitReason": "stop"
-      }
-    ]
-  },
-  {
-    "symbol": "TTD",
-    "trades": 10,
-    "winRate": 20,
-    "avgReturnPct": -0.83,
-    "profitFactor": 0.66,
-    "tradeLog": [
-      {
-        "symbol": "TTD",
-        "entryDate": "2023-03-24",
-        "exitDate": "2023-04-05",
-        "entry": 59.67,
-        "exit": 58.64,
-        "returnPct": -1.73,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "TTD",
-        "entryDate": "2023-05-01",
-        "exitDate": "2023-05-11",
-        "entry": 63.86,
-        "exit": 60.6,
-        "returnPct": -5.11,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "TTD",
-        "entryDate": "2023-06-28",
-        "exitDate": "2023-07-06",
-        "entry": 76.58,
-        "exit": 75.35,
-        "returnPct": -1.61,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "TTD",
-        "entryDate": "2024-02-28",
-        "exitDate": "2024-03-12",
-        "entry": 84.56,
-        "exit": 80.43,
-        "returnPct": -4.88,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "TTD",
-        "entryDate": "2024-04-12",
-        "exitDate": "2024-04-15",
-        "entry": 86.79,
-        "exit": 84.25,
-        "returnPct": -2.93,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "TTD",
-        "entryDate": "2024-05-17",
-        "exitDate": "2024-06-10",
-        "entry": 93.67,
-        "exit": 92.65,
-        "returnPct": -1.09,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "TTD",
-        "entryDate": "2024-06-26",
-        "exitDate": "2024-07-17",
-        "entry": 97.16,
-        "exit": 95.24,
-        "returnPct": -1.98,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "TTD",
-        "entryDate": "2024-09-12",
-        "exitDate": "2024-09-19",
-        "entry": 101.62,
-        "exit": 111.32,
-        "returnPct": 9.54,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "TTD",
-        "entryDate": "2024-10-28",
-        "exitDate": "2024-11-07",
-        "entry": 120.18,
-        "exit": 128.02,
-        "returnPct": 6.53,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "TTD",
-        "entryDate": "2024-12-03",
-        "exitDate": "2024-12-18",
-        "entry": 135,
-        "exit": 128.17,
-        "returnPct": -5.06,
         "exitReason": "stop"
       }
     ]
@@ -8931,16 +8958,16 @@
     "symbol": "NOW",
     "trades": 16,
     "winRate": 18.8,
-    "avgReturnPct": -1.22,
-    "profitFactor": 0.51,
+    "avgReturnPct": -1.26,
+    "profitFactor": 0.5,
     "tradeLog": [
       {
         "symbol": "NOW",
-        "entryDate": "2023-03-09",
+        "entryDate": "2023-03-06",
         "exitDate": "2023-03-09",
-        "entry": 88.85,
-        "exit": 86.84,
-        "returnPct": -2.25,
+        "entry": 89.1,
+        "exit": 86.55,
+        "returnPct": -2.87,
         "exitReason": "stop"
       },
       {
@@ -9630,6 +9657,105 @@
     ]
   },
   {
+    "symbol": "MDB",
+    "trades": 10,
+    "winRate": 10,
+    "avgReturnPct": -2.98,
+    "profitFactor": 0.31,
+    "tradeLog": [
+      {
+        "symbol": "MDB",
+        "entryDate": "2023-05-11",
+        "exitDate": "2023-05-31",
+        "entry": 263.5,
+        "exit": 297.99,
+        "returnPct": 13.09,
+        "exitReason": "target"
+      },
+      {
+        "symbol": "MDB",
+        "entryDate": "2023-06-29",
+        "exitDate": "2023-08-02",
+        "entry": 400,
+        "exit": 398.74,
+        "returnPct": -0.32,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "MDB",
+        "entryDate": "2023-12-06",
+        "exitDate": "2023-12-06",
+        "entry": 409.07,
+        "exit": 407.25,
+        "returnPct": -0.45,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "MDB",
+        "entryDate": "2024-01-17",
+        "exitDate": "2024-01-17",
+        "entry": 401.79,
+        "exit": 390.26,
+        "returnPct": -2.87,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "MDB",
+        "entryDate": "2024-12-05",
+        "exitDate": "2024-12-10",
+        "entry": 343.54,
+        "exit": 317.77,
+        "returnPct": -7.5,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "MDB",
+        "entryDate": "2025-09-29",
+        "exitDate": "2025-10-10",
+        "entry": 321,
+        "exit": 314.44,
+        "returnPct": -2.04,
+        "exitReason": "trend_loss"
+      },
+      {
+        "symbol": "MDB",
+        "entryDate": "2025-11-11",
+        "exitDate": "2025-11-13",
+        "entry": 373.47,
+        "exit": 348.86,
+        "returnPct": -6.59,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "MDB",
+        "entryDate": "2025-12-23",
+        "exitDate": "2026-01-02",
+        "entry": 439,
+        "exit": 417.93,
+        "returnPct": -4.8,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "MDB",
+        "entryDate": "2026-06-16",
+        "exitDate": "2026-06-18",
+        "entry": 352.99,
+        "exit": 317.22,
+        "returnPct": -10.13,
+        "exitReason": "stop"
+      },
+      {
+        "symbol": "MDB",
+        "entryDate": "2026-08-28",
+        "exitDate": "2026-09-02",
+        "entry": 440.95,
+        "exit": 404.92,
+        "returnPct": -8.17,
+        "exitReason": "stop"
+      }
+    ]
+  },
+  {
     "symbol": "UPST",
     "trades": 9,
     "winRate": 11.1,
@@ -9715,105 +9841,6 @@
         "entry": 68.35,
         "exit": 68.14,
         "returnPct": -0.31,
-        "exitReason": "stop"
-      }
-    ]
-  },
-  {
-    "symbol": "MDB",
-    "trades": 10,
-    "winRate": 10,
-    "avgReturnPct": -3.11,
-    "profitFactor": 0.27,
-    "tradeLog": [
-      {
-        "symbol": "MDB",
-        "entryDate": "2023-05-15",
-        "exitDate": "2023-05-31",
-        "entry": 265.17,
-        "exit": 296.4,
-        "returnPct": 11.78,
-        "exitReason": "target"
-      },
-      {
-        "symbol": "MDB",
-        "entryDate": "2023-06-29",
-        "exitDate": "2023-08-02",
-        "entry": 400,
-        "exit": 398.74,
-        "returnPct": -0.32,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "MDB",
-        "entryDate": "2023-12-06",
-        "exitDate": "2023-12-06",
-        "entry": 409.07,
-        "exit": 407.25,
-        "returnPct": -0.45,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "MDB",
-        "entryDate": "2024-01-17",
-        "exitDate": "2024-01-17",
-        "entry": 401.79,
-        "exit": 390.26,
-        "returnPct": -2.87,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "MDB",
-        "entryDate": "2024-12-05",
-        "exitDate": "2024-12-10",
-        "entry": 343.54,
-        "exit": 317.77,
-        "returnPct": -7.5,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "MDB",
-        "entryDate": "2025-09-29",
-        "exitDate": "2025-10-10",
-        "entry": 321,
-        "exit": 314.44,
-        "returnPct": -2.04,
-        "exitReason": "trend_loss"
-      },
-      {
-        "symbol": "MDB",
-        "entryDate": "2025-11-11",
-        "exitDate": "2025-11-13",
-        "entry": 373.47,
-        "exit": 348.86,
-        "returnPct": -6.59,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "MDB",
-        "entryDate": "2025-12-23",
-        "exitDate": "2026-01-02",
-        "entry": 439,
-        "exit": 417.93,
-        "returnPct": -4.8,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "MDB",
-        "entryDate": "2026-06-16",
-        "exitDate": "2026-06-18",
-        "entry": 352.99,
-        "exit": 317.22,
-        "returnPct": -10.13,
-        "exitReason": "stop"
-      },
-      {
-        "symbol": "MDB",
-        "entryDate": "2026-08-28",
-        "exitDate": "2026-09-02",
-        "entry": 440.95,
-        "exit": 404.92,
-        "returnPct": -8.17,
         "exitReason": "stop"
       }
     ]
