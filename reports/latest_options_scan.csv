@@ -1,21 +1,21 @@
 symbol,signal,strategy,score,reason,marketRegime,eventRisk,contracts,maxRiskDollars,riskPerContract,riskPerSpread,plannedCapital
-SNDK,NO_TRADE,PUT_DEBIT_SPREAD,90,No liquid long option found,RISK_OFF,HIGH,0,1000,,,
-COIN,NO_TRADE,PUT_DEBIT_SPREAD,80,No liquid long option found,RISK_OFF,HIGH,0,1000,,,
-MSTR,NO_TRADE,PUT_DEBIT_SPREAD,80,No liquid long option found,RISK_OFF,HIGH,0,1000,,,
-ORCL,NO_TRADE,PUT_DEBIT_SPREAD,80,No liquid long option found,RISK_OFF,HIGH,0,1000,,,
-TSLA,NO_TRADE,CALL_DEBIT_SPREAD,79,No liquid long option found,RISK_OFF,HIGH,0,250,,,
-MSFT,NO_TRADE,PUT_DEBIT_SPREAD,77,No liquid long option found,RISK_OFF,HIGH,0,1000,,,
-NVDA,NO_TRADE,PUT_DEBIT_SPREAD,68,No liquid long option found,RISK_OFF,HIGH,0,1000,,,
-AMD,NO_TRADE,PUT_DEBIT_SPREAD,58,No liquid long option found,RISK_OFF,HIGH,0,1000,,,
-AMZN,NO_TRADE,NONE,55,bull trend stack; weak trend strength; neutral technical regime,RISK_OFF,HIGH,0,250,,,
-AVGO,NO_TRADE,NONE,52,ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
-META,NO_TRADE,NONE,52,ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
-AAPL,NO_TRADE,NONE,50,bull trend stack; neutral technical regime,RISK_OFF,HIGH,0,250,,,
-NFLX,NO_TRADE,NONE,50,bear trend stack; ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
-PLTR,NO_TRADE,NONE,44,ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
-C,NO_TRADE,NONE,42,ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
-GOOGL,NO_TRADE,NONE,42,ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
+COIN,NO_TRADE,PUT_DEBIT_SPREAD,90,No liquid long option found,RISK_OFF,HIGH,0,1000,,,
+MSTR,AVOID_EVENT_RISK,PUT_DEBIT_SPREAD,87,bear trend stack; ADX confirms bearish trend; volume expansion,RISK_OFF,HIGH,1,1000,797.5,797.5,797.5
+NFLX,AVOID_EVENT_RISK,PUT_DEBIT_SPREAD,65,bear trend stack; ADX confirms bearish trend,RISK_OFF,HIGH,3,1000,306,306,918
+NVDA,AVOID_EVENT_RISK,PUT_DEBIT_SPREAD,65,bear trend stack; ADX confirms bearish trend,RISK_OFF,HIGH,1,1000,977.5,977.5,977.5
+MSFT,AVOID_EVENT_RISK,PUT_DEBIT_SPREAD,62,bear trend stack; ADX confirms bearish trend,RISK_OFF,HIGH,0,1000,1290,1290,0
+AMZN,NO_TRADE,NONE,59,bull trend stack; weak trend strength; neutral technical regime,RISK_OFF,HIGH,0,250,,,
+TSLA,WATCH,CALL_DEBIT_SPREAD,59,bull trend stack,RISK_OFF,HIGH,0,250,2240,2240,0
+SNDK,AVOID_EVENT_RISK,PUT_DEBIT_SPREAD,55,bear trend stack; ADX confirms bearish trend,RISK_OFF,HIGH,1,1000,905,905,905
+ORCL,AVOID_EVENT_RISK,PUT_DEBIT_SPREAD,53,bear trend stack; ADX confirms bearish trend,RISK_OFF,HIGH,0,1000,1445,1445,0
+PLTR,NO_TRADE,NONE,52,ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
+AMD,NO_TRADE,NONE,44,ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
+AVGO,NO_TRADE,NONE,42,neutral technical regime,RISK_OFF,HIGH,0,250,,,
 WDC,NO_TRADE,NONE,42,ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
+C,NO_TRADE,NONE,35,ADX confirms bearish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
 INTC,NO_TRADE,NONE,34,ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
 MU,NO_TRADE,NONE,34,ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
 TSM,NO_TRADE,NONE,34,ADX confirms bullish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
+GOOGL,NO_TRADE,NONE,33,neutral technical regime,RISK_OFF,HIGH,0,250,,,
+META,NO_TRADE,NONE,33,ADX confirms bearish trend; neutral technical regime,RISK_OFF,HIGH,0,250,,,
+AAPL,NO_TRADE,NONE,32,neutral technical regime,RISK_OFF,HIGH,0,250,,,
