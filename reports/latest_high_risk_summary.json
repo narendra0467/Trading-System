@@ -1,14 +1,14 @@
 {
   "accountSize": 5000,
   "sleeveName": "Very High Risk / High Reward",
-  "primaryAction": "VKTX: SPEC BUY",
-  "topSymbol": "VKTX",
+  "primaryAction": "RBLX: SPEC BUY",
+  "topSymbol": "RBLX",
   "topReason": "This is the kind of technical risk I would fund from a small speculative sleeve because momentum, relative strength, and volume agree.",
-  "buyCount": 2,
-  "starterCount": 0,
+  "buyCount": 1,
+  "starterCount": 1,
   "watchCount": 0,
-  "plannedCapital": 1400,
-  "cashReserve": 3600,
+  "plannedCapital": 1200,
+  "cashReserve": 3800,
   "rules": [
     "This is not retirement money.",
     "Maximum 5-7 names.",
@@ -18,34 +18,34 @@
   ],
   "marketContext": {
     "SPY": {
-      "close": 697.43,
-      "return20": -7.55,
-      "return60": -8.44
+      "close": 696.15,
+      "return20": -4.95,
+      "return60": -9.99
     },
     "QQQ": {
-      "close": 631.8,
-      "return20": -7.07,
-      "return60": -12.43
+      "close": 638.94,
+      "return20": -2.74,
+      "return60": -14.52
     },
     "IWM": {
-      "close": 260.92,
-      "return20": -5.99,
-      "return60": -8.16
+      "close": 258.54,
+      "return20": -3.91,
+      "return60": -9.98
     },
     "ARKK": {
-      "close": 69.12,
-      "return20": -7.83,
-      "return60": -21.66
+      "close": 71.04,
+      "return20": 0.28,
+      "return60": -22.45
     },
     "XIU.TO": {
-      "close": 51.42,
-      "return20": -4.78,
-      "return60": -3.05
+      "close": 51.21,
+      "return20": -1.95,
+      "return60": -4.78
     },
     "XIC.TO": {
-      "close": 55.07,
-      "return20": -3.59,
-      "return60": -3.94
+      "close": 54.84,
+      "return20": -0.78,
+      "return60": -5.77
     }
   }
 }
