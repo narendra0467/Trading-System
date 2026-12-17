@@ -1,16 +1,16 @@
 {
   "regime": "RISK_OFF",
-  "score": 3,
+  "score": 23,
   "bullishSizeMultiplier": 0.25,
   "bearishSizeMultiplier": 1,
-  "vix": 23.77,
+  "vix": 20.43,
   "indexes": [
     {
       "symbol": "SPY",
-      "score": 10,
-      "close": 696.15,
-      "rsi14": 32.9,
-      "adx14": 49.5,
+      "score": 20,
+      "close": 716.51,
+      "rsi14": 52.4,
+      "adx14": 44.4,
       "above20": false,
       "above50": false,
       "above150": false,
@@ -22,25 +22,24 @@
     },
     {
       "symbol": "QQQ",
-      "score": 20,
-      "close": 638.94,
-      "rsi14": 45.6,
-      "adx14": 19,
-      "above20": false,
+      "score": 30,
+      "close": 664.06,
+      "rsi14": 60.2,
+      "adx14": 19.9,
+      "above20": true,
       "above50": false,
       "above150": false,
       "reasons": [
-        "QQQ below 20 EMA",
         "QQQ below 50 EMA",
         "QQQ below 150 EMA"
       ]
     },
     {
       "symbol": "IWM",
-      "score": 10,
-      "close": 258.54,
-      "rsi14": 29.3,
-      "adx14": 38.8,
+      "score": 20,
+      "close": 264.2,
+      "rsi14": 45.7,
+      "adx14": 36.5,
       "above20": false,
       "above50": false,
       "above150": false,
@@ -51,5 +50,5 @@
       ]
     }
   ],
-  "reason": "SPY below 20 EMA; SPY below 50 EMA; SPY below 150 EMA; QQQ below 20 EMA; QQQ below 50 EMA; QQQ below 150 EMA; IWM below 20 EMA; IWM below 50 EMA; IWM below 150 EMA; VIX trend rising"
+  "reason": "SPY below 20 EMA; SPY below 50 EMA; SPY below 150 EMA; QQQ below 50 EMA; QQQ below 150 EMA; IWM below 20 EMA; IWM below 50 EMA; IWM below 150 EMA"
 }
