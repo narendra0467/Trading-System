@@ -1,21 +1,21 @@
-symbol,signal,strategy,score,reason,contracts,maxRiskDollars,riskPerContract,riskPerSpread,plannedCapital
-AAPL,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-AMD,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-AMZN,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-AVGO,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-C,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-COIN,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-GOOGL,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-INTC,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-META,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-MSFT,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-MSTR,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-MU,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-NFLX,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-NVDA,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-ORCL,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-PLTR,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-SNDK,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-TSLA,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-TSM,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
-WDC,ERROR,NONE,0,Yahoo crumb request failed: 429,,,,,
+symbol,signal,strategy,score,reason,marketRegime,eventRisk,contracts,maxRiskDollars,riskPerContract,riskPerSpread,plannedCapital
+COIN,NO_TRADE,PUT_DEBIT_SPREAD,80,No liquid long option found,RISK_OFF,CLEAR,0,1000,,,
+MSTR,WATCH,PUT_DEBIT_SPREAD,80,bear trend stack; ADX confirms bearish trend,RISK_OFF,CLEAR,1,1000,760,760,760
+C,PUT_SETUP,PUT_DEBIT_SPREAD,70,bear trend stack; ADX confirms bearish trend,RISK_OFF,CLEAR,1,1000,525,525,525
+MSFT,WATCH,PUT_DEBIT_SPREAD,65,bear trend stack; ADX confirms bearish trend,RISK_OFF,MANUAL_CHECK,0,1000,1647.5,1647.5,0
+PLTR,WATCH,CALL_DEBIT_SPREAD,57,bull trend stack; ADX confirms bullish trend,RISK_OFF,CLEAR,0,250,927.5,927.5,0
+NVDA,WATCH,PUT_DEBIT_SPREAD,53,bear trend stack; ADX confirms bullish trend,RISK_OFF,MANUAL_CHECK,1,1000,792.5,792.5,792.5
+AVGO,NO_TRADE,NONE,52,overbought risk; ADX confirms bullish trend; above upper Bollinger band; neutral technical regime,RISK_OFF,CLEAR,0,250,,,
+META,WATCH,CALL_DEBIT_SPREAD,52,bull trend stack; ADX confirms bullish trend,RISK_OFF,MANUAL_CHECK,0,250,3825,3825,0
+AAPL,WATCH,PUT_DEBIT_SPREAD,50,bear trend stack; ADX confirms bearish trend; volume expansion,RISK_OFF,MANUAL_CHECK,1,1000,797.5,797.5,797.5
+GOOGL,NO_TRADE,NONE,43,ADX confirms bearish trend; neutral technical regime,RISK_OFF,CLEAR,0,250,,,
+AMD,NO_TRADE,NONE,42,ADX confirms bullish trend; neutral technical regime,RISK_OFF,MANUAL_CHECK,0,250,,,
+MU,NO_TRADE,NONE,42,ADX confirms bullish trend; neutral technical regime,RISK_OFF,CLEAR,0,250,,,
+TSLA,NO_TRADE,NONE,40,ADX confirms bullish trend; neutral technical regime,RISK_OFF,MANUAL_CHECK,0,250,,,
+INTC,NO_TRADE,NONE,34,ADX confirms bullish trend; neutral technical regime,RISK_OFF,CLEAR,0,250,,,
+TSM,NO_TRADE,NONE,34,ADX confirms bullish trend; neutral technical regime,RISK_OFF,CLEAR,0,250,,,
+NFLX,PREMIUM_SELL_WATCH,IRON_CONDOR_WATCH,32,neutral technical regime,RISK_OFF,CLEAR,0,250,,,
+SNDK,NO_TRADE,NONE,32,weak trend strength; neutral technical regime,RISK_OFF,CLEAR,0,250,,,
+ORCL,NO_TRADE,NONE,30,ADX confirms bullish trend; neutral technical regime,RISK_OFF,CLEAR,0,250,,,
+WDC,NO_TRADE,NONE,30,overbought risk; ADX confirms bullish trend; above upper Bollinger band; volume expansion; neutral technical regime,RISK_OFF,CLEAR,0,250,,,
+AMZN,NO_TRADE,NONE,22,weak trend strength; neutral technical regime,RISK_OFF,MANUAL_CHECK,0,250,,,
