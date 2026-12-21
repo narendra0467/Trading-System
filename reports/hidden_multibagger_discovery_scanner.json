@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:51:12.800Z",
+  "generatedAt": "2026-12-21T22:12:14.789Z",
   "qualityMode": true,
   "investorMode": true,
   "scanned": 78,
@@ -9,8 +9,8 @@
       "name": "Dave Inc.",
       "sector": "Technology",
       "theme": "consumer fintech",
-      "marketCap": 3084664064,
-      "marketCapDisplay": "$3.08B",
+      "marketCap": 2992426240,
+      "marketCapDisplay": "$2.99B",
       "revenueGrowth": 31.2,
       "revenueGrowthDisplay": "31.2%",
       "revenueCagr3": 39.3517,
@@ -33,7 +33,7 @@
       "bullCase": "The upside case is that revenue keeps compounding, margins scale, dilution stays controlled, and catalysts prove there is a real business curve rather than a one-quarter trade.",
       "bearCase": "The downside case is that valuation expectations reset, growth slows, or the market decides the company is not as unique as the story suggests.",
       "businessModel": "It makes money by selling products or services tied to Software - Application. In plain English: Dave Inc.  provides various financial products and services through its financial services platform in the United States.",
-      "whyUnderRadar": "Market cap: $3.08B; Trading volume: $78.4M/day; Insider ownership: 10.35%",
+      "whyUnderRadar": "Market cap: $2.99B; Trading volume: $76.5M/day; Insider ownership: 10.35%",
       "multibaggerWhy": "Growth, market size, margin quality, survivability, and catalysts create an asymmetric research setup if execution continues.",
       "proof": [
         "Revenue growth above 25%: 31.2%",
@@ -67,7 +67,7 @@
       ],
       "verdict": "Early Quality Compounder: The setup has enough business progress and survivability to deserve deeper research.",
       "dataQuality": {
-        "marketDataDate": "2026-12-18T23:50:52.675Z",
+        "marketDataDate": "2026-12-21T22:11:56.083Z",
         "latestReportedQuarter": "2026-09-30",
         "latestReportedQuarterEnd": "2026-09-30",
         "lastEarningsDate": "2026-09-30",
@@ -116,7 +116,7 @@
         {
           "label": "Liquidity risk",
           "score": 32,
-          "note": "$78.4M estimated daily dollar volume."
+          "note": "$76.5M estimated daily dollar volume."
         },
         {
           "label": "Filing / reporting risk",
@@ -240,7 +240,7 @@
       "underRadarFactors": [
         {
           "label": "Market cap",
-          "value": "$3.08B",
+          "value": "$2.99B",
           "score": 85,
           "note": "Best hidden setups are usually small or mid cap, not already mega-cap."
         },
@@ -270,7 +270,7 @@
         },
         {
           "label": "Trading volume",
-          "value": "$78.4M/day",
+          "value": "$76.5M/day",
           "score": 62,
           "note": "Enough liquidity matters, but very high dollar volume usually means the stock is already known."
         },
@@ -449,7 +449,7 @@
           "label": "Small/mid-cap status",
           "weight": 11,
           "score": 78,
-          "read": "$3.08B"
+          "read": "$2.99B"
         },
         {
           "label": "Misunderstood business model",
@@ -465,10 +465,10 @@
         }
       ],
       "multibaggerPath": {
-        "currentMarketCap": "$3.08B",
-        "threeXMarketCap": "$9.25B",
-        "fiveXMarketCap": "$15.42B",
-        "tenXMarketCap": "$30.85B",
+        "currentMarketCap": "$2.99B",
+        "threeXMarketCap": "$8.98B",
+        "fiveXMarketCap": "$14.96B",
+        "tenXMarketCap": "$29.92B",
         "path3": "realistic",
         "path5": "stretched",
         "path10": "stretched",
@@ -537,7 +537,7 @@
           },
           {
             "label": "Valuation reset after selloff",
-            "passed": true,
+            "passed": false,
             "value": "Attractive"
           }
         ]
@@ -590,13 +590,13 @@
       },
       "entryQuality": {
         "classification": "Broken chart",
-        "priceVs50Day": "-12% vs 50-day EMA",
-        "priceVs200Day": "-18.8% vs long-term EMA proxy",
-        "rsi": 52.5,
-        "support": "$212.11",
-        "resistance": "$328.14",
-        "volumeTrend": "Mixed",
-        "highLowLocation": "63.1% of 55-day high",
+        "priceVs50Day": "-14.2% vs 50-day EMA",
+        "priceVs200Day": "-21% vs long-term EMA proxy",
+        "rsi": 45.3,
+        "support": "$205.93",
+        "resistance": "$317.86",
+        "volumeTrend": "Weak",
+        "highLowLocation": "61.2% of 55-day high",
         "earningsReaction": "Earnings/guidance language found - wait for confirmation if volatility is elevated."
       },
       "killCriteria": [
@@ -605,7 +605,7 @@
         "Free cash flow worsens and cash runway becomes dependent on unfavorable financing.",
         "Dilution accelerates beyond the current read: Unavailable.",
         "A major customer, backlog, product, or partnership catalyst fails to convert into real revenue.",
-        "The stock breaks major long-term support near $212.11 and fails to recover.",
+        "The stock breaks major long-term support near $205.93 and fails to recover.",
         "Balance sheet risk, filing/reporting risk, or hype/promotion risk moves into the red zone."
       ],
       "positionSizingCategory": "Small speculative basket candidate",
@@ -621,8 +621,8 @@
       "name": "Clear Secure, Inc.",
       "sector": "Technology",
       "theme": "identity platform",
-      "marketCap": 8278532608,
-      "marketCapDisplay": "$8.28B",
+      "marketCap": 8621020160,
+      "marketCapDisplay": "$8.62B",
       "revenueGrowth": 27.8,
       "revenueGrowthDisplay": "27.8%",
       "revenueCagr3": 27.2239,
@@ -634,7 +634,7 @@
       "cashDebt": "5.83x",
       "analystCoverage": 6,
       "analystCoverageDisplay": "6",
-      "institutionalOwnership": "102.38%",
+      "institutionalOwnership": "101.55%",
       "insiderOwnership": "6.93%",
       "catalyst": "Next earnings window shown by Yahoo: 2027-02-24.",
       "score": 78,
@@ -645,7 +645,7 @@
       "bullCase": "The upside case is that revenue keeps compounding, margins scale, dilution stays controlled, and catalysts prove there is a real business curve rather than a one-quarter trade.",
       "bearCase": "The downside case is that valuation expectations reset, growth slows, or the market decides the company is not as unique as the story suggests.",
       "businessModel": "It makes money by selling products or services tied to Software - Application. In plain English: Clear Secure, Inc.  operates a secure identity platform under the CLEAR brand name primarily in the United States.",
-      "whyUnderRadar": "Market cap: $8.28B; Analyst coverage: 6 analysts; Trading volume: $92.8M/day",
+      "whyUnderRadar": "Market cap: $8.62B; Analyst coverage: 6 analysts; Trading volume: $98.3M/day",
       "multibaggerWhy": "Growth, market size, margin quality, survivability, and catalysts create an asymmetric research setup if execution continues.",
       "proof": [
         "Revenue growth above 25%: 27.8%",
@@ -674,7 +674,7 @@
       ],
       "verdict": "Early Quality Compounder: The setup has enough business progress and survivability to deserve deeper research.",
       "dataQuality": {
-        "marketDataDate": "2026-12-18T23:51:05.730Z",
+        "marketDataDate": "2026-12-21T22:12:08.472Z",
         "latestReportedQuarter": "2026-09-30",
         "latestReportedQuarterEnd": "2026-09-30",
         "lastEarningsDate": "2026-09-30",
@@ -723,7 +723,7 @@
         {
           "label": "Liquidity risk",
           "score": 32,
-          "note": "$92.8M estimated daily dollar volume."
+          "note": "$98.3M estimated daily dollar volume."
         },
         {
           "label": "Filing / reporting risk",
@@ -847,7 +847,7 @@
       "underRadarFactors": [
         {
           "label": "Market cap",
-          "value": "$8.28B",
+          "value": "$8.62B",
           "score": 85,
           "note": "Best hidden setups are usually small or mid cap, not already mega-cap."
         },
@@ -859,7 +859,7 @@
         },
         {
           "label": "Institutional ownership",
-          "value": "102.38%",
+          "value": "101.55%",
           "score": 36,
           "note": "Some sponsorship is good; extreme sponsorship can mean the name is already discovered."
         },
@@ -877,7 +877,7 @@
         },
         {
           "label": "Trading volume",
-          "value": "$92.8M/day",
+          "value": "$98.3M/day",
           "score": 62,
           "note": "Enough liquidity matters, but very high dollar volume usually means the stock is already known."
         },
@@ -1011,7 +1011,7 @@
           "label": "Insider/institutional confidence",
           "weight": 8,
           "score": 54,
-          "read": "Institutions: 102.38%; insiders: 6.93%."
+          "read": "Institutions: 101.55%; insiders: 6.93%."
         },
         {
           "label": "Story becoming real",
@@ -1044,7 +1044,7 @@
           "label": "Low but improving institutional ownership",
           "weight": 12,
           "score": 36,
-          "read": "102.38%"
+          "read": "101.55%"
         },
         {
           "label": "Recently improving fundamentals",
@@ -1056,7 +1056,7 @@
           "label": "Small/mid-cap status",
           "weight": 11,
           "score": 58,
-          "read": "$8.28B"
+          "read": "$8.62B"
         },
         {
           "label": "Misunderstood business model",
@@ -1072,10 +1072,10 @@
         }
       ],
       "multibaggerPath": {
-        "currentMarketCap": "$8.28B",
-        "threeXMarketCap": "$24.84B",
-        "fiveXMarketCap": "$41.39B",
-        "tenXMarketCap": "$82.79B",
+        "currentMarketCap": "$8.62B",
+        "threeXMarketCap": "$25.86B",
+        "fiveXMarketCap": "$43.11B",
+        "tenXMarketCap": "$86.21B",
         "path3": "realistic",
         "path5": "stretched",
         "path10": "unrealistic",
@@ -1175,14 +1175,14 @@
         ]
       },
       "entryQuality": {
-        "classification": "Ready for starter",
-        "priceVs50Day": "5.6% vs 50-day EMA",
-        "priceVs200Day": "11.5% vs long-term EMA proxy",
-        "rsi": 54.8,
-        "support": "$51.97",
-        "resistance": "$63.58",
+        "classification": "Too extended",
+        "priceVs50Day": "9.5% vs 50-day EMA",
+        "priceVs200Day": "15.8% vs long-term EMA proxy",
+        "rsi": 63.3,
+        "support": "$52.17",
+        "resistance": "$72.05",
         "volumeTrend": "Strong",
-        "highLowLocation": "92.9% of 55-day high",
+        "highLowLocation": "96.7% of 55-day high",
         "earningsReaction": "Earnings/guidance language found - wait for confirmation if volatility is elevated."
       },
       "killCriteria": [
@@ -1191,7 +1191,7 @@
         "Free cash flow worsens and cash runway becomes dependent on unfavorable financing.",
         "Dilution accelerates beyond the current read: Unavailable.",
         "A major customer, backlog, product, or partnership catalyst fails to convert into real revenue.",
-        "The stock breaks major long-term support near $51.97 and fails to recover.",
+        "The stock breaks major long-term support near $52.17 and fails to recover.",
         "Balance sheet risk, filing/reporting risk, or hype/promotion risk moves into the red zone."
       ],
       "positionSizingCategory": "Small speculative basket candidate",
@@ -1207,8 +1207,8 @@
       "name": "Axsome Therapeutics, Inc.",
       "sector": "Healthcare",
       "theme": "biotech commercial launch",
-      "marketCap": 7426591744,
-      "marketCapDisplay": "$7.43B",
+      "marketCap": 7522323456,
+      "marketCapDisplay": "$7.52B",
       "revenueGrowth": 51.9,
       "revenueGrowthDisplay": "51.9%",
       "revenueCagr3": 133.6802,
@@ -1218,9 +1218,9 @@
       "fcfTrend": "$0",
       "dilutionTrend": "Unavailable",
       "cashDebt": "1.4x",
-      "analystCoverage": 20,
-      "analystCoverageDisplay": "20",
-      "institutionalOwnership": "79.15%",
+      "analystCoverage": 21,
+      "analystCoverageDisplay": "21",
+      "institutionalOwnership": "79.16%",
       "insiderOwnership": "15.02%",
       "catalyst": "Next earnings window shown by Yahoo: 2027-02-22.",
       "score": 76,
@@ -1231,7 +1231,7 @@
       "bullCase": "The upside case is that revenue keeps compounding, margins scale, dilution stays controlled, and catalysts prove there is a real business curve rather than a one-quarter trade.",
       "bearCase": "The downside case is that valuation expectations reset, growth slows, or the market decides the company is not as unique as the story suggests.",
       "businessModel": "It makes money by selling products or services tied to Biotechnology. In plain English: Axsome Therapeutics, Inc. , a biopharmaceutical company, develops and delivers novel therapies for the management of central nervous system (CNS) disorders in the United States.",
-      "whyUnderRadar": "Market cap: $7.43B; Trading volume: $132.7M/day; Short interest: 10.15%",
+      "whyUnderRadar": "Market cap: $7.52B; Trading volume: $136.6M/day; Short interest: 10.15%",
       "multibaggerWhy": "Growth, market size, margin quality, survivability, and catalysts create an asymmetric research setup if execution continues.",
       "proof": [
         "Revenue growth above 25%: 51.9%",
@@ -1251,7 +1251,6 @@
       ],
       "redFlags": [
         "price is below the 50-day trend line",
-        "RSI momentum is weak",
         "underperforming benchmark",
         "operating margin is negative",
         "profit margin is negative",
@@ -1268,7 +1267,7 @@
       ],
       "verdict": "Early Quality Compounder: The setup has enough business progress and survivability to deserve deeper research.",
       "dataQuality": {
-        "marketDataDate": "2026-12-18T23:50:59.600Z",
+        "marketDataDate": "2026-12-21T22:12:02.190Z",
         "latestReportedQuarter": "2026-09-30",
         "latestReportedQuarterEnd": "2026-09-30",
         "lastEarningsDate": "2026-09-30",
@@ -1319,7 +1318,7 @@
         {
           "label": "Liquidity risk",
           "score": 32,
-          "note": "$132.7M estimated daily dollar volume."
+          "note": "$136.6M estimated daily dollar volume."
         },
         {
           "label": "Filing / reporting risk",
@@ -1443,19 +1442,19 @@
       "underRadarFactors": [
         {
           "label": "Market cap",
-          "value": "$7.43B",
+          "value": "$7.52B",
           "score": 85,
           "note": "Best hidden setups are usually small or mid cap, not already mega-cap."
         },
         {
           "label": "Analyst coverage",
-          "value": "20 analysts",
+          "value": "21 analysts",
           "score": 38,
           "note": "Lower coverage can mean fewer investors understand the story yet."
         },
         {
           "label": "Institutional ownership",
-          "value": "79.15%",
+          "value": "79.16%",
           "score": 36,
           "note": "Some sponsorship is good; extreme sponsorship can mean the name is already discovered."
         },
@@ -1473,7 +1472,7 @@
         },
         {
           "label": "Trading volume",
-          "value": "$132.7M/day",
+          "value": "$136.6M/day",
           "score": 62,
           "note": "Enough liquidity matters, but very high dollar volume usually means the stock is already known."
         },
@@ -1607,7 +1606,7 @@
           "label": "Insider/institutional confidence",
           "weight": 8,
           "score": 57,
-          "read": "Institutions: 79.15%; insiders: 15.02%."
+          "read": "Institutions: 79.16%; insiders: 15.02%."
         },
         {
           "label": "Story becoming real",
@@ -1622,7 +1621,7 @@
           "label": "Low analyst coverage",
           "weight": 15,
           "score": 25,
-          "read": "20"
+          "read": "21"
         },
         {
           "label": "Low media coverage",
@@ -1640,7 +1639,7 @@
           "label": "Low but improving institutional ownership",
           "weight": 12,
           "score": 36,
-          "read": "79.15%"
+          "read": "79.16%"
         },
         {
           "label": "Recently improving fundamentals",
@@ -1652,7 +1651,7 @@
           "label": "Small/mid-cap status",
           "weight": 11,
           "score": 58,
-          "read": "$7.43B"
+          "read": "$7.52B"
         },
         {
           "label": "Misunderstood business model",
@@ -1668,10 +1667,10 @@
         }
       ],
       "multibaggerPath": {
-        "currentMarketCap": "$7.43B",
-        "threeXMarketCap": "$22.28B",
-        "fiveXMarketCap": "$37.13B",
-        "tenXMarketCap": "$74.27B",
+        "currentMarketCap": "$7.52B",
+        "threeXMarketCap": "$22.57B",
+        "fiveXMarketCap": "$37.61B",
+        "tenXMarketCap": "$75.22B",
         "path3": "realistic",
         "path5": "stretched",
         "path10": "unrealistic",
@@ -1781,13 +1780,13 @@
       },
       "entryQuality": {
         "classification": "Broken chart",
-        "priceVs50Day": "-7.6% vs 50-day EMA",
-        "priceVs200Day": "-19.2% vs long-term EMA proxy",
-        "rsi": 41.8,
-        "support": "$126.43",
-        "resistance": "$185.47",
+        "priceVs50Day": "-6.2% vs 50-day EMA",
+        "priceVs200Day": "-18% vs long-term EMA proxy",
+        "rsi": 46.1,
+        "support": "$129.17",
+        "resistance": "$184.53",
         "volumeTrend": "Weak",
-        "highLowLocation": "78.8% of 55-day high",
+        "highLowLocation": "80.8% of 55-day high",
         "earningsReaction": "Earnings/guidance language found - wait for confirmation if volatility is elevated."
       },
       "killCriteria": [
@@ -1796,7 +1795,7 @@
         "Free cash flow worsens and cash runway becomes dependent on unfavorable financing.",
         "Dilution accelerates beyond the current read: Unavailable.",
         "A major customer, backlog, product, or partnership catalyst fails to convert into real revenue.",
-        "The stock breaks major long-term support near $126.43 and fails to recover.",
+        "The stock breaks major long-term support near $129.17 and fails to recover.",
         "Balance sheet risk, filing/reporting risk, or hype/promotion risk moves into the red zone."
       ],
       "positionSizingCategory": "Small speculative basket candidate",
@@ -1812,8 +1811,8 @@
       "name": "TG Therapeutics, Inc.",
       "sector": "Healthcare",
       "theme": "biotech commercial launch",
-      "marketCap": 9827631104,
-      "marketCapDisplay": "$9.83B",
+      "marketCap": 9858616320,
+      "marketCapDisplay": "$9.86B",
       "revenueGrowth": 60.7,
       "revenueGrowthDisplay": "60.7%",
       "revenueCagr3": 504.8568,
@@ -1836,7 +1835,7 @@
       "bullCase": "The upside case is that revenue keeps compounding, margins scale, dilution stays controlled, and catalysts prove there is a real business curve rather than a one-quarter trade.",
       "bearCase": "The downside case is that valuation expectations reset, growth slows, or the market decides the company is not as unique as the story suggests.",
       "businessModel": "It makes money by selling products or services tied to Biotechnology. In plain English: TG Therapeutics, Inc. , a commercial stage biopharmaceutical company, focuses on the acquisition, development, and commercialization of novel treatments for B-cell mediated diseases in the United States and internationally.",
-      "whyUnderRadar": "Market cap: $9.83B; Analyst coverage: 6 analysts; Trading volume: $123.1M/day",
+      "whyUnderRadar": "Market cap: $9.86B; Analyst coverage: 6 analysts; Trading volume: $145.3M/day",
       "multibaggerWhy": "Growth, market size, margin quality, survivability, and catalysts create an asymmetric research setup if execution continues.",
       "proof": [
         "Revenue growth above 25%: 60.7%",
@@ -1868,7 +1867,7 @@
       ],
       "verdict": "Early Quality Compounder: The setup has enough business progress and survivability to deserve deeper research.",
       "dataQuality": {
-        "marketDataDate": "2026-12-18T23:50:59.108Z",
+        "marketDataDate": "2026-12-21T22:12:01.892Z",
         "latestReportedQuarter": "2026-09-30",
         "latestReportedQuarterEnd": "2026-09-30",
         "lastEarningsDate": "2026-09-30",
@@ -1917,7 +1916,7 @@
         {
           "label": "Liquidity risk",
           "score": 32,
-          "note": "$123.1M estimated daily dollar volume."
+          "note": "$145.3M estimated daily dollar volume."
         },
         {
           "label": "Filing / reporting risk",
@@ -2041,7 +2040,7 @@
       "underRadarFactors": [
         {
           "label": "Market cap",
-          "value": "$9.83B",
+          "value": "$9.86B",
           "score": 85,
           "note": "Best hidden setups are usually small or mid cap, not already mega-cap."
         },
@@ -2071,7 +2070,7 @@
         },
         {
           "label": "Trading volume",
-          "value": "$123.1M/day",
+          "value": "$145.3M/day",
           "score": 62,
           "note": "Enough liquidity matters, but very high dollar volume usually means the stock is already known."
         },
@@ -2250,7 +2249,7 @@
           "label": "Small/mid-cap status",
           "weight": 11,
           "score": 58,
-          "read": "$9.83B"
+          "read": "$9.86B"
         },
         {
           "label": "Misunderstood business model",
@@ -2266,10 +2265,10 @@
         }
       ],
       "multibaggerPath": {
-        "currentMarketCap": "$9.83B",
-        "threeXMarketCap": "$29.48B",
-        "fiveXMarketCap": "$49.14B",
-        "tenXMarketCap": "$98.28B",
+        "currentMarketCap": "$9.86B",
+        "threeXMarketCap": "$29.58B",
+        "fiveXMarketCap": "$49.29B",
+        "tenXMarketCap": "$98.59B",
         "path3": "realistic",
         "path5": "stretched",
         "path10": "unrealistic",
@@ -2391,13 +2390,13 @@
       },
       "entryQuality": {
         "classification": "Ready for starter",
-        "priceVs50Day": "3.4% vs 50-day EMA",
-        "priceVs200Day": "18% vs long-term EMA proxy",
-        "rsi": 46.8,
-        "support": "$62.9",
-        "resistance": "$71.37",
+        "priceVs50Day": "3.5% vs 50-day EMA",
+        "priceVs200Day": "18.1% vs long-term EMA proxy",
+        "rsi": 47.8,
+        "support": "$63",
+        "resistance": "$71.91",
         "volumeTrend": "Constructive",
-        "highLowLocation": "92.3% of 55-day high",
+        "highLowLocation": "92.5% of 55-day high",
         "earningsReaction": "Earnings/guidance language found - wait for confirmation if volatility is elevated."
       },
       "killCriteria": [
@@ -2406,7 +2405,7 @@
         "Free cash flow worsens and cash runway becomes dependent on unfavorable financing.",
         "Dilution accelerates beyond the current read: Unavailable.",
         "A major customer, backlog, product, or partnership catalyst fails to convert into real revenue.",
-        "The stock breaks major long-term support near $62.9 and fails to recover.",
+        "The stock breaks major long-term support near $63 and fails to recover.",
         "Balance sheet risk, filing/reporting risk, or hype/promotion risk moves into the red zone."
       ],
       "positionSizingCategory": "Small speculative basket candidate",
@@ -2422,8 +2421,8 @@
       "name": "ACM Research, Inc.",
       "sector": "Technology",
       "theme": "semiconductor equipment",
-      "marketCap": 2907563264,
-      "marketCapDisplay": "$2.91B",
+      "marketCap": 2767540992,
+      "marketCapDisplay": "$2.77B",
       "revenueGrowth": 36.6,
       "revenueGrowthDisplay": "36.6%",
       "revenueCagr3": 32.3439,
@@ -2435,7 +2434,7 @@
       "cashDebt": "3.77x",
       "analystCoverage": 10,
       "analystCoverageDisplay": "10",
-      "institutionalOwnership": "86.14%",
+      "institutionalOwnership": "81.49%",
       "insiderOwnership": "3.89%",
       "catalyst": "Next earnings window shown by Yahoo: 2027-02-25.",
       "score": 73,
@@ -2446,7 +2445,7 @@
       "bullCase": "The upside case is that revenue keeps compounding, margins scale, dilution stays controlled, and catalysts prove there is a real business curve rather than a one-quarter trade.",
       "bearCase": "The downside case is that valuation expectations reset, growth slows, or the market decides the company is not as unique as the story suggests.",
       "businessModel": "It makes money by selling products or services tied to Semiconductor Equipment & Materials. In plain English: ACM Research, Inc. , together with its subsidiaries, develops, manufactures, and sells capital equipment in Mainland China and internationally.",
-      "whyUnderRadar": "Market cap: $2.91B; Analyst coverage: 10 analysts; Trading volume: $52.3M/day",
+      "whyUnderRadar": "Market cap: $2.77B; Analyst coverage: 10 analysts; Trading volume: $49.6M/day",
       "multibaggerWhy": "Growth, market size, margin quality, survivability, and catalysts create an asymmetric research setup if execution continues.",
       "proof": [
         "Revenue growth above 25%: 36.6%",
@@ -2476,7 +2475,7 @@
       ],
       "verdict": "Early Quality Compounder: The setup has enough business progress and survivability to deserve deeper research.",
       "dataQuality": {
-        "marketDataDate": "2026-12-18T23:50:59.820Z",
+        "marketDataDate": "2026-12-21T22:12:02.490Z",
         "latestReportedQuarter": "2026-09-30",
         "latestReportedQuarterEnd": "2026-09-30",
         "lastEarningsDate": "2026-09-30",
@@ -2525,7 +2524,7 @@
         {
           "label": "Liquidity risk",
           "score": 32,
-          "note": "$52.3M estimated daily dollar volume."
+          "note": "$49.6M estimated daily dollar volume."
         },
         {
           "label": "Filing / reporting risk",
@@ -2649,7 +2648,7 @@
       "underRadarFactors": [
         {
           "label": "Market cap",
-          "value": "$2.91B",
+          "value": "$2.77B",
           "score": 85,
           "note": "Best hidden setups are usually small or mid cap, not already mega-cap."
         },
@@ -2661,7 +2660,7 @@
         },
         {
           "label": "Institutional ownership",
-          "value": "86.14%",
+          "value": "81.49%",
           "score": 36,
           "note": "Some sponsorship is good; extreme sponsorship can mean the name is already discovered."
         },
@@ -2679,7 +2678,7 @@
         },
         {
           "label": "Trading volume",
-          "value": "$52.3M/day",
+          "value": "$49.6M/day",
           "score": 62,
           "note": "Enough liquidity matters, but very high dollar volume usually means the stock is already known."
         },
@@ -2813,7 +2812,7 @@
           "label": "Insider/institutional confidence",
           "weight": 8,
           "score": 59,
-          "read": "Institutions: 86.14%; insiders: 3.89%."
+          "read": "Institutions: 81.49%; insiders: 3.89%."
         },
         {
           "label": "Story becoming real",
@@ -2846,7 +2845,7 @@
           "label": "Low but improving institutional ownership",
           "weight": 12,
           "score": 36,
-          "read": "86.14%"
+          "read": "81.49%"
         },
         {
           "label": "Recently improving fundamentals",
@@ -2858,7 +2857,7 @@
           "label": "Small/mid-cap status",
           "weight": 11,
           "score": 78,
-          "read": "$2.91B"
+          "read": "$2.77B"
         },
         {
           "label": "Misunderstood business model",
@@ -2874,10 +2873,10 @@
         }
       ],
       "multibaggerPath": {
-        "currentMarketCap": "$2.91B",
-        "threeXMarketCap": "$8.72B",
-        "fiveXMarketCap": "$14.54B",
-        "tenXMarketCap": "$29.08B",
+        "currentMarketCap": "$2.77B",
+        "threeXMarketCap": "$8.3B",
+        "fiveXMarketCap": "$13.84B",
+        "tenXMarketCap": "$27.68B",
         "path3": "realistic",
         "path5": "stretched",
         "path10": "unrealistic",
@@ -2978,13 +2977,13 @@
       },
       "entryQuality": {
         "classification": "Broken chart",
-        "priceVs50Day": "-14.2% vs 50-day EMA",
-        "priceVs200Day": "-30.1% vs long-term EMA proxy",
-        "rsi": 55,
-        "support": "$36.15",
-        "resistance": "$57.66",
+        "priceVs50Day": "-17.7% vs 50-day EMA",
+        "priceVs200Day": "-33.2% vs long-term EMA proxy",
+        "rsi": 46.4,
+        "support": "$34.08",
+        "resistance": "$55.87",
         "volumeTrend": "Weak",
-        "highLowLocation": "49.8% of 55-day high",
+        "highLowLocation": "51.9% of 55-day high",
         "earningsReaction": "Earnings/guidance language found - wait for confirmation if volatility is elevated."
       },
       "killCriteria": [
@@ -2993,625 +2992,7 @@
         "Free cash flow worsens and cash runway becomes dependent on unfavorable financing.",
         "Dilution accelerates beyond the current read: Unavailable.",
         "A major customer, backlog, product, or partnership catalyst fails to convert into real revenue.",
-        "The stock breaks major long-term support near $36.15 and fails to recover.",
-        "Balance sheet risk, filing/reporting risk, or hype/promotion risk moves into the red zone."
-      ],
-      "positionSizingCategory": "Small speculative basket candidate",
-      "finalResearchVerdict": "Watchlist only",
-      "bestPracticalApproach": "Use basket discipline: top 20 watchlist, top 5 deep research, top 3 starter candidates, add only after proof improves.",
-      "researchDeskScore": 70,
-      "initialFilterPass": true,
-      "qualityModePass": true,
-      "investorModePass": true
-    },
-    {
-      "symbol": "HIMS",
-      "name": "Hims & Hers Health, Inc.",
-      "sector": "Healthcare",
-      "theme": "digital health",
-      "marketCap": 3120029440,
-      "marketCapDisplay": "$3.12B",
-      "revenueGrowth": 48.6,
-      "revenueGrowthDisplay": "48.6%",
-      "revenueCagr3": 64.5495,
-      "revenueCagr3Display": "64.5%",
-      "grossMargin": 64.809,
-      "grossMarginDisplay": "64.8%",
-      "fcfTrend": "$0",
-      "dilutionTrend": "Unavailable",
-      "cashDebt": "0.46x",
-      "analystCoverage": 13,
-      "analystCoverageDisplay": "13",
-      "institutionalOwnership": "72.06%",
-      "insiderOwnership": "5.03%",
-      "catalyst": "Next earnings window shown by Yahoo: 2027-03-01.",
-      "score": 75,
-      "riskScore": 38,
-      "underRadarScore": 45,
-      "classification": "Early Quality Compounder",
-      "classificationReason": "The setup has enough business progress and survivability to deserve deeper research.",
-      "bullCase": "The upside case is that revenue keeps compounding, margins scale, dilution stays controlled, and catalysts prove there is a real business curve rather than a one-quarter trade.",
-      "bearCase": "The downside case is that valuation expectations reset, growth slows, or the market decides the company is not as unique as the story suggests.",
-      "businessModel": "It makes money by selling products or services tied to Drug Manufacturers - Specialty & Generic. In plain English: Hims & Hers Health, Inc.  operates as a consumer-first health and wellness platform that connects consumers to licensed healthcare professionals in the United States, the United Kingdom, Canada, Germany, the Republic of Ireland, France, Spain, Australia, and internationally.",
-      "whyUnderRadar": "Market cap: $3.12B; Insider ownership: 5.03%",
-      "multibaggerWhy": "Growth, market size, margin quality, survivability, and catalysts create an asymmetric research setup if execution continues.",
-      "proof": [
-        "Revenue growth above 25%: 48.6%",
-        "3-year revenue CAGR above 20%: 64.55%",
-        "Gross margin stable or improving: 64.81%",
-        "Strong cash runway: FCF positive",
-        "Real signed customers or backlog: Verify source documents",
-        "Clear catalyst in next 12-24 months: 6 listed"
-      ],
-      "mustHappen": [
-        "Revenue growth should stay above 25% or reaccelerate with proof from filings.",
-        "Gross margin should remain stable while operating losses narrow or profits expand.",
-        "Free cash flow should improve without heavy share dilution.",
-        "Customer wins, backlog, or partnerships must show real revenue impact, not vague press-release language.",
-        "The stock should remain liquid enough to exit and avoid becoming a purely hype-driven trade."
-      ],
-      "redFlags": [
-        "price is below the 50-day trend line",
-        "RSI momentum is weak",
-        "underperforming benchmark",
-        "operating margin is negative",
-        "profit margin is negative",
-        "debt load is elevated",
-        "current ratio is below 1"
-      ],
-      "dilutionCheck": "High if cash runway is weak or share growth is heavy.",
-      "balanceSheetCheck": "Cash $712.2M vs debt $1.56B.",
-      "catalystTimeline": [
-        "Next earnings window shown by Yahoo: 2027-03-01.",
-        "Growth itself is a catalyst if management keeps beating expectations.",
-        "Analyst target is above current price, so estimate revisions matter.",
-        "Recent Yahoo headline catalyst: Hims & Hers Adds Novo's Glemway® to Weight Loss Offering Following FDA Approval",
-        "Recent Yahoo headline catalyst: Hims & Hers Sinks 15% in a Week as Four Firms Slash Their Targets. Has the Street Cut Enough?",
-        "Recent Yahoo headline catalyst: Barclays Just Cut Its Hims & Hers Stock Price Target by 60%"
-      ],
-      "verdict": "Early Quality Compounder: The setup has enough business progress and survivability to deserve deeper research.",
-      "dataQuality": {
-        "marketDataDate": "2026-12-18T23:50:47.085Z",
-        "latestReportedQuarter": "2026-09-30",
-        "latestReportedQuarterEnd": "2026-09-30",
-        "lastEarningsDate": "2026-09-30",
-        "nextEarningsDate": "2027-03-01",
-        "nextEarningsDateStatus": "Estimated / Yahoo",
-        "secCrossCheck": "SEC company facts loaded for CIK 0001773751. Use EDGAR filing links for final verification.",
-        "missingOrEstimatedValues": [
-          "5-Year Revenue CAGR",
-          "FCF Growth",
-          "Revenue / Share Growth",
-          "Shares Outstanding Growth",
-          "P/E Ratio",
-          "PEG Ratio"
-        ],
-        "caveat": "This is an analytical research report, not financial advice. Missing and estimated fields are explicitly flagged when Yahoo/SEC data is incomplete."
-      },
-      "riskBreakdown": [
-        {
-          "label": "Dilution risk",
-          "score": 50,
-          "note": "High if cash runway is weak or share growth is heavy."
-        },
-        {
-          "label": "Cash burn risk",
-          "score": 25,
-          "note": "FCF $573.2M."
-        },
-        {
-          "label": "Balance sheet risk",
-          "score": 25,
-          "note": "Cash $712.2M vs debt $1.56B."
-        },
-        {
-          "label": "Valuation risk",
-          "score": 39,
-          "note": "Fair"
-        },
-        {
-          "label": "Customer concentration",
-          "score": 50,
-          "note": "Requires 10-K/customer disclosures; neutral until verified."
-        },
-        {
-          "label": "Hype / promotion risk",
-          "score": 55,
-          "note": "Headline and short-interest proxy; verify social/media manually."
-        },
-        {
-          "label": "Liquidity risk",
-          "score": 32,
-          "note": "$164.6M estimated daily dollar volume."
-        },
-        {
-          "label": "Filing / reporting risk",
-          "score": 28,
-          "note": "Recent filing links found."
-        },
-        {
-          "label": "Insider selling risk",
-          "score": 35,
-          "note": "Insider selling feed unavailable; insider ownership used as proxy."
-        }
-      ],
-      "scoreBreakdown": [
-        {
-          "label": "Revenue acceleration",
-          "weight": 20,
-          "score": 92,
-          "note": "1Y growth 48.6%, 3Y CAGR 64.55%."
-        },
-        {
-          "label": "Market size / TAM",
-          "weight": 15,
-          "score": 85,
-          "note": "healthcare / biotech market with stage-adjusted market-cap room."
-        },
-        {
-          "label": "Gross margin quality",
-          "weight": 10,
-          "score": 100,
-          "note": "Gross margin 64.81%."
-        },
-        {
-          "label": "Operating leverage",
-          "weight": 15,
-          "score": 52,
-          "note": "Operating margin trend 0 pts."
-        },
-        {
-          "label": "Balance sheet survival",
-          "weight": 10,
-          "score": 85,
-          "note": "Uses cash, debt, liquidity, and FCF."
-        },
-        {
-          "label": "Dilution control",
-          "weight": 10,
-          "score": 50,
-          "note": "Uses share trend when available; otherwise cash runway and insider alignment."
-        },
-        {
-          "label": "Moat / uniqueness",
-          "weight": 10,
-          "score": 59,
-          "note": "Possible moat"
-        },
-        {
-          "label": "Catalyst strength",
-          "weight": 5,
-          "score": 81,
-          "note": "3 catalyst headlines; Mixed / normal tape."
-        },
-        {
-          "label": "Under-the-radar factor",
-          "weight": 5,
-          "score": 45,
-          "note": "Market cap, coverage, ownership, media, volume, short interest, and insiders."
-        }
-      ],
-      "earlyProof": [
-        {
-          "label": "Revenue growth above 25%",
-          "passed": true,
-          "value": "48.6%"
-        },
-        {
-          "label": "3-year revenue CAGR above 20%",
-          "passed": true,
-          "value": "64.55%"
-        },
-        {
-          "label": "Gross margin stable or improving",
-          "passed": true,
-          "value": "64.81%"
-        },
-        {
-          "label": "Operating losses narrowing / leverage improving",
-          "passed": false,
-          "value": "0 pts"
-        },
-        {
-          "label": "FCF improving",
-          "passed": false,
-          "value": "$0"
-        },
-        {
-          "label": "Revenue per share growing",
-          "passed": false,
-          "value": "Needs share history verification"
-        },
-        {
-          "label": "Low dilution",
-          "passed": false,
-          "value": "Unavailable"
-        },
-        {
-          "label": "Strong cash runway",
-          "passed": true,
-          "value": "FCF positive"
-        },
-        {
-          "label": "Real signed customers or backlog",
-          "passed": true,
-          "value": "Verify source documents"
-        },
-        {
-          "label": "Clear catalyst in next 12-24 months",
-          "passed": true,
-          "value": "6 listed"
-        }
-      ],
-      "underRadarFactors": [
-        {
-          "label": "Market cap",
-          "value": "$3.12B",
-          "score": 85,
-          "note": "Best hidden setups are usually small or mid cap, not already mega-cap."
-        },
-        {
-          "label": "Analyst coverage",
-          "value": "13 analysts",
-          "score": 38,
-          "note": "Lower coverage can mean fewer investors understand the story yet."
-        },
-        {
-          "label": "Institutional ownership",
-          "value": "72.06%",
-          "score": 36,
-          "note": "Some sponsorship is good; extreme sponsorship can mean the name is already discovered."
-        },
-        {
-          "label": "Media coverage",
-          "value": "8 Yahoo headlines",
-          "score": 28,
-          "note": "Low headline count can support under-the-radar status."
-        },
-        {
-          "label": "Social media hype",
-          "value": "Proxy 10",
-          "score": 48,
-          "note": "Uses headlines, bullish headline count, and short interest as a hype proxy."
-        },
-        {
-          "label": "Trading volume",
-          "value": "$164.6M/day",
-          "score": 24,
-          "note": "Enough liquidity matters, but very high dollar volume usually means the stock is already known."
-        },
-        {
-          "label": "Short interest",
-          "value": "27.94%",
-          "score": 38,
-          "note": "Moderate skepticism can create fuel; extreme short interest can also flag real problems."
-        },
-        {
-          "label": "Insider ownership",
-          "value": "5.03%",
-          "score": 65,
-          "note": "Founder/insider ownership helps alignment when the company is still early."
-        }
-      ],
-      "institutionalReview": {
-        "gates": [
-          {
-            "label": "Real revenue and normal listing",
-            "status": "pass",
-            "note": "Revenue and market-cap fields are available."
-          },
-          {
-            "label": "Growth durability",
-            "status": "pass",
-            "note": "Revenue growth 48.6%; 3-year CAGR 64.5%."
-          },
-          {
-            "label": "Gross margin quality",
-            "status": "pass",
-            "note": "High-quality compounders usually need durable gross margins. Score 100/100."
-          },
-          {
-            "label": "Operating leverage",
-            "status": "warn",
-            "note": "Losses should narrow or margins should expand as revenue scales. Score 52/100."
-          },
-          {
-            "label": "Balance sheet survival",
-            "status": "pass",
-            "note": "The company should be able to fund the next stage without desperate financing. Score 85/100."
-          },
-          {
-            "label": "Dilution control",
-            "status": "fail",
-            "note": "Revenue per share and share-count discipline matter more than headline revenue. Score 50/100."
-          },
-          {
-            "label": "Moat or uniqueness",
-            "status": "warn",
-            "note": "The business needs a reason competitors cannot easily copy the upside. Score 59/100."
-          },
-          {
-            "label": "Catalyst backed by real evidence",
-            "status": "pass",
-            "note": "A 12-24 month catalyst passed the proof checklist."
-          },
-          {
-            "label": "Under-the-radar but investable",
-            "status": "warn",
-            "note": "Under-the-radar score 45/100. This should mean overlooked, not illiquid or broken."
-          }
-        ],
-        "hardFlags": [],
-        "gateScore": 74,
-        "tier": "Watchlist - Needs Proof",
-        "investorRead": "Interesting, but not proven enough. Track the next two quarters and demand better evidence before upgrading.",
-        "filingHomework": [
-          "Read the latest 10-K and 10-Q revenue footnotes: product mix, geography, customer concentration, and one-time revenue.",
-          "Verify share count, stock-based compensation, convertibles, warrants, ATM programs, and revenue per share trend.",
-          "Check cash burn, debt maturities, covenants, interest cost, and whether cash runway is at least 12-24 months if unprofitable.",
-          "Confirm backlog, customer wins, and partnerships in filings or earnings calls instead of relying on press-release wording.",
-          "Compare gross margin and operating margin direction against the closest public peers."
-        ],
-        "nextReviewTriggers": [
-          "Next earnings report confirms revenue acceleration without worse dilution.",
-          "Operating losses narrow or FCF trend improves for another quarter.",
-          "A major customer, backlog, product, or regulatory catalyst becomes measurable in filings.",
-          "Valuation resets enough that upside is not dependent on perfect execution."
-        ]
-      },
-      "researchTier": "Watchlist - Needs Proof",
-      "gateScore": 74,
-      "investorRead": "Interesting, but not proven enough. Track the next two quarters and demand better evidence before upgrading.",
-      "proofScore": 72,
-      "proofComponents": [
-        {
-          "label": "Real revenue growth",
-          "weight": 16,
-          "score": 95,
-          "read": "48.6%"
-        },
-        {
-          "label": "Gross margin stability",
-          "weight": 11,
-          "score": 100,
-          "read": "64.8%"
-        },
-        {
-          "label": "Operating margin improvement",
-          "weight": 14,
-          "score": 52,
-          "read": "Operating margin trend 0 pts."
-        },
-        {
-          "label": "Free cash flow improvement",
-          "weight": 12,
-          "score": 70,
-          "read": "$0"
-        },
-        {
-          "label": "Revenue per share growth",
-          "weight": 11,
-          "score": 42,
-          "read": "Needs share history verification"
-        },
-        {
-          "label": "Customer/backlog proof",
-          "weight": 10,
-          "score": 82,
-          "read": "Verify source documents"
-        },
-        {
-          "label": "Management execution",
-          "weight": 10,
-          "score": 71,
-          "read": "Interesting, but not proven enough. Track the next two quarters and demand better evidence before upgrading."
-        },
-        {
-          "label": "Insider/institutional confidence",
-          "weight": 8,
-          "score": 45,
-          "read": "Institutions: 72.06%; insiders: 5.03%."
-        },
-        {
-          "label": "Story becoming real",
-          "weight": 8,
-          "score": 85,
-          "read": "6 early proof signals passed."
-        }
-      ],
-      "hiddenFactorScore": 57,
-      "hiddenFactorComponents": [
-        {
-          "label": "Low analyst coverage",
-          "weight": 15,
-          "score": 48,
-          "read": "13"
-        },
-        {
-          "label": "Low media coverage",
-          "weight": 12,
-          "score": 38,
-          "read": "8 recent Yahoo items."
-        },
-        {
-          "label": "Low retail hype",
-          "weight": 14,
-          "score": 45,
-          "read": "Headline and short-interest proxy; verify social/media manually."
-        },
-        {
-          "label": "Low but improving institutional ownership",
-          "weight": 12,
-          "score": 36,
-          "read": "72.06%"
-        },
-        {
-          "label": "Recently improving fundamentals",
-          "weight": 16,
-          "score": 77,
-          "read": "Uses growth, leverage, and survivability."
-        },
-        {
-          "label": "Small/mid-cap status",
-          "weight": 11,
-          "score": 78,
-          "read": "$3.12B"
-        },
-        {
-          "label": "Misunderstood business model",
-          "weight": 10,
-          "score": 66,
-          "read": "digital health"
-        },
-        {
-          "label": "Inflection not fully priced",
-          "weight": 10,
-          "score": 74,
-          "read": "Score/risk balance proxy; verify valuation manually."
-        }
-      ],
-      "multibaggerPath": {
-        "currentMarketCap": "$3.12B",
-        "threeXMarketCap": "$9.36B",
-        "fiveXMarketCap": "$15.6B",
-        "tenXMarketCap": "$31.2B",
-        "path3": "realistic",
-        "path5": "stretched",
-        "path10": "unrealistic",
-        "operational3x": "Sustain above-market revenue growth, keep dilution controlled, and show margin or FCF improvement over the next several quarters.",
-        "operational5x": "Compound revenue for multiple years, prove operating leverage, convert catalysts into measurable revenue, and avoid balance-sheet stress.",
-        "operational10x": "Become a category leader in a large market with durable margins, strong execution, limited dilution, and a valuation re-rating backed by fundamentals.",
-        "overall": "credible early path"
-      },
-      "dilutionResearch": {
-        "shareCountGrowth1y": "Unavailable",
-        "shareCountGrowth3y": "Unavailable - verify in SEC filings",
-        "shareCountGrowth5y": "Unavailable - verify in SEC filings",
-        "stockBasedCompensation": "Unavailable in scanner feed - check latest 10-K/10-Q",
-        "revenuePerShareTrend": "Needs share history verification",
-        "recentOfferingsOrConvertibles": "No offering/convertible flag found in available feed.",
-        "dilutionRisk": "Medium",
-        "read": "High if cash runway is weak or share growth is heavy."
-      },
-      "inflectionSignal": {
-        "classification": "Early inflection",
-        "signals": [
-          {
-            "label": "Revenue acceleration",
-            "passed": true,
-            "value": "48.6%"
-          },
-          {
-            "label": "Margin expansion",
-            "passed": true,
-            "value": "Operating margin trend 0 pts."
-          },
-          {
-            "label": "Operating loss narrowing",
-            "passed": false,
-            "value": "0 pts"
-          },
-          {
-            "label": "Free cash flow improvement",
-            "passed": false,
-            "value": "$0"
-          },
-          {
-            "label": "First profitable quarter",
-            "passed": false,
-            "value": "Headline proxy - verify earnings release."
-          },
-          {
-            "label": "Backlog growth",
-            "passed": false,
-            "value": "Headline/report proxy."
-          },
-          {
-            "label": "Product adoption",
-            "passed": false,
-            "value": "Headline/report proxy."
-          },
-          {
-            "label": "Major customer wins",
-            "passed": true,
-            "value": "Verify source documents"
-          },
-          {
-            "label": "Sector tailwind",
-            "passed": true,
-            "value": "digital health"
-          },
-          {
-            "label": "Valuation reset after selloff",
-            "passed": false,
-            "value": "Fair"
-          }
-        ]
-      },
-      "catalystTimelineDesk": {
-        "next3Months": [
-          {
-            "text": "Next earnings window shown by Yahoo: 2027-03-01.",
-            "strength": "Strong"
-          }
-        ],
-        "next6Months": [
-          {
-            "text": "Growth itself is a catalyst if management keeps beating expectations.",
-            "strength": "Weak"
-          },
-          {
-            "text": "Analyst target is above current price, so estimate revisions matter.",
-            "strength": "Medium"
-          }
-        ],
-        "next12Months": [
-          {
-            "text": "Recent Yahoo headline catalyst: Hims & Hers Adds Novo's Glemway® to Weight Loss Offering Following FDA Approval",
-            "strength": "Strong"
-          },
-          {
-            "text": "Recent Yahoo headline catalyst: Hims & Hers Sinks 15% in a Week as Four Firms Slash Their Targets. Has the Street Cut Enough?",
-            "strength": "Weak"
-          }
-        ],
-        "next24Months": [
-          {
-            "text": "Recent Yahoo headline catalyst: Barclays Just Cut Its Hims & Hers Stock Price Target by 60%",
-            "strength": "Weak"
-          },
-          {
-            "text": "Hims & Hers Adds Novo's Glemway® to Weight Loss Offering Following FDA Approval",
-            "strength": "Strong"
-          },
-          {
-            "text": "Hims & Hers Sinks 15% in a Week as Four Firms Slash Their Targets. Has the Street Cut Enough?",
-            "strength": "Weak"
-          },
-          {
-            "text": "Next two to four earnings reports must confirm growth, margin, cash flow, and dilution trends.",
-            "strength": "Strong"
-          }
-        ]
-      },
-      "entryQuality": {
-        "classification": "Broken chart",
-        "priceVs50Day": "-30.5% vs 50-day EMA",
-        "priceVs200Day": "-46.9% vs long-term EMA proxy",
-        "rsi": 41.1,
-        "support": "$11.68",
-        "resistance": "$18.2",
-        "volumeTrend": "Weak",
-        "highLowLocation": "43% of 55-day high",
-        "earningsReaction": "Earnings/guidance language found - wait for confirmation if volatility is elevated."
-      },
-      "killCriteria": [
-        "Revenue growth drops materially below the current 48.6% trajectory or misses the growth thesis for two quarters.",
-        "Gross margin or operating leverage deteriorates instead of improving with scale.",
-        "Free cash flow worsens and cash runway becomes dependent on unfavorable financing.",
-        "Dilution accelerates beyond the current read: Unavailable.",
-        "A major customer, backlog, product, or partnership catalyst fails to convert into real revenue.",
-        "The stock breaks major long-term support near $11.68 and fails to recover.",
+        "The stock breaks major long-term support near $34.08 and fails to recover.",
         "Balance sheet risk, filing/reporting risk, or hype/promotion risk moves into the red zone."
       ],
       "positionSizingCategory": "Small speculative basket candidate",
@@ -3627,8 +3008,8 @@
       "name": "e.l.f. Beauty, Inc.",
       "sector": "Consumer Defensive",
       "theme": "consumer brand",
-      "marketCap": 6612705792,
-      "marketCapDisplay": "$6.61B",
+      "marketCap": 5991064064,
+      "marketCapDisplay": "$5.99B",
       "revenueGrowth": 51.4,
       "revenueGrowthDisplay": "51.4%",
       "revenueCagr3": 41.3999,
@@ -3651,7 +3032,7 @@
       "bullCase": "The upside case is that revenue keeps compounding, margins scale, dilution stays controlled, and catalysts prove there is a real business curve rather than a one-quarter trade.",
       "bearCase": "The downside case is that valuation expectations reset, growth slows, or the market decides the company is not as unique as the story suggests.",
       "businessModel": "It makes money by selling products or services tied to Household & Personal Products. In plain English: e. l.",
-      "whyUnderRadar": "Market cap: $6.61B; Trading volume: $148.6M/day; Short interest: 7.66%",
+      "whyUnderRadar": "Market cap: $5.99B; Trading volume: $135M/day; Short interest: 7.66%",
       "multibaggerWhy": "Growth, market size, margin quality, survivability, and catalysts create an asymmetric research setup if execution continues.",
       "proof": [
         "Revenue growth above 25%: 51.4%",
@@ -3669,7 +3050,8 @@
         "The stock should remain liquid enough to exit and avoid becoming a purely hype-driven trade."
       ],
       "redFlags": [
-        "price is below the 50-day trend line"
+        "price is below the 50-day trend line",
+        "RSI momentum is weak"
       ],
       "dilutionCheck": "High if cash runway is weak or share growth is heavy.",
       "balanceSheetCheck": "Cash $350.8M vs debt $920.3M.",
@@ -3680,7 +3062,7 @@
       ],
       "verdict": "Early Quality Compounder: The setup has enough business progress and survivability to deserve deeper research.",
       "dataQuality": {
-        "marketDataDate": "2026-12-18T23:51:11.337Z",
+        "marketDataDate": "2026-12-21T22:12:13.593Z",
         "latestReportedQuarter": "2026-09-30",
         "latestReportedQuarterEnd": "2026-09-30",
         "lastEarningsDate": "2026-09-30",
@@ -3729,7 +3111,7 @@
         {
           "label": "Liquidity risk",
           "score": 32,
-          "note": "$148.6M estimated daily dollar volume."
+          "note": "$135M estimated daily dollar volume."
         },
         {
           "label": "Filing / reporting risk",
@@ -3853,7 +3235,7 @@
       "underRadarFactors": [
         {
           "label": "Market cap",
-          "value": "$6.61B",
+          "value": "$5.99B",
           "score": 85,
           "note": "Best hidden setups are usually small or mid cap, not already mega-cap."
         },
@@ -3883,7 +3265,7 @@
         },
         {
           "label": "Trading volume",
-          "value": "$148.6M/day",
+          "value": "$135M/day",
           "score": 62,
           "note": "Enough liquidity matters, but very high dollar volume usually means the stock is already known."
         },
@@ -4062,7 +3444,7 @@
           "label": "Small/mid-cap status",
           "weight": 11,
           "score": 58,
-          "read": "$6.61B"
+          "read": "$5.99B"
         },
         {
           "label": "Misunderstood business model",
@@ -4078,10 +3460,10 @@
         }
       ],
       "multibaggerPath": {
-        "currentMarketCap": "$6.61B",
-        "threeXMarketCap": "$19.84B",
-        "fiveXMarketCap": "$33.06B",
-        "tenXMarketCap": "$66.13B",
+        "currentMarketCap": "$5.99B",
+        "threeXMarketCap": "$17.97B",
+        "fiveXMarketCap": "$29.96B",
+        "tenXMarketCap": "$59.91B",
         "path3": "realistic",
         "path5": "stretched",
         "path10": "unrealistic",
@@ -4182,13 +3564,13 @@
       },
       "entryQuality": {
         "classification": "Wait for pullback",
-        "priceVs50Day": "-0.2% vs 50-day EMA",
-        "priceVs200Day": "11.7% vs long-term EMA proxy",
-        "rsi": 42.8,
-        "support": "$101.18",
-        "resistance": "$143.65",
+        "priceVs50Day": "-9.2% vs 50-day EMA",
+        "priceVs200Day": "1.1% vs long-term EMA proxy",
+        "rsi": 25.7,
+        "support": "$89.01",
+        "resistance": "$138.13",
         "volumeTrend": "Mixed",
-        "highLowLocation": "89.3% of 55-day high",
+        "highLowLocation": "80.9% of 55-day high",
         "earningsReaction": "Earnings/guidance language found - wait for confirmation if volatility is elevated."
       },
       "killCriteria": [
@@ -4197,7 +3579,7 @@
         "Free cash flow worsens and cash runway becomes dependent on unfavorable financing.",
         "Dilution accelerates beyond the current read: Unavailable.",
         "A major customer, backlog, product, or partnership catalyst fails to convert into real revenue.",
-        "The stock breaks major long-term support near $101.18 and fails to recover.",
+        "The stock breaks major long-term support near $89.01 and fails to recover.",
         "Balance sheet risk, filing/reporting risk, or hype/promotion risk moves into the red zone."
       ],
       "positionSizingCategory": "Small speculative basket candidate",
@@ -4209,12 +3591,615 @@
       "investorModePass": true
     },
     {
+      "symbol": "HIMS",
+      "name": "Hims & Hers Health, Inc.",
+      "sector": "Healthcare",
+      "theme": "digital health",
+      "marketCap": 3164567552,
+      "marketCapDisplay": "$3.16B",
+      "revenueGrowth": 48.6,
+      "revenueGrowthDisplay": "48.6%",
+      "revenueCagr3": 64.5495,
+      "revenueCagr3Display": "64.5%",
+      "grossMargin": 64.809,
+      "grossMarginDisplay": "64.8%",
+      "fcfTrend": "$0",
+      "dilutionTrend": "Unavailable",
+      "cashDebt": "0.46x",
+      "analystCoverage": 13,
+      "analystCoverageDisplay": "13",
+      "institutionalOwnership": "72.06%",
+      "insiderOwnership": "5.03%",
+      "catalyst": "Next earnings window shown by Yahoo: 2027-03-01.",
+      "score": 73,
+      "riskScore": 38,
+      "underRadarScore": 45,
+      "classification": "Early Quality Compounder",
+      "classificationReason": "The setup has enough business progress and survivability to deserve deeper research.",
+      "bullCase": "The upside case is that revenue keeps compounding, margins scale, dilution stays controlled, and catalysts prove there is a real business curve rather than a one-quarter trade.",
+      "bearCase": "The downside case is that valuation expectations reset, growth slows, or the market decides the company is not as unique as the story suggests.",
+      "businessModel": "It makes money by selling products or services tied to Drug Manufacturers - Specialty & Generic. In plain English: Hims & Hers Health, Inc.  operates as a consumer-first health and wellness platform that connects consumers to licensed healthcare professionals in the United States, the United Kingdom, Canada, Germany, the Republic of Ireland, France, Spain, Australia, and internationally.",
+      "whyUnderRadar": "Market cap: $3.16B; Insider ownership: 5.03%",
+      "multibaggerWhy": "Growth, market size, margin quality, survivability, and catalysts create an asymmetric research setup if execution continues.",
+      "proof": [
+        "Revenue growth above 25%: 48.6%",
+        "3-year revenue CAGR above 20%: 64.55%",
+        "Gross margin stable or improving: 64.81%",
+        "Strong cash runway: FCF positive",
+        "Real signed customers or backlog: Verify source documents",
+        "Clear catalyst in next 12-24 months: 4 listed"
+      ],
+      "mustHappen": [
+        "Revenue growth should stay above 25% or reaccelerate with proof from filings.",
+        "Gross margin should remain stable while operating losses narrow or profits expand.",
+        "Free cash flow should improve without heavy share dilution.",
+        "Customer wins, backlog, or partnerships must show real revenue impact, not vague press-release language.",
+        "The stock should remain liquid enough to exit and avoid becoming a purely hype-driven trade."
+      ],
+      "redFlags": [
+        "price is below the 50-day trend line",
+        "underperforming benchmark",
+        "operating margin is negative",
+        "profit margin is negative",
+        "debt load is elevated",
+        "current ratio is below 1"
+      ],
+      "dilutionCheck": "High if cash runway is weak or share growth is heavy.",
+      "balanceSheetCheck": "Cash $712.2M vs debt $1.56B.",
+      "catalystTimeline": [
+        "Next earnings window shown by Yahoo: 2027-03-01.",
+        "Growth itself is a catalyst if management keeps beating expectations.",
+        "Analyst target is above current price, so estimate revisions matter.",
+        "Recent Yahoo headline catalyst: Hims & Hers Adds Novo's Glemway® to Weight Loss Offering Following FDA Approval"
+      ],
+      "verdict": "Early Quality Compounder: The setup has enough business progress and survivability to deserve deeper research.",
+      "dataQuality": {
+        "marketDataDate": "2026-12-21T22:11:52.605Z",
+        "latestReportedQuarter": "2026-09-30",
+        "latestReportedQuarterEnd": "2026-09-30",
+        "lastEarningsDate": "2026-09-30",
+        "nextEarningsDate": "2027-03-01",
+        "nextEarningsDateStatus": "Estimated / Yahoo",
+        "secCrossCheck": "SEC company facts loaded for CIK 0001773751. Use EDGAR filing links for final verification.",
+        "missingOrEstimatedValues": [
+          "5-Year Revenue CAGR",
+          "FCF Growth",
+          "Revenue / Share Growth",
+          "Shares Outstanding Growth",
+          "P/E Ratio",
+          "PEG Ratio"
+        ],
+        "caveat": "This is an analytical research report, not financial advice. Missing and estimated fields are explicitly flagged when Yahoo/SEC data is incomplete."
+      },
+      "riskBreakdown": [
+        {
+          "label": "Dilution risk",
+          "score": 50,
+          "note": "High if cash runway is weak or share growth is heavy."
+        },
+        {
+          "label": "Cash burn risk",
+          "score": 25,
+          "note": "FCF $573.2M."
+        },
+        {
+          "label": "Balance sheet risk",
+          "score": 25,
+          "note": "Cash $712.2M vs debt $1.56B."
+        },
+        {
+          "label": "Valuation risk",
+          "score": 39,
+          "note": "Fair"
+        },
+        {
+          "label": "Customer concentration",
+          "score": 50,
+          "note": "Requires 10-K/customer disclosures; neutral until verified."
+        },
+        {
+          "label": "Hype / promotion risk",
+          "score": 55,
+          "note": "Headline and short-interest proxy; verify social/media manually."
+        },
+        {
+          "label": "Liquidity risk",
+          "score": 32,
+          "note": "$167.6M estimated daily dollar volume."
+        },
+        {
+          "label": "Filing / reporting risk",
+          "score": 28,
+          "note": "Recent filing links found."
+        },
+        {
+          "label": "Insider selling risk",
+          "score": 35,
+          "note": "Insider selling feed unavailable; insider ownership used as proxy."
+        }
+      ],
+      "scoreBreakdown": [
+        {
+          "label": "Revenue acceleration",
+          "weight": 20,
+          "score": 92,
+          "note": "1Y growth 48.6%, 3Y CAGR 64.55%."
+        },
+        {
+          "label": "Market size / TAM",
+          "weight": 15,
+          "score": 85,
+          "note": "healthcare / biotech market with stage-adjusted market-cap room."
+        },
+        {
+          "label": "Gross margin quality",
+          "weight": 10,
+          "score": 100,
+          "note": "Gross margin 64.81%."
+        },
+        {
+          "label": "Operating leverage",
+          "weight": 15,
+          "score": 52,
+          "note": "Operating margin trend 0 pts."
+        },
+        {
+          "label": "Balance sheet survival",
+          "weight": 10,
+          "score": 85,
+          "note": "Uses cash, debt, liquidity, and FCF."
+        },
+        {
+          "label": "Dilution control",
+          "weight": 10,
+          "score": 50,
+          "note": "Uses share trend when available; otherwise cash runway and insider alignment."
+        },
+        {
+          "label": "Moat / uniqueness",
+          "weight": 10,
+          "score": 59,
+          "note": "Possible moat"
+        },
+        {
+          "label": "Catalyst strength",
+          "weight": 5,
+          "score": 57,
+          "note": "1 catalyst headlines; Mixed / normal tape."
+        },
+        {
+          "label": "Under-the-radar factor",
+          "weight": 5,
+          "score": 45,
+          "note": "Market cap, coverage, ownership, media, volume, short interest, and insiders."
+        }
+      ],
+      "earlyProof": [
+        {
+          "label": "Revenue growth above 25%",
+          "passed": true,
+          "value": "48.6%"
+        },
+        {
+          "label": "3-year revenue CAGR above 20%",
+          "passed": true,
+          "value": "64.55%"
+        },
+        {
+          "label": "Gross margin stable or improving",
+          "passed": true,
+          "value": "64.81%"
+        },
+        {
+          "label": "Operating losses narrowing / leverage improving",
+          "passed": false,
+          "value": "0 pts"
+        },
+        {
+          "label": "FCF improving",
+          "passed": false,
+          "value": "$0"
+        },
+        {
+          "label": "Revenue per share growing",
+          "passed": false,
+          "value": "Needs share history verification"
+        },
+        {
+          "label": "Low dilution",
+          "passed": false,
+          "value": "Unavailable"
+        },
+        {
+          "label": "Strong cash runway",
+          "passed": true,
+          "value": "FCF positive"
+        },
+        {
+          "label": "Real signed customers or backlog",
+          "passed": true,
+          "value": "Verify source documents"
+        },
+        {
+          "label": "Clear catalyst in next 12-24 months",
+          "passed": true,
+          "value": "4 listed"
+        }
+      ],
+      "underRadarFactors": [
+        {
+          "label": "Market cap",
+          "value": "$3.16B",
+          "score": 85,
+          "note": "Best hidden setups are usually small or mid cap, not already mega-cap."
+        },
+        {
+          "label": "Analyst coverage",
+          "value": "13 analysts",
+          "score": 38,
+          "note": "Lower coverage can mean fewer investors understand the story yet."
+        },
+        {
+          "label": "Institutional ownership",
+          "value": "72.06%",
+          "score": 36,
+          "note": "Some sponsorship is good; extreme sponsorship can mean the name is already discovered."
+        },
+        {
+          "label": "Media coverage",
+          "value": "8 Yahoo headlines",
+          "score": 28,
+          "note": "Low headline count can support under-the-radar status."
+        },
+        {
+          "label": "Social media hype",
+          "value": "Proxy 10",
+          "score": 48,
+          "note": "Uses headlines, bullish headline count, and short interest as a hype proxy."
+        },
+        {
+          "label": "Trading volume",
+          "value": "$167.6M/day",
+          "score": 24,
+          "note": "Enough liquidity matters, but very high dollar volume usually means the stock is already known."
+        },
+        {
+          "label": "Short interest",
+          "value": "27.94%",
+          "score": 38,
+          "note": "Moderate skepticism can create fuel; extreme short interest can also flag real problems."
+        },
+        {
+          "label": "Insider ownership",
+          "value": "5.03%",
+          "score": 65,
+          "note": "Founder/insider ownership helps alignment when the company is still early."
+        }
+      ],
+      "institutionalReview": {
+        "gates": [
+          {
+            "label": "Real revenue and normal listing",
+            "status": "pass",
+            "note": "Revenue and market-cap fields are available."
+          },
+          {
+            "label": "Growth durability",
+            "status": "pass",
+            "note": "Revenue growth 48.6%; 3-year CAGR 64.5%."
+          },
+          {
+            "label": "Gross margin quality",
+            "status": "pass",
+            "note": "High-quality compounders usually need durable gross margins. Score 100/100."
+          },
+          {
+            "label": "Operating leverage",
+            "status": "warn",
+            "note": "Losses should narrow or margins should expand as revenue scales. Score 52/100."
+          },
+          {
+            "label": "Balance sheet survival",
+            "status": "pass",
+            "note": "The company should be able to fund the next stage without desperate financing. Score 85/100."
+          },
+          {
+            "label": "Dilution control",
+            "status": "fail",
+            "note": "Revenue per share and share-count discipline matter more than headline revenue. Score 50/100."
+          },
+          {
+            "label": "Moat or uniqueness",
+            "status": "warn",
+            "note": "The business needs a reason competitors cannot easily copy the upside. Score 59/100."
+          },
+          {
+            "label": "Catalyst backed by real evidence",
+            "status": "pass",
+            "note": "A 12-24 month catalyst passed the proof checklist."
+          },
+          {
+            "label": "Under-the-radar but investable",
+            "status": "warn",
+            "note": "Under-the-radar score 45/100. This should mean overlooked, not illiquid or broken."
+          }
+        ],
+        "hardFlags": [],
+        "gateScore": 74,
+        "tier": "Watchlist - Needs Proof",
+        "investorRead": "Interesting, but not proven enough. Track the next two quarters and demand better evidence before upgrading.",
+        "filingHomework": [
+          "Read the latest 10-K and 10-Q revenue footnotes: product mix, geography, customer concentration, and one-time revenue.",
+          "Verify share count, stock-based compensation, convertibles, warrants, ATM programs, and revenue per share trend.",
+          "Check cash burn, debt maturities, covenants, interest cost, and whether cash runway is at least 12-24 months if unprofitable.",
+          "Confirm backlog, customer wins, and partnerships in filings or earnings calls instead of relying on press-release wording.",
+          "Compare gross margin and operating margin direction against the closest public peers."
+        ],
+        "nextReviewTriggers": [
+          "Next earnings report confirms revenue acceleration without worse dilution.",
+          "Operating losses narrow or FCF trend improves for another quarter.",
+          "A major customer, backlog, product, or regulatory catalyst becomes measurable in filings.",
+          "Valuation resets enough that upside is not dependent on perfect execution."
+        ]
+      },
+      "researchTier": "Watchlist - Needs Proof",
+      "gateScore": 74,
+      "investorRead": "Interesting, but not proven enough. Track the next two quarters and demand better evidence before upgrading.",
+      "proofScore": 72,
+      "proofComponents": [
+        {
+          "label": "Real revenue growth",
+          "weight": 16,
+          "score": 95,
+          "read": "48.6%"
+        },
+        {
+          "label": "Gross margin stability",
+          "weight": 11,
+          "score": 100,
+          "read": "64.8%"
+        },
+        {
+          "label": "Operating margin improvement",
+          "weight": 14,
+          "score": 52,
+          "read": "Operating margin trend 0 pts."
+        },
+        {
+          "label": "Free cash flow improvement",
+          "weight": 12,
+          "score": 70,
+          "read": "$0"
+        },
+        {
+          "label": "Revenue per share growth",
+          "weight": 11,
+          "score": 42,
+          "read": "Needs share history verification"
+        },
+        {
+          "label": "Customer/backlog proof",
+          "weight": 10,
+          "score": 82,
+          "read": "Verify source documents"
+        },
+        {
+          "label": "Management execution",
+          "weight": 10,
+          "score": 70,
+          "read": "Interesting, but not proven enough. Track the next two quarters and demand better evidence before upgrading."
+        },
+        {
+          "label": "Insider/institutional confidence",
+          "weight": 8,
+          "score": 45,
+          "read": "Institutions: 72.06%; insiders: 5.03%."
+        },
+        {
+          "label": "Story becoming real",
+          "weight": 8,
+          "score": 85,
+          "read": "6 early proof signals passed."
+        }
+      ],
+      "hiddenFactorScore": 57,
+      "hiddenFactorComponents": [
+        {
+          "label": "Low analyst coverage",
+          "weight": 15,
+          "score": 48,
+          "read": "13"
+        },
+        {
+          "label": "Low media coverage",
+          "weight": 12,
+          "score": 38,
+          "read": "8 recent Yahoo items."
+        },
+        {
+          "label": "Low retail hype",
+          "weight": 14,
+          "score": 45,
+          "read": "Headline and short-interest proxy; verify social/media manually."
+        },
+        {
+          "label": "Low but improving institutional ownership",
+          "weight": 12,
+          "score": 36,
+          "read": "72.06%"
+        },
+        {
+          "label": "Recently improving fundamentals",
+          "weight": 16,
+          "score": 77,
+          "read": "Uses growth, leverage, and survivability."
+        },
+        {
+          "label": "Small/mid-cap status",
+          "weight": 11,
+          "score": 78,
+          "read": "$3.16B"
+        },
+        {
+          "label": "Misunderstood business model",
+          "weight": 10,
+          "score": 66,
+          "read": "digital health"
+        },
+        {
+          "label": "Inflection not fully priced",
+          "weight": 10,
+          "score": 74,
+          "read": "Score/risk balance proxy; verify valuation manually."
+        }
+      ],
+      "multibaggerPath": {
+        "currentMarketCap": "$3.16B",
+        "threeXMarketCap": "$9.49B",
+        "fiveXMarketCap": "$15.82B",
+        "tenXMarketCap": "$31.65B",
+        "path3": "realistic",
+        "path5": "stretched",
+        "path10": "unrealistic",
+        "operational3x": "Sustain above-market revenue growth, keep dilution controlled, and show margin or FCF improvement over the next several quarters.",
+        "operational5x": "Compound revenue for multiple years, prove operating leverage, convert catalysts into measurable revenue, and avoid balance-sheet stress.",
+        "operational10x": "Become a category leader in a large market with durable margins, strong execution, limited dilution, and a valuation re-rating backed by fundamentals.",
+        "overall": "credible early path"
+      },
+      "dilutionResearch": {
+        "shareCountGrowth1y": "Unavailable",
+        "shareCountGrowth3y": "Unavailable - verify in SEC filings",
+        "shareCountGrowth5y": "Unavailable - verify in SEC filings",
+        "stockBasedCompensation": "Unavailable in scanner feed - check latest 10-K/10-Q",
+        "revenuePerShareTrend": "Needs share history verification",
+        "recentOfferingsOrConvertibles": "No offering/convertible flag found in available feed.",
+        "dilutionRisk": "Medium",
+        "read": "High if cash runway is weak or share growth is heavy."
+      },
+      "inflectionSignal": {
+        "classification": "Early inflection",
+        "signals": [
+          {
+            "label": "Revenue acceleration",
+            "passed": true,
+            "value": "48.6%"
+          },
+          {
+            "label": "Margin expansion",
+            "passed": true,
+            "value": "Operating margin trend 0 pts."
+          },
+          {
+            "label": "Operating loss narrowing",
+            "passed": false,
+            "value": "0 pts"
+          },
+          {
+            "label": "Free cash flow improvement",
+            "passed": false,
+            "value": "$0"
+          },
+          {
+            "label": "First profitable quarter",
+            "passed": false,
+            "value": "Headline proxy - verify earnings release."
+          },
+          {
+            "label": "Backlog growth",
+            "passed": false,
+            "value": "Headline/report proxy."
+          },
+          {
+            "label": "Product adoption",
+            "passed": false,
+            "value": "Headline/report proxy."
+          },
+          {
+            "label": "Major customer wins",
+            "passed": true,
+            "value": "Verify source documents"
+          },
+          {
+            "label": "Sector tailwind",
+            "passed": true,
+            "value": "digital health"
+          },
+          {
+            "label": "Valuation reset after selloff",
+            "passed": false,
+            "value": "Fair"
+          }
+        ]
+      },
+      "catalystTimelineDesk": {
+        "next3Months": [
+          {
+            "text": "Next earnings window shown by Yahoo: 2027-03-01.",
+            "strength": "Strong"
+          }
+        ],
+        "next6Months": [
+          {
+            "text": "Growth itself is a catalyst if management keeps beating expectations.",
+            "strength": "Weak"
+          },
+          {
+            "text": "Analyst target is above current price, so estimate revisions matter.",
+            "strength": "Medium"
+          }
+        ],
+        "next12Months": [
+          {
+            "text": "Recent Yahoo headline catalyst: Hims & Hers Adds Novo's Glemway® to Weight Loss Offering Following FDA Approval",
+            "strength": "Strong"
+          },
+          {
+            "text": "Hims & Hers Adds Novo's Glemway® to Weight Loss Offering Following FDA Approval",
+            "strength": "Strong"
+          }
+        ],
+        "next24Months": [
+          {
+            "text": "Next two to four earnings reports must confirm growth, margin, cash flow, and dilution trends.",
+            "strength": "Strong"
+          }
+        ]
+      },
+      "entryQuality": {
+        "classification": "Broken chart",
+        "priceVs50Day": "-28.6% vs 50-day EMA",
+        "priceVs200Day": "-45.5% vs long-term EMA proxy",
+        "rsi": 44.7,
+        "support": "$11.99",
+        "resistance": "$18.03",
+        "volumeTrend": "Weak",
+        "highLowLocation": "43.7% of 55-day high",
+        "earningsReaction": "Earnings/guidance language found - wait for confirmation if volatility is elevated."
+      },
+      "killCriteria": [
+        "Revenue growth drops materially below the current 48.6% trajectory or misses the growth thesis for two quarters.",
+        "Gross margin or operating leverage deteriorates instead of improving with scale.",
+        "Free cash flow worsens and cash runway becomes dependent on unfavorable financing.",
+        "Dilution accelerates beyond the current read: Unavailable.",
+        "A major customer, backlog, product, or partnership catalyst fails to convert into real revenue.",
+        "The stock breaks major long-term support near $11.99 and fails to recover.",
+        "Balance sheet risk, filing/reporting risk, or hype/promotion risk moves into the red zone."
+      ],
+      "positionSizingCategory": "Small speculative basket candidate",
+      "finalResearchVerdict": "Watchlist only",
+      "bestPracticalApproach": "Use basket discipline: top 20 watchlist, top 5 deep research, top 3 starter candidates, add only after proof improves.",
+      "researchDeskScore": 69,
+      "initialFilterPass": true,
+      "qualityModePass": true,
+      "investorModePass": true
+    },
+    {
       "symbol": "TWST",
       "name": "Twist Bioscience Corporation",
       "sector": "Healthcare",
       "theme": "synthetic biology tools",
-      "marketCap": 8889138176,
-      "marketCapDisplay": "$8.89B",
+      "marketCap": 9478883328,
+      "marketCapDisplay": "$9.48B",
       "revenueGrowth": 27.9,
       "revenueGrowthDisplay": "27.9%",
       "revenueCagr3": 23.2975,
@@ -4230,14 +4215,14 @@
       "insiderOwnership": "0.77%",
       "catalyst": "Next earnings window shown by Yahoo: 2027-02-01.",
       "score": 73,
-      "riskScore": 42,
+      "riskScore": 43,
       "underRadarScore": 42,
       "classification": "Speculative Multibagger Candidate",
       "classificationReason": "The setup has enough business progress and survivability to deserve deeper research.",
       "bullCase": "The upside case is that revenue keeps compounding, margins scale, dilution stays controlled, and catalysts prove there is a real business curve rather than a one-quarter trade.",
       "bearCase": "The downside case is that valuation expectations reset, growth slows, or the market decides the company is not as unique as the story suggests.",
       "businessModel": "It makes money by selling products or services tied to Biotechnology. In plain English: Twist Bioscience Corporation manufactures and sells synthetic DNA-based products.  It offers synthetic genes and gene fragments used in product development for therapeutics, diagnostics, chemicals/materials, food/agriculture, data storage, and various applications within academic research by biotech, pharma, industrial chemical, and agricultural companies, as well as academic labs; and Oligo pools used in targeted NGS, CRISPR gene editing, mutagenesis experiments, DNA origami, and other applications.",
-      "whyUnderRadar": "Market cap: $8.89B",
+      "whyUnderRadar": "Market cap: $9.48B",
       "multibaggerWhy": "Growth, market size, margin quality, survivability, and catalysts create an asymmetric research setup if execution continues.",
       "proof": [
         "Revenue growth above 25%: 27.9%",
@@ -4255,9 +4240,11 @@
         "The stock should remain liquid enough to exit and avoid becoming a purely hype-driven trade."
       ],
       "redFlags": [
+        "RSI is extended",
         "underperforming benchmark",
         "operating margin is negative",
         "profit margin is negative",
+        "analyst target implies downside",
         "Insider selling risk: Insider selling feed unavailable; insider ownership used as proxy."
       ],
       "dilutionCheck": "High if cash runway is weak or share growth is heavy.",
@@ -4270,7 +4257,7 @@
       ],
       "verdict": "Speculative Multibagger Candidate: The setup has enough business progress and survivability to deserve deeper research.",
       "dataQuality": {
-        "marketDataDate": "2026-12-18T23:50:57.755Z",
+        "marketDataDate": "2026-12-21T22:12:00.672Z",
         "latestReportedQuarter": "2026-09-30",
         "latestReportedQuarterEnd": "2026-09-30",
         "lastEarningsDate": "2026-09-30",
@@ -4305,7 +4292,7 @@
         },
         {
           "label": "Valuation risk",
-          "score": 32,
+          "score": 40,
           "note": "Fair"
         },
         {
@@ -4321,7 +4308,7 @@
         {
           "label": "Liquidity risk",
           "score": 32,
-          "note": "$343M estimated daily dollar volume."
+          "note": "$370.2M estimated daily dollar volume."
         },
         {
           "label": "Filing / reporting risk",
@@ -4445,7 +4432,7 @@
       "underRadarFactors": [
         {
           "label": "Market cap",
-          "value": "$8.89B",
+          "value": "$9.48B",
           "score": 85,
           "note": "Best hidden setups are usually small or mid cap, not already mega-cap."
         },
@@ -4475,7 +4462,7 @@
         },
         {
           "label": "Trading volume",
-          "value": "$343M/day",
+          "value": "$370.2M/day",
           "score": 24,
           "note": "Enough liquidity matters, but very high dollar volume usually means the stock is already known."
         },
@@ -4654,7 +4641,7 @@
           "label": "Small/mid-cap status",
           "weight": 11,
           "score": 58,
-          "read": "$8.89B"
+          "read": "$9.48B"
         },
         {
           "label": "Misunderstood business model",
@@ -4670,10 +4657,10 @@
         }
       ],
       "multibaggerPath": {
-        "currentMarketCap": "$8.89B",
-        "threeXMarketCap": "$26.67B",
-        "fiveXMarketCap": "$44.45B",
-        "tenXMarketCap": "$88.89B",
+        "currentMarketCap": "$9.48B",
+        "threeXMarketCap": "$28.44B",
+        "fiveXMarketCap": "$47.39B",
+        "tenXMarketCap": "$94.79B",
         "path3": "stretched",
         "path5": "stretched",
         "path10": "unrealistic",
@@ -4787,13 +4774,13 @@
       },
       "entryQuality": {
         "classification": "Too extended",
-        "priceVs50Day": "6.4% vs 50-day EMA",
-        "priceVs200Day": "14.6% vs long-term EMA proxy",
-        "rsi": 72.6,
-        "support": "$122.55",
-        "resistance": "$153.86",
+        "priceVs50Day": "12.8% vs 50-day EMA",
+        "priceVs200Day": "21.8% vs long-term EMA proxy",
+        "rsi": 77.7,
+        "support": "$123.2",
+        "resistance": "$186.52",
         "volumeTrend": "Constructive",
-        "highLowLocation": "63.6% of 55-day high",
+        "highLowLocation": "67.8% of 55-day high",
         "earningsReaction": "Earnings/guidance language found - wait for confirmation if volatility is elevated."
       },
       "killCriteria": [
@@ -4802,13 +4789,604 @@
         "Free cash flow worsens and cash runway becomes dependent on unfavorable financing.",
         "Dilution accelerates beyond the current read: Unavailable.",
         "A major customer, backlog, product, or partnership catalyst fails to convert into real revenue.",
-        "The stock breaks major long-term support near $122.55 and fails to recover.",
+        "The stock breaks major long-term support near $123.2 and fails to recover.",
         "Balance sheet risk, filing/reporting risk, or hype/promotion risk moves into the red zone."
       ],
       "positionSizingCategory": "Small speculative basket candidate",
       "finalResearchVerdict": "Watchlist only",
       "bestPracticalApproach": "Use basket discipline: top 20 watchlist, top 5 deep research, top 3 starter candidates, add only after proof improves.",
       "researchDeskScore": 68,
+      "initialFilterPass": true,
+      "qualityModePass": true,
+      "investorModePass": true
+    },
+    {
+      "symbol": "PL",
+      "name": "Planet Labs PBC",
+      "sector": "Industrials",
+      "theme": "satellite imaging",
+      "marketCap": 5190849536,
+      "marketCapDisplay": "$5.19B",
+      "revenueGrowth": 31.8,
+      "revenueGrowthDisplay": "31.8%",
+      "revenueCagr3": 17.1791,
+      "revenueCagr3Display": "17.2%",
+      "grossMargin": 55.895,
+      "grossMarginDisplay": "55.9%",
+      "fcfTrend": "$0",
+      "dilutionTrend": "Unavailable",
+      "cashDebt": "1.58x",
+      "analystCoverage": 13,
+      "analystCoverageDisplay": "13",
+      "institutionalOwnership": "80.31%",
+      "insiderOwnership": "1.12%",
+      "catalyst": "Next earnings window shown by Yahoo: 2027-03-18.",
+      "score": 73,
+      "riskScore": 41,
+      "underRadarScore": 51,
+      "classification": "Early Quality Compounder",
+      "classificationReason": "The setup has enough business progress and survivability to deserve deeper research.",
+      "bullCase": "The upside case is that revenue keeps compounding, margins scale, dilution stays controlled, and catalysts prove there is a real business curve rather than a one-quarter trade.",
+      "bearCase": "The downside case is that valuation expectations reset, growth slows, or the market decides the company is not as unique as the story suggests.",
+      "businessModel": "It makes money by selling products or services tied to Aerospace & Defense. In plain English: Planet Labs PBC engages in the design, construction, and launch of constellations of satellites with the intent of providing high-cadence geospatial data delivered to customers through an online platform in the United States and internationally.  The company offers SuperDove satellites to create an always-online scanner for the planet, with the goal of imaging the Earth every day at a ground sampling distance (GSD) resolution of up to 3.",
+      "whyUnderRadar": "Market cap: $5.19B; Trading volume: $142.4M/day; Short interest: 12.2%",
+      "multibaggerWhy": "Growth, market size, margin quality, survivability, and catalysts create an asymmetric research setup if execution continues.",
+      "proof": [
+        "Revenue growth above 25%: 31.8%",
+        "Gross margin stable or improving: 55.9%",
+        "Strong cash runway: 46.7 years",
+        "Real signed customers or backlog: Verify source documents",
+        "Clear catalyst in next 12-24 months: 3 listed"
+      ],
+      "mustHappen": [
+        "Revenue growth should stay above 25% or reaccelerate with proof from filings.",
+        "Gross margin should remain stable while operating losses narrow or profits expand.",
+        "Free cash flow should improve without heavy share dilution.",
+        "Customer wins, backlog, or partnerships must show real revenue impact, not vague press-release language.",
+        "The stock should remain liquid enough to exit and avoid becoming a purely hype-driven trade."
+      ],
+      "redFlags": [
+        "RSI is extended",
+        "underperforming benchmark",
+        "operating margin is negative",
+        "profit margin is negative",
+        "forward P/E is expensive"
+      ],
+      "dilutionCheck": "High if cash runway is weak or share growth is heavy.",
+      "balanceSheetCheck": "Cash $784.6M vs debt $497.4M.",
+      "catalystTimeline": [
+        "Next earnings window shown by Yahoo: 2027-03-18.",
+        "Growth itself is a catalyst if management keeps beating expectations.",
+        "Analyst target is above current price, so estimate revisions matter."
+      ],
+      "verdict": "Early Quality Compounder: The setup has enough business progress and survivability to deserve deeper research.",
+      "dataQuality": {
+        "marketDataDate": "2026-12-21T22:12:08.691Z",
+        "latestReportedQuarter": "2026-10-31",
+        "latestReportedQuarterEnd": "2026-10-31",
+        "lastEarningsDate": "2026-10-31",
+        "nextEarningsDate": "2027-03-18",
+        "nextEarningsDateStatus": "Estimated / Yahoo",
+        "secCrossCheck": "SEC company facts loaded for CIK 0001836833. Use EDGAR filing links for final verification.",
+        "missingOrEstimatedValues": [
+          "5-Year Revenue CAGR",
+          "FCF Growth",
+          "Revenue / Share Growth",
+          "Shares Outstanding Growth",
+          "P/E Ratio",
+          "PEG Ratio"
+        ],
+        "caveat": "This is an analytical research report, not financial advice. Missing and estimated fields are explicitly flagged when Yahoo/SEC data is incomplete."
+      },
+      "riskBreakdown": [
+        {
+          "label": "Dilution risk",
+          "score": 50,
+          "note": "High if cash runway is weak or share growth is heavy."
+        },
+        {
+          "label": "Cash burn risk",
+          "score": 45,
+          "note": "FCF $-16.8M."
+        },
+        {
+          "label": "Balance sheet risk",
+          "score": 25,
+          "note": "Cash $784.6M vs debt $497.4M."
+        },
+        {
+          "label": "Valuation risk",
+          "score": 51,
+          "note": "Expensive but possible"
+        },
+        {
+          "label": "Customer concentration",
+          "score": 50,
+          "note": "Requires 10-K/customer disclosures; neutral until verified."
+        },
+        {
+          "label": "Hype / promotion risk",
+          "score": 55,
+          "note": "Headline and short-interest proxy; verify social/media manually."
+        },
+        {
+          "label": "Liquidity risk",
+          "score": 32,
+          "note": "$142.4M estimated daily dollar volume."
+        },
+        {
+          "label": "Filing / reporting risk",
+          "score": 28,
+          "note": "Recent filing links found."
+        },
+        {
+          "label": "Insider selling risk",
+          "score": 35,
+          "note": "Insider selling feed unavailable; insider ownership used as proxy."
+        }
+      ],
+      "scoreBreakdown": [
+        {
+          "label": "Revenue acceleration",
+          "weight": 20,
+          "score": 91,
+          "note": "1Y growth 31.8%, 3Y CAGR 17.18%."
+        },
+        {
+          "label": "Market size / TAM",
+          "weight": 15,
+          "score": 85,
+          "note": "Industrials market with stage-adjusted market-cap room."
+        },
+        {
+          "label": "Gross margin quality",
+          "weight": 10,
+          "score": 100,
+          "note": "Gross margin 55.9%."
+        },
+        {
+          "label": "Operating leverage",
+          "weight": 15,
+          "score": 52,
+          "note": "Operating margin trend 0 pts."
+        },
+        {
+          "label": "Balance sheet survival",
+          "weight": 10,
+          "score": 82,
+          "note": "Cash runway around 46.7 years."
+        },
+        {
+          "label": "Dilution control",
+          "weight": 10,
+          "score": 50,
+          "note": "Uses share trend when available; otherwise cash runway and insider alignment."
+        },
+        {
+          "label": "Moat / uniqueness",
+          "weight": 10,
+          "score": 59,
+          "note": "Possible moat"
+        },
+        {
+          "label": "Catalyst strength",
+          "weight": 5,
+          "score": 53,
+          "note": "0 catalyst headlines; Mixed / normal tape."
+        },
+        {
+          "label": "Under-the-radar factor",
+          "weight": 5,
+          "score": 51,
+          "note": "Market cap, coverage, ownership, media, volume, short interest, and insiders."
+        }
+      ],
+      "earlyProof": [
+        {
+          "label": "Revenue growth above 25%",
+          "passed": true,
+          "value": "31.8%"
+        },
+        {
+          "label": "3-year revenue CAGR above 20%",
+          "passed": false,
+          "value": "17.18%"
+        },
+        {
+          "label": "Gross margin stable or improving",
+          "passed": true,
+          "value": "55.9%"
+        },
+        {
+          "label": "Operating losses narrowing / leverage improving",
+          "passed": false,
+          "value": "0 pts"
+        },
+        {
+          "label": "FCF improving",
+          "passed": false,
+          "value": "$0"
+        },
+        {
+          "label": "Revenue per share growing",
+          "passed": false,
+          "value": "Needs share history verification"
+        },
+        {
+          "label": "Low dilution",
+          "passed": false,
+          "value": "Unavailable"
+        },
+        {
+          "label": "Strong cash runway",
+          "passed": true,
+          "value": "46.7 years"
+        },
+        {
+          "label": "Real signed customers or backlog",
+          "passed": true,
+          "value": "Verify source documents"
+        },
+        {
+          "label": "Clear catalyst in next 12-24 months",
+          "passed": true,
+          "value": "3 listed"
+        }
+      ],
+      "underRadarFactors": [
+        {
+          "label": "Market cap",
+          "value": "$5.19B",
+          "score": 85,
+          "note": "Best hidden setups are usually small or mid cap, not already mega-cap."
+        },
+        {
+          "label": "Analyst coverage",
+          "value": "13 analysts",
+          "score": 38,
+          "note": "Lower coverage can mean fewer investors understand the story yet."
+        },
+        {
+          "label": "Institutional ownership",
+          "value": "80.31%",
+          "score": 36,
+          "note": "Some sponsorship is good; extreme sponsorship can mean the name is already discovered."
+        },
+        {
+          "label": "Media coverage",
+          "value": "8 Yahoo headlines",
+          "score": 28,
+          "note": "Low headline count can support under-the-radar status."
+        },
+        {
+          "label": "Social media hype",
+          "value": "Proxy 10",
+          "score": 48,
+          "note": "Uses headlines, bullish headline count, and short interest as a hype proxy."
+        },
+        {
+          "label": "Trading volume",
+          "value": "$142.4M/day",
+          "score": 62,
+          "note": "Enough liquidity matters, but very high dollar volume usually means the stock is already known."
+        },
+        {
+          "label": "Short interest",
+          "value": "12.2%",
+          "score": 72,
+          "note": "Moderate skepticism can create fuel; extreme short interest can also flag real problems."
+        },
+        {
+          "label": "Insider ownership",
+          "value": "1.12%",
+          "score": 36,
+          "note": "Founder/insider ownership helps alignment when the company is still early."
+        }
+      ],
+      "institutionalReview": {
+        "gates": [
+          {
+            "label": "Real revenue and normal listing",
+            "status": "pass",
+            "note": "Revenue and market-cap fields are available."
+          },
+          {
+            "label": "Growth durability",
+            "status": "warn",
+            "note": "Revenue growth 31.8%; 3-year CAGR 17.2%."
+          },
+          {
+            "label": "Gross margin quality",
+            "status": "pass",
+            "note": "High-quality compounders usually need durable gross margins. Score 100/100."
+          },
+          {
+            "label": "Operating leverage",
+            "status": "warn",
+            "note": "Losses should narrow or margins should expand as revenue scales. Score 52/100."
+          },
+          {
+            "label": "Balance sheet survival",
+            "status": "pass",
+            "note": "The company should be able to fund the next stage without desperate financing. Score 82/100."
+          },
+          {
+            "label": "Dilution control",
+            "status": "fail",
+            "note": "Revenue per share and share-count discipline matter more than headline revenue. Score 50/100."
+          },
+          {
+            "label": "Moat or uniqueness",
+            "status": "warn",
+            "note": "The business needs a reason competitors cannot easily copy the upside. Score 59/100."
+          },
+          {
+            "label": "Catalyst backed by real evidence",
+            "status": "pass",
+            "note": "A 12-24 month catalyst passed the proof checklist."
+          },
+          {
+            "label": "Under-the-radar but investable",
+            "status": "warn",
+            "note": "Under-the-radar score 51/100. This should mean overlooked, not illiquid or broken."
+          }
+        ],
+        "hardFlags": [],
+        "gateScore": 69,
+        "tier": "Watchlist - Needs Proof",
+        "investorRead": "Interesting, but not proven enough. Track the next two quarters and demand better evidence before upgrading.",
+        "filingHomework": [
+          "Read the latest 10-K and 10-Q revenue footnotes: product mix, geography, customer concentration, and one-time revenue.",
+          "Verify share count, stock-based compensation, convertibles, warrants, ATM programs, and revenue per share trend.",
+          "Check cash burn, debt maturities, covenants, interest cost, and whether cash runway is at least 12-24 months if unprofitable.",
+          "Confirm backlog, customer wins, and partnerships in filings or earnings calls instead of relying on press-release wording.",
+          "Compare gross margin and operating margin direction against the closest public peers."
+        ],
+        "nextReviewTriggers": [
+          "Next earnings report confirms revenue acceleration without worse dilution.",
+          "Operating losses narrow or FCF trend improves for another quarter.",
+          "A major customer, backlog, product, or regulatory catalyst becomes measurable in filings.",
+          "Valuation resets enough that upside is not dependent on perfect execution."
+        ]
+      },
+      "researchTier": "Watchlist - Needs Proof",
+      "gateScore": 69,
+      "investorRead": "Interesting, but not proven enough. Track the next two quarters and demand better evidence before upgrading.",
+      "proofScore": 68,
+      "proofComponents": [
+        {
+          "label": "Real revenue growth",
+          "weight": 16,
+          "score": 78,
+          "read": "31.8%"
+        },
+        {
+          "label": "Gross margin stability",
+          "weight": 11,
+          "score": 100,
+          "read": "55.9%"
+        },
+        {
+          "label": "Operating margin improvement",
+          "weight": 14,
+          "score": 52,
+          "read": "Operating margin trend 0 pts."
+        },
+        {
+          "label": "Free cash flow improvement",
+          "weight": 12,
+          "score": 70,
+          "read": "$0"
+        },
+        {
+          "label": "Revenue per share growth",
+          "weight": 11,
+          "score": 42,
+          "read": "Needs share history verification"
+        },
+        {
+          "label": "Customer/backlog proof",
+          "weight": 10,
+          "score": 82,
+          "read": "Verify source documents"
+        },
+        {
+          "label": "Management execution",
+          "weight": 10,
+          "score": 67,
+          "read": "Interesting, but not proven enough. Track the next two quarters and demand better evidence before upgrading."
+        },
+        {
+          "label": "Insider/institutional confidence",
+          "weight": 8,
+          "score": 51,
+          "read": "Institutions: 80.31%; insiders: 1.12%."
+        },
+        {
+          "label": "Story becoming real",
+          "weight": 8,
+          "score": 70,
+          "read": "5 early proof signals passed."
+        }
+      ],
+      "hiddenFactorScore": 55,
+      "hiddenFactorComponents": [
+        {
+          "label": "Low analyst coverage",
+          "weight": 15,
+          "score": 48,
+          "read": "13"
+        },
+        {
+          "label": "Low media coverage",
+          "weight": 12,
+          "score": 38,
+          "read": "8 recent Yahoo items."
+        },
+        {
+          "label": "Low retail hype",
+          "weight": 14,
+          "score": 45,
+          "read": "Headline and short-interest proxy; verify social/media manually."
+        },
+        {
+          "label": "Low but improving institutional ownership",
+          "weight": 12,
+          "score": 36,
+          "read": "80.31%"
+        },
+        {
+          "label": "Recently improving fundamentals",
+          "weight": 16,
+          "score": 76,
+          "read": "Uses growth, leverage, and survivability."
+        },
+        {
+          "label": "Small/mid-cap status",
+          "weight": 11,
+          "score": 58,
+          "read": "$5.19B"
+        },
+        {
+          "label": "Misunderstood business model",
+          "weight": 10,
+          "score": 66,
+          "read": "satellite imaging"
+        },
+        {
+          "label": "Inflection not fully priced",
+          "weight": 10,
+          "score": 74,
+          "read": "Score/risk balance proxy; verify valuation manually."
+        }
+      ],
+      "multibaggerPath": {
+        "currentMarketCap": "$5.19B",
+        "threeXMarketCap": "$15.57B",
+        "fiveXMarketCap": "$25.95B",
+        "tenXMarketCap": "$51.91B",
+        "path3": "stretched",
+        "path5": "stretched",
+        "path10": "unrealistic",
+        "operational3x": "Sustain above-market revenue growth, keep dilution controlled, and show margin or FCF improvement over the next several quarters.",
+        "operational5x": "Compound revenue for multiple years, prove operating leverage, convert catalysts into measurable revenue, and avoid balance-sheet stress.",
+        "operational10x": "Become a category leader in a large market with durable margins, strong execution, limited dilution, and a valuation re-rating backed by fundamentals.",
+        "overall": "needs more proof"
+      },
+      "dilutionResearch": {
+        "shareCountGrowth1y": "Unavailable",
+        "shareCountGrowth3y": "Unavailable - verify in SEC filings",
+        "shareCountGrowth5y": "Unavailable - verify in SEC filings",
+        "stockBasedCompensation": "Unavailable in scanner feed - check latest 10-K/10-Q",
+        "revenuePerShareTrend": "Needs share history verification",
+        "recentOfferingsOrConvertibles": "No offering/convertible flag found in available feed.",
+        "dilutionRisk": "Medium",
+        "read": "High if cash runway is weak or share growth is heavy."
+      },
+      "inflectionSignal": {
+        "classification": "No clear inflection",
+        "signals": [
+          {
+            "label": "Revenue acceleration",
+            "passed": true,
+            "value": "31.8%"
+          },
+          {
+            "label": "Margin expansion",
+            "passed": true,
+            "value": "Operating margin trend 0 pts."
+          },
+          {
+            "label": "Operating loss narrowing",
+            "passed": false,
+            "value": "0 pts"
+          },
+          {
+            "label": "Free cash flow improvement",
+            "passed": false,
+            "value": "$0"
+          },
+          {
+            "label": "First profitable quarter",
+            "passed": false,
+            "value": "Headline proxy - verify earnings release."
+          },
+          {
+            "label": "Backlog growth",
+            "passed": false,
+            "value": "Headline/report proxy."
+          },
+          {
+            "label": "Product adoption",
+            "passed": false,
+            "value": "Headline/report proxy."
+          },
+          {
+            "label": "Major customer wins",
+            "passed": true,
+            "value": "Verify source documents"
+          },
+          {
+            "label": "Sector tailwind",
+            "passed": false,
+            "value": "satellite imaging"
+          },
+          {
+            "label": "Valuation reset after selloff",
+            "passed": false,
+            "value": "Expensive but possible"
+          }
+        ]
+      },
+      "catalystTimelineDesk": {
+        "next3Months": [
+          {
+            "text": "Next earnings window shown by Yahoo: 2027-03-18.",
+            "strength": "Strong"
+          }
+        ],
+        "next6Months": [
+          {
+            "text": "Growth itself is a catalyst if management keeps beating expectations.",
+            "strength": "Weak"
+          },
+          {
+            "text": "Analyst target is above current price, so estimate revisions matter.",
+            "strength": "Medium"
+          }
+        ],
+        "next12Months": [],
+        "next24Months": [
+          {
+            "text": "Next two to four earnings reports must confirm growth, margin, cash flow, and dilution trends.",
+            "strength": "Strong"
+          }
+        ]
+      },
+      "entryQuality": {
+        "classification": "Too extended",
+        "priceVs50Day": "5.7% vs 50-day EMA",
+        "priceVs200Day": "-22.6% vs long-term EMA proxy",
+        "rsi": 77.9,
+        "support": "$13.38",
+        "resistance": "$16.43",
+        "volumeTrend": "Mixed",
+        "highLowLocation": "76.1% of 55-day high",
+        "earningsReaction": "Earnings/guidance language found - wait for confirmation if volatility is elevated."
+      },
+      "killCriteria": [
+        "Revenue growth drops materially below the current 31.8% trajectory or misses the growth thesis for two quarters.",
+        "Gross margin or operating leverage deteriorates instead of improving with scale.",
+        "Free cash flow worsens and cash runway becomes dependent on unfavorable financing.",
+        "Dilution accelerates beyond the current read: Unavailable.",
+        "A major customer, backlog, product, or partnership catalyst fails to convert into real revenue.",
+        "The stock breaks major long-term support near $13.38 and fails to recover.",
+        "Balance sheet risk, filing/reporting risk, or hype/promotion risk moves into the red zone."
+      ],
+      "positionSizingCategory": "Small speculative basket candidate",
+      "finalResearchVerdict": "Watchlist only",
+      "bestPracticalApproach": "Use basket discipline: top 20 watchlist, top 5 deep research, top 3 starter candidates, add only after proof improves.",
+      "researchDeskScore": 67,
       "initialFilterPass": true,
       "qualityModePass": true,
       "investorModePass": true
