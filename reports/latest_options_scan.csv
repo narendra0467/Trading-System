@@ -1,21 +1,21 @@
 symbol,signal,strategy,score,reason,marketRegime,eventRisk,contracts,maxRiskDollars,riskPerContract,riskPerSpread,plannedCapital
 META,NO_TRADE,CALL_DEBIT_SPREAD,80,No liquid long option found,MIXED,MANUAL_CHECK,0,500,,,
-MSTR,NO_TRADE,PUT_DEBIT_SPREAD,68,No liquid long option found,MIXED,CLEAR,0,750,,,
-PLTR,WATCH,CALL_DEBIT_SPREAD,68,bull trend stack; ADX confirms bullish trend,MIXED,CLEAR,0,500,1140,1140,0
-MU,WATCH,PUT_DEBIT_SPREAD,58,bear trend stack; ADX confirms bearish trend,MIXED,CLEAR,0,750,5470,5470,0
-TSM,NO_TRADE,PUT_DEBIT_SPREAD,58,No liquid long option found,MIXED,CLEAR,0,750,,,
-AVGO,NO_TRADE,NONE,55,overbought risk; ADX confirms bullish trend; neutral technical regime,MIXED,CLEAR,0,500,,,
+MU,PUT_SETUP,PUT_DEBIT_SPREAD,70,bear trend stack,MIXED,CLEAR,0,750,4452.5,4452.5,0
+COIN,NO_TRADE,PUT_DEBIT_SPREAD,68,No liquid long option found,MIXED,CLEAR,0,750,,,
+PLTR,WATCH,CALL_DEBIT_SPREAD,68,bull trend stack; overbought risk; ADX confirms bullish trend,MIXED,CLEAR,0,500,1475,1475,0
+AAPL,WATCH,CALL_DEBIT_SPREAD,64,bull trend stack; ADX confirms bullish trend,MIXED,MANUAL_CHECK,0,500,920,920,0
+SNDK,WATCH,PUT_DEBIT_SPREAD,62,bear trend stack; weak trend strength,MIXED,CLEAR,0,750,890,890,0
+C,NO_TRADE,PUT_DEBIT_SPREAD,58,No liquid long option found,MIXED,CLEAR,0,750,,,
+MSTR,NO_TRADE,PUT_DEBIT_SPREAD,58,No liquid long option found,MIXED,CLEAR,0,750,,,
+TSM,WATCH,PUT_DEBIT_SPREAD,58,bear trend stack; weak trend strength,MIXED,CLEAR,0,750,2035,2035,0
+AVGO,NO_TRADE,NONE,55,ADX confirms bullish trend; neutral technical regime,MIXED,CLEAR,0,500,,,
 TSLA,NO_TRADE,NONE,55,bull trend stack; neutral technical regime,MIXED,MANUAL_CHECK,0,500,,,
 AMZN,PREMIUM_SELL_WATCH,IRON_CONDOR_WATCH,53,bull trend stack; ADX confirms bullish trend; neutral technical regime,MIXED,MANUAL_CHECK,0,500,,,
-AAPL,PREMIUM_SELL_WATCH,IRON_CONDOR_WATCH,52,ADX confirms bullish trend; neutral technical regime,MIXED,MANUAL_CHECK,0,500,,,
-COIN,NO_TRADE,NONE,50,bear trend stack; ADX confirms bullish trend; neutral technical regime,MIXED,CLEAR,0,500,,,
-SNDK,NO_TRADE,NONE,50,bear trend stack; weak trend strength; neutral technical regime,MIXED,CLEAR,0,500,,,
-MSFT,NO_TRADE,NONE,42,ADX confirms bullish trend; neutral technical regime,MIXED,MANUAL_CHECK,0,500,,,
-NVDA,NO_TRADE,NONE,42,ADX confirms bullish trend; neutral technical regime,MIXED,MANUAL_CHECK,0,500,,,
+INTC,NO_TRADE,NONE,50,bear trend stack; neutral technical regime,MIXED,CLEAR,0,500,,,
+NVDA,NO_TRADE,NONE,50,bear trend stack; ADX confirms bullish trend; neutral technical regime,MIXED,MANUAL_CHECK,0,500,,,
 NFLX,PREMIUM_SELL_WATCH,IRON_CONDOR_WATCH,40,ADX confirms bullish trend; neutral technical regime,MIXED,CLEAR,0,500,,,
-C,PREMIUM_SELL_WATCH,IRON_CONDOR_WATCH,33,ADX confirms bearish trend; neutral technical regime,MIXED,CLEAR,0,500,,,
-GOOGL,NO_TRADE,NONE,33,ADX confirms bullish trend; neutral technical regime,MIXED,CLEAR,0,500,,,
-WDC,NO_TRADE,NONE,33,ADX confirms bullish trend; neutral technical regime,MIXED,CLEAR,0,500,,,
+GOOGL,PREMIUM_SELL_WATCH,IRON_CONDOR_WATCH,33,ADX confirms bullish trend; neutral technical regime,MIXED,CLEAR,0,500,,,
 AMD,NO_TRADE,NONE,30,ADX confirms bullish trend; neutral technical regime,MIXED,MANUAL_CHECK,0,500,,,
+MSFT,NO_TRADE,NONE,30,ADX confirms bullish trend; neutral technical regime,MIXED,MANUAL_CHECK,0,500,,,
 ORCL,NO_TRADE,NONE,30,ADX confirms bullish trend; neutral technical regime,MIXED,CLEAR,0,500,,,
-INTC,NO_TRADE,NONE,25,neutral technical regime,MIXED,CLEAR,0,500,,,
+WDC,NO_TRADE,NONE,22,ADX confirms bullish trend; neutral technical regime,MIXED,CLEAR,0,500,,,
